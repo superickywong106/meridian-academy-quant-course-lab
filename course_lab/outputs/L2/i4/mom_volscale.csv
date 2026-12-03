@@ -1,0 +1,4 @@
+strategy,trial,gross_sharpe,net_sharpe,net_sharpe_2x,net_sharpe_3x,max_dd_pct,longest_underwater_days,turnover_x,cost_drag_pct,lag_t1_open,lag_t2_open
+mom_120_5_volscaled_60,11,1.4400,0.5100,-0.4100,-1.2700,-17.5000,692,41.4000,7.8200,1.4400,1.4100
+mom_120_5_rank_axis0__LEAKY,12,-0.4100,-1.4000,-2.3400,-3.1900,-78.4000,2807,45.6000,8.5900,-0.4100,-0.3100
+mom_120_5_volscaled_fullsample__LEAKY,13,1.4300,0.5600,-0.3000,-1.1200,-18.3000,741,40.1000,7.5000,1.4300,1.3900

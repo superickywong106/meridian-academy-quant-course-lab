@@ -1,0 +1,269 @@
+{
+  "rule_card": {
+    "story": "Information spreads slowly and money moves slowly, so some price moves persist for months. A stock that has been going up for months is more likely to be in such a move than one that has been going down.",
+    "rule": "Hold a stock while its price is above its 200-day average. 1/N of capital per stock; a stock that is off sits in cash. Rebalance every 21 trading days. Trade at the next open. Point-in-time universe.",
+    "knobs": {
+      "window_days": {
+        "value": 200,
+        "range_the_story_allows": [
+          100,
+          250
+        ],
+        "why": "trends worth following last months, not days; 200 is the long-standing convention, chosen before any result was seen"
+      }
+    },
+    "how_it_dies": [
+      "chop: sideways markets make it buy and sell the same stock again and again",
+      "gaps: a one-day crash cannot be dodged, the exit comes after the fall",
+      "reversals: after a long fall the rule is late to buy back",
+      "crowding: many people run the same rule"
+    ],
+    "n_variants_tried_for_the_headline": 1
+  },
+  "headline_pre_registered_rule": {
+    "trend_gross": {
+      "sharpe": 0.59,
+      "cagr_pct": 5.1,
+      "vol_pct": 9.2,
+      "max_dd_pct": -17.9,
+      "longest_underwater_days": 790,
+      "final_wealth": 1.825
+    },
+    "trend_net": {
+      "sharpe": 0.55,
+      "cagr_pct": 4.7,
+      "vol_pct": 9.2,
+      "max_dd_pct": -18.4,
+      "longest_underwater_days": 797,
+      "final_wealth": 1.743
+    },
+    "market_buy_and_hold": {
+      "sharpe": 0.5,
+      "cagr_pct": 7.5,
+      "vol_pct": 17.4,
+      "max_dd_pct": -46.9,
+      "longest_underwater_days": 922,
+      "final_wealth": 2.372
+    },
+    "equal_weight_always_on_net": {
+      "sharpe": 0.41,
+      "cagr_pct": 5.9,
+      "vol_pct": 18.1,
+      "max_dd_pct": -50.2,
+      "longest_underwater_days": 1783,
+      "final_wealth": 1.979
+    },
+    "invested_share_pct": 50.9,
+    "turnover_x_per_year": 2.0,
+    "cost_drag_pct_per_year": 0.38,
+    "alpha_beta_net_vs_market": {
+      "alpha_pct_per_year": 1.0,
+      "beta": 0.466,
+      "t_alpha": 0.78,
+      "residual_vol_pct": 4.4,
+      "corr_with_market": 0.879
+    },
+    "corr_gross_with_market": 0.879
+  },
+  "lag_sensitivity_sharpe": {
+    "t+1_close": {
+      "gross_sharpe": 0.59,
+      "net_sharpe": 0.55
+    },
+    "t+1_open": {
+      "gross_sharpe": 0.59,
+      "net_sharpe": 0.55
+    },
+    "t+2_open": {
+      "gross_sharpe": 0.59,
+      "net_sharpe": 0.55
+    }
+  },
+  "cost_sensitivity": {
+    "0x": {
+      "net_sharpe": 0.59,
+      "cagr_pct": 5.1,
+      "max_dd_pct": -17.9
+    },
+    "1x": {
+      "net_sharpe": 0.55,
+      "cagr_pct": 4.7,
+      "max_dd_pct": -18.4
+    },
+    "2x": {
+      "net_sharpe": 0.51,
+      "cagr_pct": 4.3,
+      "max_dd_pct": -19.0
+    },
+    "3x": {
+      "net_sharpe": 0.46,
+      "cagr_pct": 3.9,
+      "max_dd_pct": -19.6
+    }
+  },
+  "crash_window": {
+    "window_days": 45,
+    "trend_gross_return_pct": -2.5,
+    "market_return_pct": -12.3,
+    "equal_weight_always_on_return_pct": -14.2,
+    "trend_invested_share_in_crash_pct": 25.9,
+    "trend_invested_share_overall_pct": 50.9,
+    "trend_book_own_worst_day": {
+      "year": "Y08",
+      "day_of_year": 47,
+      "trend_return_pct": -3.67,
+      "market_return_pct": -5.54,
+      "trend_book_invested_that_day_pct": 61.9
+    }
+  },
+  "five_worst_market_days": [
+    {
+      "day_index": 514,
+      "year": "Y02",
+      "day_of_year": 11,
+      "market_return_pct": -10.83,
+      "trend_return_pct": -3.11,
+      "trend_book_invested_that_day_pct": 28.8,
+      "inside_crash_window": false
+    },
+    {
+      "day_index": 1342,
+      "year": "Y05",
+      "day_of_year": 83,
+      "market_return_pct": -10.2,
+      "trend_return_pct": -2.02,
+      "trend_book_invested_that_day_pct": 18.4,
+      "inside_crash_window": true
+    },
+    {
+      "day_index": 2062,
+      "year": "Y08",
+      "day_of_year": 47,
+      "market_return_pct": -5.54,
+      "trend_return_pct": -3.67,
+      "trend_book_invested_that_day_pct": 61.9,
+      "inside_crash_window": false
+    },
+    {
+      "day_index": 2241,
+      "year": "Y08",
+      "day_of_year": 226,
+      "market_return_pct": -5.33,
+      "trend_return_pct": -0.23,
+      "trend_book_invested_that_day_pct": 5.8,
+      "inside_crash_window": false
+    },
+    {
+      "day_index": 2199,
+      "year": "Y08",
+      "day_of_year": 184,
+      "market_return_pct": -4.96,
+      "trend_return_pct": -1.89,
+      "trend_book_invested_that_day_pct": 36.0,
+      "inside_crash_window": false
+    }
+  ],
+  "window_check": {
+    "n_variants": 5,
+    "rows": [
+      {
+        "window_days": 50,
+        "gross_sharpe": 0.38,
+        "net_sharpe": 0.29,
+        "cagr_pct": 2.2,
+        "max_dd_pct": -28.6,
+        "invested_pct": 49.5,
+        "turnover_x_per_year": 4.5,
+        "crash_window_return_pct": -3.3
+      },
+      {
+        "window_days": 100,
+        "gross_sharpe": 0.47,
+        "net_sharpe": 0.41,
+        "cagr_pct": 3.4,
+        "max_dd_pct": -23.4,
+        "invested_pct": 50.4,
+        "turnover_x_per_year": 3.1,
+        "crash_window_return_pct": -2.8
+      },
+      {
+        "window_days": 150,
+        "gross_sharpe": 0.54,
+        "net_sharpe": 0.49,
+        "cagr_pct": 4.2,
+        "max_dd_pct": -20.4,
+        "invested_pct": 50.9,
+        "turnover_x_per_year": 2.4,
+        "crash_window_return_pct": -2.7
+      },
+      {
+        "window_days": 200,
+        "gross_sharpe": 0.59,
+        "net_sharpe": 0.55,
+        "cagr_pct": 4.7,
+        "max_dd_pct": -18.4,
+        "invested_pct": 50.9,
+        "turnover_x_per_year": 2.0,
+        "crash_window_return_pct": -2.5
+      },
+      {
+        "window_days": 250,
+        "gross_sharpe": 0.61,
+        "net_sharpe": 0.57,
+        "cagr_pct": 4.9,
+        "max_dd_pct": -17.5,
+        "invested_pct": 50.8,
+        "turnover_x_per_year": 1.8,
+        "crash_window_return_pct": -2.1
+      }
+    ],
+    "note": "A robustness check, not a search: the headline window (200) was fixed before this table existed. Printing the table makes N = 5."
+  },
+  "trade_anatomy_stock_level": {
+    "n_trades": 6312,
+    "win_rate_pct": 33.9,
+    "avg_win_pct": 39.3,
+    "avg_loss_pct": -10.3,
+    "payoff_ratio": 3.83,
+    "median_trade_pct": -5.1,
+    "mean_trade_pct": 6.5,
+    "skew": 4.26,
+    "top_10pct_of_trades_share_of_winning_profit_pct": 73.7,
+    "worst_trade_pct": -94.5
+  },
+  "breadth": {
+    "trades_above_plus_50pct": 562,
+    "stock_years_observed": 5999.0,
+    "big_trades_per_10_stock_years": 0.94,
+    "big_trades_per_year_in_the_500_name_book": 46.8,
+    "big_trades_per_week_in_the_500_name_book": 0.9
+  },
+  "three_costumes_correlation": {
+    "breakout_20_10_vs_ma_cross_50_200": 0.98,
+    "breakout_20_10_vs_ts_momentum_60": 0.99,
+    "ma_cross_50_200_vs_ts_momentum_60": 0.99,
+    "each_vs_market": [
+      0.97,
+      0.97,
+      0.97
+    ],
+    "average_pairwise_corr": 0.987,
+    "effective_breadth_of_three_rules": 1.01,
+    "formula": "[MATH] effective breadth = m / (1 + (m - 1) * rho), m = 3 (R3 section 1.2)"
+  },
+  "knob_arithmetic": {
+    "knobs": 7,
+    "values_each": 10,
+    "variants": 10000000,
+    "formula": "[MATH] 10^7 = 10,000,000 settings for a 7-knob 'adaptive trend' rule with 10 values per knob",
+    "knobs_listed": [
+      "fast window",
+      "slow window",
+      "volatility filter",
+      "regime filter",
+      "stop-loss",
+      "take-profit",
+      "position cap"
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+aum_musd,median_order_pct_adv,p95_order_pct_adv,dollar_weighted_median_pct_adv,share_dollars_above_10pct_adv,share_dollars_inside_validity_window,p95_days_to_complete_at_pov,median_days_to_complete_at_pov
+5,0.923346,10.3173,1.17353,0.0589805,0.886759,1.03173,0.0923346
+50,9.23346,103.173,11.7353,0.54097,0.458269,10.3173,0.923346
+500,92.3346,1031.73,117.353,0.945739,0.0542062,103.173,9.23346

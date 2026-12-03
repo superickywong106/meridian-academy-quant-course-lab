@@ -1,0 +1,21 @@
+{
+  "code_version": "src-c66824382097",
+  "config_hash": "9b40f4e05711",
+  "cpu_count": 4,
+  "data_version": "d-b9b72efed345",
+  "lock_file": "course_lab/demos/e10_2_project/uv.lock",
+  "lock_sha256_12": "7cd13928fb42",
+  "note": "data_version is computed from the dates' integer view, which is microseconds in pandas 3 and nanoseconds in pandas 2: the same data gets another fingerprint",
+  "numpy_bundled_blas": {
+    "name": "scipy-openblas",
+    "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+    "version": "0.3.34.106.0"
+  },
+  "stamp_line": "STAMP config=9b40f4e05711 data=d-b9b72efed345 lock=7cd13928fb42 code=src-c66824382097",
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.0.5",
+    "pydantic": "2.14.1",
+    "python": "3.12.3"
+  }
+}

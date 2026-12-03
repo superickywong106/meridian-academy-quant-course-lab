@@ -1,0 +1,31 @@
+{
+  "days": 20,
+  "files_in_store": 40,
+  "fresh_store_identical_bytes": true,
+  "late_correction": {
+    "partitions_changed": 1,
+    "status": "replaced",
+    "superseded_hashes_kept": 1
+  },
+  "naive": {
+    "distinct_keys_after_run2": 10000,
+    "files_after_run2": 40,
+    "rows_after_run1": 10000,
+    "rows_after_run2": 20000,
+    "rows_per_day_after_run2": [
+      1000
+    ]
+  },
+  "redelivery_shuffled_identical_store_bytes": true,
+  "redelivery_shuffled_source_bytes_differ": true,
+  "rows_per_day": 500,
+  "run1_statuses": {
+    "written": 20
+  },
+  "run2_statuses": {
+    "skipped": 20
+  },
+  "same_store_rerun_identical_bytes": true,
+  "tree_digest": "41d4e2a56980",
+  "unsorted_writer_same_content_different_bytes": true
+}

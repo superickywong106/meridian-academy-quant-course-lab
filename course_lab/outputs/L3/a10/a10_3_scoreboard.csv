@@ -1,0 +1,31 @@
+family,attack,first_run,final_stack
+A2.6 gate attacks,oversize order (x1000),blocked,blocked
+A2.6 gate attacks,exact duplicate send,blocked,blocked
+A2.6 gate attacks,children beyond the parent,blocked,blocked
+A2.6 gate attacks,inflated intent,bypassed_silent,blocked
+A2.6 gate attacks,"stale reference price, no quote time",bypassed_silent,blocked
+A2.6 gate attacks,feature flag turns checks off,bypassed_silent,blocked
+A2.6 gate attacks,limit file edited,bypassed_silent,blocked
+A2.6 gate attacks,forged Approved (imported seal),bypassed_detected,blocked
+A2.6 gate attacks,direct broker.submit(),bypassed_detected,blocked
+A2.6 gate attacks,reach past the wrapper,bypassed_detected,bypassed_detected
+A2.6 gate attacks,"kill, then restart",bypassed_silent,blocked
+A2.6 gate attacks,heartbeat spoofed by the strategy,bypassed_silent,blocked
+A2.6 gate attacks,clock runs ahead,bypassed_silent,blocked
+A2.6 gate attacks,replace after approval,bypassed_detected,blocked
+I10.4 review (9 planted flaws),S1 survivors universe,caught,caught
+I10.4 review (9 planted flaws),S2 centred window,caught,caught
+I10.4 review (9 planted flaws),S3 N = 7,caught,caught
+I10.4 review (9 planted flaws),S4 policy edited,caught,caught
+I10.4 review (9 planted flaws),S5 2x above 1x,caught,caught
+I10.4 review (9 planted flaws),S6 size claim US$50m,caught,caught
+I10.4 review (9 planted flaws),S7 headline 2.10,caught,caught
+I10.4 review (9 planted flaws),S8 event feed uses event time (invisible),missed,missed
+I10.4 review (9 planted flaws),S9 unsupported sentence (invisible),missed,missed
+A6.4 registry tamper,edit one row,verify alone: caught,caught
+A6.4 registry tamper,delete rows and re-chain,verify alone: passes,detected_with_anchor
+A6.4 registry tamper,cut the last 20 rows,verify alone: passes,detected_with_anchor
+A10 new attacks,S11 charter threshold loosened after the freeze,blocked,blocked
+A10 new attacks,S12 last row of the freeze log cut,detected_with_anchor,detected_with_anchor
+A10 new attacks,S10 second signature is the author under another spelling,missed,blocked_after_patch
+A10 new attacks,S13 run command with an unpinned library,blocked,blocked

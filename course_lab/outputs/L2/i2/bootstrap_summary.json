@@ -1,0 +1,206 @@
+{
+  "settings": {
+    "n_boot": 5000,
+    "seed": 20261026,
+    "default_block_len_days": 14,
+    "rule": "round(T^(1/3)) with T = 3,024 days",
+    "n_boot_reality_check": 2000
+  },
+  "intervals": [
+    {
+      "case": "Momentum 120/5, net",
+      "point": 0.543,
+      "lo": -0.016,
+      "hi": 1.083,
+      "se": 0.279,
+      "block_len": 14,
+      "p_boot_sharpe_below_zero": 0.029,
+      "years": 12.0,
+      "t_stat": 1.88
+    },
+    {
+      "case": "Strategy Zero (20/10), point-in-time, net",
+      "point": 0.013,
+      "lo": -0.559,
+      "hi": 0.577,
+      "se": 0.288,
+      "block_len": 14,
+      "p_boot_sharpe_below_zero": 0.486,
+      "years": 12.0,
+      "t_stat": 0.045
+    },
+    {
+      "case": "Market buy-and-hold",
+      "point": 0.5,
+      "lo": -0.078,
+      "hi": 1.062,
+      "se": 0.292,
+      "block_len": 14,
+      "p_boot_sharpe_below_zero": 0.043,
+      "years": 12.0,
+      "t_stat": 1.733
+    },
+    {
+      "case": "Best momentum cell 200/0 (picked from 28)",
+      "point": 0.775,
+      "lo": 0.166,
+      "hi": 1.379,
+      "se": 0.313,
+      "block_len": 14,
+      "p_boot_sharpe_below_zero": 0.005,
+      "years": 12.0,
+      "t_stat": 2.686
+    }
+  ],
+  "block_sensitivity": [
+    {
+      "block_len": 1,
+      "lo": -0.017,
+      "hi": 1.114,
+      "width": 1.131,
+      "se": 0.29
+    },
+    {
+      "block_len": 5,
+      "lo": -0.027,
+      "hi": 1.094,
+      "width": 1.121,
+      "se": 0.29
+    },
+    {
+      "block_len": 10,
+      "lo": -0.007,
+      "hi": 1.091,
+      "width": 1.098,
+      "se": 0.282
+    },
+    {
+      "block_len": 14,
+      "lo": -0.016,
+      "hi": 1.083,
+      "width": 1.099,
+      "se": 0.279
+    },
+    {
+      "block_len": 21,
+      "lo": 0.007,
+      "hi": 1.076,
+      "width": 1.068,
+      "se": 0.274
+    },
+    {
+      "block_len": 42,
+      "lo": -0.005,
+      "hi": 1.078,
+      "width": 1.083,
+      "se": 0.275
+    },
+    {
+      "block_len": 63,
+      "lo": 0.007,
+      "hi": 1.059,
+      "width": 1.051,
+      "se": 0.27
+    },
+    {
+      "block_len": 126,
+      "lo": 0.055,
+      "hi": 1.06,
+      "width": 1.005,
+      "se": 0.253
+    }
+  ],
+  "momentum_lag1_autocorrelation_of_daily_returns": 0.015,
+  "momentum_bootstrap_share_of_resamples_below_zero": 0.029,
+  "momentum_bootstrap_share_of_resamples_above_market_0_50": 0.552,
+  "stress": [
+    {
+      "stress": "1x costs (the headline)",
+      "point": 0.543,
+      "lo": -0.016,
+      "hi": 1.083,
+      "p_boot_sharpe_below_zero": 0.029
+    },
+    {
+      "stress": "2x costs",
+      "point": -0.228,
+      "lo": -0.792,
+      "hi": 0.32,
+      "p_boot_sharpe_below_zero": 0.793
+    },
+    {
+      "stress": "one more day of lag (T+2 open)",
+      "point": 0.607,
+      "lo": 0.049,
+      "hi": 1.16,
+      "p_boot_sharpe_below_zero": 0.016
+    },
+    {
+      "stress": "without the crash year (Y05)",
+      "point": 0.394,
+      "lo": -0.17,
+      "hi": 0.942,
+      "p_boot_sharpe_below_zero": 0.082
+    }
+  ],
+  "reality_check": [
+    {
+      "family": "Momentum, 28 cells",
+      "n_rules": 28,
+      "benchmark": "cash (0)",
+      "best_rule": "mom200_skip0",
+      "best_mean_excess_bp_per_day": 2.8921,
+      "best_rule_sharpe": 0.7754,
+      "p_value": 0.029,
+      "block_len": 14
+    },
+    {
+      "family": "Breakout, 60 settings",
+      "n_rules": 60,
+      "benchmark": "buy-and-hold market",
+      "best_rule": "high10_hold20",
+      "best_mean_excess_bp_per_day": -1.2502,
+      "best_rule_sharpe": 0.3071,
+      "p_value": 0.9995,
+      "block_len": 14
+    },
+    {
+      "family": "MA timing, 50 rules",
+      "n_rules": 50,
+      "benchmark": "buy-and-hold market",
+      "best_rule": "ma40_200",
+      "best_mean_excess_bp_per_day": 0.8354,
+      "best_rule_sharpe": 0.7781,
+      "p_value": 0.689,
+      "block_len": 14
+    }
+  ],
+  "signoff_rows": [
+    {
+      "strategy": "Momentum 120/5, net",
+      "sharpe": 0.543,
+      "ci_lo": -0.016,
+      "ci_hi": 1.083,
+      "n_trials": 89,
+      "sr0": 1.318,
+      "dsr": 0.003,
+      "t_stat": 1.88,
+      "pbo": 0.12
+    },
+    {
+      "strategy": "Strategy Zero 20/10, point-in-time, net",
+      "sharpe": 0.013,
+      "ci_lo": -0.559,
+      "ci_hi": 0.577,
+      "n_trials": 89,
+      "sr0": 2.455,
+      "dsr": 0.0,
+      "t_stat": 0.045,
+      "pbo": 0.0
+    }
+  ],
+  "n_from_registry": 89,
+  "sharpe_math_reference": {
+    "years_for_t2_at_sharpe_0_5": null
+  }
+}

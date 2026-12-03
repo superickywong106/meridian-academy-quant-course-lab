@@ -1,0 +1,5 @@
+gaussian_sharpe,expected_ratio,share_of_draws_failing_150
+0.500,112.000,0.326
+1.000,56.000,0.014
+1.500,37.000,0.000
+2.000,28.000,0.000

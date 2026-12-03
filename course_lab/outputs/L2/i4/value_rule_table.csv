@@ -1,0 +1,5 @@
+world,policy,final_wealth,max_dd_pct,sharpe,days_at_half_size,wealth_at_checkpoint,wealth_after_checkpoint
+recovery (premium returns),no rule,1.1220,-38.1000,0.1700,0,0.8550,1.3120
+recovery (premium returns),"rule: half size below -20% drawdown, re-arm on new high or 126 quiet days",1.0990,-29.6000,0.1800,1786,0.9180,1.1970
+decay (premium is dead),no rule,0.8330,-43.0000,-0.1900,0,0.8550,0.9750
+decay (premium is dead),"rule: half size below -20% drawdown, re-arm on new high or 126 quiet days",0.9110,-32.4000,-0.1300,1983,0.9180,0.9930

@@ -1,0 +1,80 @@
+{
+  "leaf_order": [
+    "event drift",
+    "short variance",
+    "momentum",
+    "trend",
+    "market"
+  ],
+  "merges": [
+    {
+      "a": 3,
+      "b": 4,
+      "height": 0.118,
+      "size": 2
+    },
+    {
+      "a": 0,
+      "b": 5,
+      "height": 0.671,
+      "size": 3
+    },
+    {
+      "a": 2,
+      "b": 6,
+      "height": 0.706,
+      "size": 4
+    },
+    {
+      "a": 1,
+      "b": 7,
+      "height": 0.71,
+      "size": 5
+    }
+  ],
+  "leaf_names": [
+    "momentum",
+    "event drift",
+    "short variance",
+    "trend",
+    "market"
+  ],
+  "set_level_effective_bets": 3.5589189184014183,
+  "correlation": {
+    "momentum": {
+      "momentum": 1.0,
+      "event drift": -0.01,
+      "short variance": 0.0,
+      "trend": 0.1,
+      "market": 0.03
+    },
+    "event drift": {
+      "momentum": -0.01,
+      "event drift": 1.0,
+      "short variance": -0.09,
+      "trend": -0.14,
+      "market": -0.14
+    },
+    "short variance": {
+      "momentum": 0.0,
+      "event drift": -0.09,
+      "short variance": 1.0,
+      "trend": -0.07,
+      "market": -0.06
+    },
+    "trend": {
+      "momentum": 0.1,
+      "event drift": -0.14,
+      "short variance": -0.07,
+      "trend": 1.0,
+      "market": 0.97
+    },
+    "market": {
+      "momentum": 0.03,
+      "event drift": -0.14,
+      "short variance": -0.06,
+      "trend": 0.97,
+      "market": 1.0
+    }
+  }
+}

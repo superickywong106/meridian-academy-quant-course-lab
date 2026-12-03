@@ -1,0 +1,5 @@
+book,overlay,crash_window_return_pct,dial_on_at_first_crash_day
+equal capital,off,-6.722,False
+equal capital,on,-1.275,False
+volatility-budgeted,off,1.1622,False
+volatility-budgeted,on,1.5721,False

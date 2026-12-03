@@ -1,0 +1,8 @@
+{
+  "data": "synthetic market index, zero true predictability of 20-day returns from these features",
+  "model": "k-nearest-neighbours (k=10) on vol20, mom60, ret5; label = next 20-day return (overlapping)",
+  "shuffled_5fold_corr": 0.369,
+  "chronological_holdout_corr": -0.015,
+  "shuffled_r2_pct": 12.5,
+  "chronological_r2_pct": -16.5
+}

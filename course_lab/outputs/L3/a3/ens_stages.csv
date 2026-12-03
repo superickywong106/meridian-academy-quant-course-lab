@@ -1,0 +1,6 @@
+stage,members,enb_raw,enb_resid,ensemble_net_sharpe,ensemble_vol_pct,ensemble_max_dd_pct,list
+0 all 13 members,13,4.2386,5.0196,0.7118,5.4763,-13.5063,mom_60_5 mom_90_5 mom_120_5 mom_180_5 mom_250_20 trend_200 trend_60 ma_50_200 breakout_20_10 market_ew noise_1 noise_2 noise_3
+1 momentum cluster -> the live incumbent mom_120_5,9,2.8288,3.6998,0.2537,6.6198,-17.3158,mom_120_5 trend_200 trend_60 ma_50_200 breakout_20_10 market_ew noise_1 noise_2 noise_3
+2 long-only cluster -> market_ew (cheapest),5,4.9793,4.9732,0.3394,3.7825,-11.699,mom_120_5 market_ew noise_1 noise_2 noise_3
+3 drop members with net Sharpe <= 0 (the 3 noise members),2,1.9968,1.9884,1.1338,8.6703,-13.2977,mom_120_5 market_ew
+ref: add trend_200 back (Alex's three sleeves),3,1.8046,2.0414,0.7954,10.3655,-21.7166,mom_120_5 trend_200 market_ew

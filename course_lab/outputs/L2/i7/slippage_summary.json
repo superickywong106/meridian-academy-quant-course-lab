@@ -1,0 +1,304 @@
+{
+  "budget_one_third": [
+    {
+      "actual_turnover_x": 38.7,
+      "allowed_turnover_x": 21.9,
+      "book": "Slow momentum, weekly",
+      "budget_share": 0.333,
+      "cost_bps_per_unit": 18.8,
+      "gross_pct_per_yr": 12.37,
+      "over_budget_by": 1.76
+    },
+    {
+      "actual_turnover_x": 43.1,
+      "allowed_turnover_x": 14.8,
+      "book": "Strategy Zero",
+      "budget_share": 0.333,
+      "cost_bps_per_unit": 18.7,
+      "gross_pct_per_yr": 8.28,
+      "over_budget_by": 2.92
+    },
+    {
+      "actual_turnover_x": 410.8,
+      "allowed_turnover_x": 10.0,
+      "book": "5-day reversal, daily",
+      "budget_share": 0.333,
+      "cost_bps_per_unit": 19.1,
+      "gross_pct_per_yr": 5.71,
+      "over_budget_by": 41.22
+    }
+  ],
+  "cancel": [
+    {
+      "fill_rate": 1.0,
+      "gross_exposure_held": 2.0,
+      "gross_sharpe": 1.31533980826622,
+      "net_mean_pct": 5.038332616063437,
+      "net_sharpe": 0.535985686676914,
+      "tracking_gap_vs_paper_book": 0.0006854597710443067,
+      "turnover_x": 38.705967103924515
+    },
+    {
+      "fill_rate": 0.7,
+      "gross_exposure_held": 1.9963809506850825,
+      "gross_sharpe": 1.3675611763638813,
+      "net_mean_pct": 6.253969870339205,
+      "net_sharpe": 0.7015149880596041,
+      "tracking_gap_vs_paper_book": 0.1333989355822613,
+      "turnover_x": 31.41733886936788
+    },
+    {
+      "fill_rate": 0.4,
+      "gross_exposure_held": 1.9913148455569811,
+      "gross_sharpe": 1.3805323013520583,
+      "net_mean_pct": 7.196112962829017,
+      "net_sharpe": 0.8622224265058683,
+      "tracking_gap_vs_paper_book": 0.33933504522482394,
+      "turnover_x": 22.916695129496517
+    }
+  ],
+  "grid": [
+    {
+      "book": "momentum_weekly",
+      "breakeven_markout_bps": 0.0,
+      "delay_days": 0,
+      "fill_rate": 1.0,
+      "gross_sharpe": 1.322497234691877,
+      "net_mean_pct": 5.099019810952373,
+      "net_sharpe": 0.542814934076234,
+      "net_sharpe_with_5bps_markout": 0.542814934076234,
+      "turnover_x": 38.705967103924515
+    },
+    {
+      "book": "momentum_weekly",
+      "breakeven_markout_bps": 0.37031068300309894,
+      "delay_days": 0,
+      "fill_rate": 0.7,
+      "gross_sharpe": 1.3495121043741867,
+      "net_mean_pct": 5.24217782542317,
+      "net_sharpe": 0.564661879088186,
+      "net_sharpe_with_5bps_markout": 0.3560253814127242,
+      "turnover_x": 38.658894015649736
+    },
+    {
+      "book": "momentum_weekly",
+      "breakeven_markout_bps": 1.0039949304749565,
+      "delay_days": 0,
+      "fill_rate": 0.4,
+      "gross_sharpe": 1.3690636005301988,
+      "net_mean_pct": 5.469554251087722,
+      "net_sharpe": 0.6035252964071611,
+      "net_sharpe_with_5bps_markout": 0.3997992018630417,
+      "turnover_x": 36.90600708113748
+    },
+    {
+      "book": "momentum_weekly",
+      "breakeven_markout_bps": 1.5809447688576008,
+      "delay_days": 1,
+      "fill_rate": 1.0,
+      "gross_sharpe": 1.3915163521562213,
+      "net_mean_pct": 5.712069019381081,
+      "net_sharpe": 0.6071160882147354,
+      "net_sharpe_with_5bps_markout": 0.6071160882147354,
+      "turnover_x": 38.77739567535309
+    },
+    {
+      "book": "momentum_weekly",
+      "breakeven_markout_bps": 0.9484383750707088,
+      "delay_days": 1,
+      "fill_rate": 0.7,
+      "gross_sharpe": 1.385243530761788,
+      "net_mean_pct": 5.468508195262908,
+      "net_sharpe": 0.590330624720002,
+      "net_sharpe_with_5bps_markout": 0.3794397010322726,
+      "turnover_x": 38.95755317608153
+    },
+    {
+      "book": "momentum_weekly",
+      "breakeven_markout_bps": 0.9131035175713483,
+      "delay_days": 1,
+      "fill_rate": 0.4,
+      "gross_sharpe": 1.3769337385913172,
+      "net_mean_pct": 5.4374825746996835,
+      "net_sharpe": 0.6031349339101949,
+      "net_sharpe_with_5bps_markout": 0.39737273354424085,
+      "turnover_x": 37.06729382091814
+    },
+    {
+      "book": "momentum_weekly",
+      "breakeven_markout_bps": -0.0942864046206726,
+      "delay_days": 2,
+      "fill_rate": 1.0,
+      "gross_sharpe": 1.3285306876502003,
+      "net_mean_pct": 5.06245799876455,
+      "net_sharpe": 0.5427397429721291,
+      "net_sharpe_with_5bps_markout": 0.5427397429721291,
+      "turnover_x": 38.77739567535309
+    },
+    {
+      "book": "momentum_weekly",
+      "breakeven_markout_bps": -0.3818270779687583,
+      "delay_days": 2,
+      "fill_rate": 0.7,
+      "gross_sharpe": 1.3385510880013547,
+      "net_mean_pct": 4.950025750921553,
+      "net_sharpe": 0.5390764715492321,
+      "net_sharpe_with_5bps_markout": 0.326261298520937,
+      "turnover_x": 39.02134464204011
+    },
+    {
+      "book": "momentum_weekly",
+      "breakeven_markout_bps": -0.24507491023611597,
+      "delay_days": 2,
+      "fill_rate": 0.4,
+      "gross_sharpe": 1.340530370053736,
+      "net_mean_pct": 5.008002930248203,
+      "net_sharpe": 0.560366316266631,
+      "net_sharpe_with_5bps_markout": 0.3525385896395906,
+      "turnover_x": 37.13839193758355
+    },
+    {
+      "book": "strategy_zero",
+      "breakeven_markout_bps": 0.0,
+      "delay_days": 0,
+      "fill_rate": 1.0,
+      "gross_sharpe": 0.4580325573968852,
+      "net_mean_pct": 0.23257047279346085,
+      "net_sharpe": 0.012853574317586094,
+      "net_sharpe_with_5bps_markout": 0.012853574317586094,
+      "turnover_x": 43.06297097452961
+    },
+    {
+      "book": "strategy_zero",
+      "breakeven_markout_bps": 2.795100839917038,
+      "delay_days": 0,
+      "fill_rate": 0.7,
+      "gross_sharpe": 0.46236493550841407,
+      "net_mean_pct": 1.2884513198318843,
+      "net_sharpe": 0.07130065913057042,
+      "net_sharpe_with_5bps_markout": -0.033213405776684024,
+      "turnover_x": 37.77612714215218
+    },
+    {
+      "book": "strategy_zero",
+      "breakeven_markout_bps": 6.921680176740951,
+      "delay_days": 0,
+      "fill_rate": 0.4,
+      "gross_sharpe": 0.4711404467257331,
+      "net_mean_pct": 2.4640248350336917,
+      "net_sharpe": 0.13656890379108563,
+      "net_sharpe_with_5bps_markout": 0.04721960893287256,
+      "turnover_x": 32.238622780327646
+    },
+    {
+      "book": "strategy_zero",
+      "breakeven_markout_bps": 0.19733234706537214,
+      "delay_days": 1,
+      "fill_rate": 1.0,
+      "gross_sharpe": 0.4632909376006682,
+      "net_mean_pct": 0.3175350120219805,
+      "net_sharpe": 0.017570344040513112,
+      "net_sharpe_with_5bps_markout": 0.017570344040513112,
+      "turnover_x": 43.056569534630135
+    },
+    {
+      "book": "strategy_zero",
+      "breakeven_markout_bps": 3.129178091237192,
+      "delay_days": 1,
+      "fill_rate": 0.7,
+      "gross_sharpe": 0.47049172075248225,
+      "net_mean_pct": 1.4169363399575554,
+      "net_sharpe": 0.07843191462641481,
+      "net_sharpe_with_5bps_markout": -0.026314798593923806,
+      "turnover_x": 37.849103906253816
+    },
+    {
+      "book": "strategy_zero",
+      "breakeven_markout_bps": 7.330146147631551,
+      "delay_days": 1,
+      "fill_rate": 0.4,
+      "gross_sharpe": 0.47910298777714583,
+      "net_mean_pct": 2.5986725286412673,
+      "net_sharpe": 0.1440466689041494,
+      "net_sharpe_with_5bps_markout": 0.054577034724080764,
+      "turnover_x": 32.27905703643194
+    },
+    {
+      "book": "strategy_zero",
+      "breakeven_markout_bps": 0.947650439107115,
+      "delay_days": 2,
+      "fill_rate": 1.0,
+      "gross_sharpe": 0.48005531659228334,
+      "net_mean_pct": 0.6405814498939955,
+      "net_sharpe": 0.035377539928630346,
+      "net_sharpe_with_5bps_markout": 0.035377539928630346,
+      "turnover_x": 43.05500849922745
+    },
+    {
+      "book": "strategy_zero",
+      "breakeven_markout_bps": 3.915160562368314,
+      "delay_days": 2,
+      "fill_rate": 0.7,
+      "gross_sharpe": 0.4862748173353117,
+      "net_mean_pct": 1.714508829647434,
+      "net_sharpe": 0.09479083383011941,
+      "net_sharpe_with_5bps_markout": -0.009842671720353021,
+      "turnover_x": 37.851279232275886
+    },
+    {
+      "book": "strategy_zero",
+      "breakeven_markout_bps": 7.89366877549025,
+      "delay_days": 2,
+      "fill_rate": 0.4,
+      "gross_sharpe": 0.4889881950525803,
+      "net_mean_pct": 2.780906566338312,
+      "net_sharpe": 0.15409780189997443,
+      "net_sharpe_with_5bps_markout": 0.06464864923150986,
+      "turnover_x": 32.28329140763298
+    }
+  ],
+  "parity": {
+    "mom_delay0_fill1_equals_factory": true,
+    "mom_delay1_fill1_equals_t2_open": true,
+    "zero_equals_factory": true
+  },
+  "se_of_one_12y_sharpe": 0.29,
+  "stress": [
+    {
+      "book": "momentum_weekly_5d",
+      "net_1x": 0.542814934076234,
+      "net_2x_costs": -0.22832061967154482,
+      "net_all_three": -0.19856636878117845,
+      "net_all_three_with_5bps_markout": -0.40612456413391895,
+      "net_delay_1d": 0.6071160882147354,
+      "net_fill_70pct": 0.564661879088186
+    },
+    {
+      "book": "momentum_21d",
+      "net_1x": 0.9769301742504227,
+      "net_2x_costs": 0.5850956974258337,
+      "net_all_three": 0.5829743963237783,
+      "net_all_three_with_5bps_markout": 0.47862362274998926,
+      "net_delay_1d": 1.0038509147238392,
+      "net_fill_70pct": 0.9832127190877761
+    },
+    {
+      "book": "strategy_zero",
+      "net_1x": 0.012853574317586094,
+      "net_2x_costs": -0.4309380383906018,
+      "net_all_three": -0.3128301300777426,
+      "net_all_three_with_5bps_markout": -0.417311461494519,
+      "net_delay_1d": 0.017570344040513112,
+      "net_fill_70pct": 0.07130065913057042
+    },
+    {
+      "book": "i7_5_pick_21d_buffer1.0",
+      "net_1x": 1.2312258687222764,
+      "net_2x_costs": 1.0687582241251876,
+      "net_all_three": 1.0631168408957714,
+      "net_all_three_with_5bps_markout": 1.0191556547833076,
+      "net_delay_1d": 1.2403954886708046,
+      "net_fill_70pct": 1.236446776898272
+    }
+  ]
+}

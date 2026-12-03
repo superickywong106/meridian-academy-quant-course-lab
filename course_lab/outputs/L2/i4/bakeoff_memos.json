@@ -1,0 +1,51 @@
+{
+  "momentum 120/5": {
+    "idea": "momentum 120/5: planted slow momentum (thin; part of its P&L is the delisting rule)",
+    "test": "policy-v1 at identical costs; net Sharpe 0.54 (95% CI -0.02 to 1.08), 2x costs -0.23, 10 fresh markets: median 0.40",
+    "N": 236,
+    "verdict": "HOLD",
+    "what_would_change_my_mind": "a positive net Sharpe in at least 7 of 10 fresh markets AND a net edge that survives removing the delisting days"
+  },
+  "residual reversal (large-cap)": {
+    "idea": "residual reversal (large-cap): planted 5-day reversal: real, fast, dies after costs",
+    "test": "policy-v1 at identical costs; net Sharpe -1.46 (95% CI -1.99 to -0.92), 2x costs -4.07, 10 fresh markets: median -1.48",
+    "N": 236,
+    "verdict": "KILL",
+    "what_would_change_my_mind": "costs below about half of today's per-unit cost, or a faster execution venue; nothing in the signal itself"
+  },
+  "value (B/P, filing lag)": {
+    "idea": "value (B/P, filing lag): planted value premium with a 4-year bleed (simulated)",
+    "test": "policy-v1 at identical costs; net Sharpe 0.17 (95% CI -0.43 to 0.79), 2x costs -0.06, 10 fresh markets: median 0.28",
+    "N": 236,
+    "verdict": "KILL",
+    "what_would_change_my_mind": "a pre-registered second world in which the same premium survives, and a drawdown rule decided before the next bleed"
+  },
+  "event drift (timestamp join)": {
+    "idea": "event drift (timestamp join): planted post-event drift (simulated)",
+    "test": "policy-v1 at identical costs; net Sharpe 1.53 (95% CI 0.98 to 2.10), 2x costs 0.84, 10 fresh markets: median 1.76",
+    "N": 236,
+    "verdict": "HOLD",
+    "what_would_change_my_mind": "real announcement timestamps, with the drift still there after costs on out-of-sample quarters"
+  },
+  "short variance sleeve": {
+    "idea": "short variance sleeve: planted variance risk premium by ASSUMPTION m = 1.15 (simulated)",
+    "test": "policy-v1 at identical costs; net Sharpe 0.63 (95% CI 0.07 to 1.31), 2x costs 0.26, 10 fresh markets: median 0.43",
+    "N": 236,
+    "verdict": "KILL",
+    "what_would_change_my_mind": "a tail gate in the policy (worst day against average earnings) and a payoff test on real option data"
+  },
+  "breakout 20/10 (Strategy Zero)": {
+    "idea": "breakout 20/10 (Strategy Zero): no edge planted",
+    "test": "policy-v1 at identical costs; net Sharpe 0.01 (95% CI -0.56 to 0.58), 2x costs -0.43, 10 fresh markets: median -0.01",
+    "N": 236,
+    "verdict": "KILL",
+    "what_would_change_my_mind": "nothing: killed in Course 1 and again here"
+  },
+  "raw 5-day reversal": {
+    "idea": "raw 5-day reversal: planted 5-day reversal: real, fast, dies after costs",
+    "test": "policy-v1 at identical costs; net Sharpe -8.37 (95% CI -9.01 to -7.74), 2x costs -17.21, 10 fresh markets: median -7.79",
+    "N": 236,
+    "verdict": "KILL",
+    "what_would_change_my_mind": "nothing at these costs: real but too fast"
+  }
+}

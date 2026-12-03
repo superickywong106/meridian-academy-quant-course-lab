@@ -1,0 +1,16 @@
+{
+  "denied_tool_calls_by_setup": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 45
+  },
+  "fixed_clock": "2026-11-04T00:00:00Z",
+  "label": "SIMULATED agent behaviour on the I6.4 proposal pool; stylised, not a measured rate",
+  "nightly_budget_proposals": 1000,
+  "nights": 5,
+  "pool_trials": 10000,
+  "unit_costs_illustrative": {
+    "cpu_min_per_proposal": 0.03,
+    "usd_per_proposal": 0.012
+  }
+}

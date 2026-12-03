@@ -1,0 +1,11 @@
+years_of_live_data,realised_sharpe_for_t2,table,true_sharpe,years_for_t2
+1,2,realised_needed,,
+2,1.41421,realised_needed,,
+3,1.1547,realised_needed,,
+4,1,realised_needed,,
+5,0.894427,realised_needed,,
+10,0.632456,realised_needed,,
+,,years_needed,0.5,16
+,,years_needed,1,4
+,,years_needed,1.5,1.77778
+,,years_needed,2,1

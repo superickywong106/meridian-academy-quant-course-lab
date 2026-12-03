@@ -1,0 +1,252 @@
+{
+  "setup": {
+    "label": "SIMULATED headlines and a SIMULATED model; no real model is called",
+    "n_items": 80659,
+    "n_items_tradable_cap_ge_3bn": 31844,
+    "items_per_year_tradable": 2450.0,
+    "memory_strength_hosted_model": 0.15,
+    "cutoff": "start of Y09 (not used in this lesson)",
+    "share_mixed_headlines_pct": 34.8,
+    "tokens_per_item_one_pass": 199.0
+  },
+  "scorers": [
+    {
+      "scorer": "lexicon",
+      "ic_tradable_drift": 0.0232,
+      "ic_untradable_reaction": 0.0159,
+      "gross_sharpe": 0.88,
+      "net_sharpe": 0.03,
+      "se": 0.29,
+      "net_cagr_pct": -0.1,
+      "turnover_x_per_year": 77.1,
+      "items_traded_share_pct": 42.6
+    },
+    {
+      "scorer": "llm_p1",
+      "ic_tradable_drift": 0.1183,
+      "ic_untradable_reaction": 0.0619,
+      "gross_sharpe": 3.43,
+      "net_sharpe": 2.69,
+      "se": 0.62,
+      "net_cagr_pct": 27.4,
+      "turnover_x_per_year": 72.6,
+      "items_traded_share_pct": 31.8
+    },
+    {
+      "scorer": "llm_p2",
+      "ic_tradable_drift": 0.1186,
+      "ic_untradable_reaction": 0.0616,
+      "gross_sharpe": 3.29,
+      "net_sharpe": 2.55,
+      "se": 0.6,
+      "net_cagr_pct": 26.1,
+      "turnover_x_per_year": 73.0,
+      "items_traded_share_pct": 31.7
+    },
+    {
+      "scorer": "llm_p3",
+      "ic_tradable_drift": 0.1139,
+      "ic_untradable_reaction": 0.0623,
+      "gross_sharpe": 3.01,
+      "net_sharpe": 2.27,
+      "se": 0.55,
+      "net_cagr_pct": 22.8,
+      "turnover_x_per_year": 73.2,
+      "items_traded_share_pct": 31.8
+    },
+    {
+      "scorer": "llm_avg3",
+      "ic_tradable_drift": 0.1256,
+      "ic_untradable_reaction": 0.0664,
+      "gross_sharpe": 3.53,
+      "net_sharpe": 2.77,
+      "se": 0.64,
+      "net_cagr_pct": 28.2,
+      "turnover_x_per_year": 72.9,
+      "items_traded_share_pct": 31.6
+    },
+    {
+      "scorer": "llm_agree3",
+      "ic_tradable_drift": 0.1221,
+      "ic_untradable_reaction": 0.0651,
+      "gross_sharpe": 3.53,
+      "net_sharpe": 2.78,
+      "se": 0.64,
+      "net_cagr_pct": 28.2,
+      "turnover_x_per_year": 72.9,
+      "items_traded_share_pct": 22.0
+    }
+  ],
+  "paraphrase": [
+    {
+      "stat": "rank correlation p1-p2",
+      "value": 0.788
+    },
+    {
+      "stat": "rank correlation p1-p3",
+      "value": 0.792
+    },
+    {
+      "stat": "rank correlation p2-p3",
+      "value": 0.789
+    },
+    {
+      "stat": "share of items where all 3 prompts agree on the sign (%)",
+      "value": 69.9
+    },
+    {
+      "stat": "IC with tradable drift, items where all agree",
+      "value": 0.1482
+    },
+    {
+      "stat": "IC with tradable drift, items where they disagree",
+      "value": 0.0389
+    }
+  ],
+  "mixed": [
+    {
+      "headlines": "clean",
+      "share_pct": 65.4,
+      "ic_lexicon": 0.0266,
+      "ic_llm_avg3": 0.1248
+    },
+    {
+      "headlines": "mixed (a cue of the opposite sign in a minor clause)",
+      "share_pct": 34.6,
+      "ic_lexicon": 0.018,
+      "ic_llm_avg3": 0.1271
+    }
+  ],
+  "cost": [
+    {
+      "scorer": "lexicon",
+      "capital": "alex_50k",
+      "tokens_per_item": 0.0,
+      "items_scored_per_year": 2450.0,
+      "million_tokens_per_year": 0.0,
+      "net_return_pct_per_year": 0.2,
+      "net_pnl_usd_per_year": 108.0,
+      "pnl_usd_per_1000_items": 44.0,
+      "breakeven_usd_per_million_tokens": NaN
+    },
+    {
+      "scorer": "lexicon",
+      "capital": "sleeve_50m",
+      "tokens_per_item": 0.0,
+      "items_scored_per_year": 2450.0,
+      "million_tokens_per_year": 0.0,
+      "net_return_pct_per_year": 0.2,
+      "net_pnl_usd_per_year": 108144.0,
+      "pnl_usd_per_1000_items": 44149.0,
+      "breakeven_usd_per_million_tokens": NaN
+    },
+    {
+      "scorer": "llm_p1",
+      "capital": "alex_50k",
+      "tokens_per_item": 199.0,
+      "items_scored_per_year": 2450.0,
+      "million_tokens_per_year": 0.49,
+      "net_return_pct_per_year": 24.7,
+      "net_pnl_usd_per_year": 12335.0,
+      "pnl_usd_per_1000_items": 5036.0,
+      "breakeven_usd_per_million_tokens": 25280.7
+    },
+    {
+      "scorer": "llm_p1",
+      "capital": "sleeve_50m",
+      "tokens_per_item": 199.0,
+      "items_scored_per_year": 2450.0,
+      "million_tokens_per_year": 0.49,
+      "net_return_pct_per_year": 24.7,
+      "net_pnl_usd_per_year": 12335419.0,
+      "pnl_usd_per_1000_items": 5035813.0,
+      "breakeven_usd_per_million_tokens": 25280717.3
+    },
+    {
+      "scorer": "llm_avg3",
+      "capital": "alex_50k",
+      "tokens_per_item": 598.0,
+      "items_scored_per_year": 2450.0,
+      "million_tokens_per_year": 1.46,
+      "net_return_pct_per_year": 25.3,
+      "net_pnl_usd_per_year": 12641.0,
+      "pnl_usd_per_1000_items": 5160.0,
+      "breakeven_usd_per_million_tokens": 8635.5
+    },
+    {
+      "scorer": "llm_avg3",
+      "capital": "sleeve_50m",
+      "tokens_per_item": 598.0,
+      "items_scored_per_year": 2450.0,
+      "million_tokens_per_year": 1.46,
+      "net_return_pct_per_year": 25.3,
+      "net_pnl_usd_per_year": 12640757.0,
+      "pnl_usd_per_1000_items": 5160465.0,
+      "breakeven_usd_per_million_tokens": 8635496.6
+    }
+  ],
+  "cost_curve": [
+    {
+      "cost_usd_per_1000_items": 0,
+      "net_sharpe_alex_50k": 2.77,
+      "net_sharpe_sleeve_50m": 2.77
+    },
+    {
+      "cost_usd_per_1000_items": 1,
+      "net_sharpe_alex_50k": 2.77,
+      "net_sharpe_sleeve_50m": 2.77
+    },
+    {
+      "cost_usd_per_1000_items": 3,
+      "net_sharpe_alex_50k": 2.77,
+      "net_sharpe_sleeve_50m": 2.77
+    },
+    {
+      "cost_usd_per_1000_items": 10,
+      "net_sharpe_alex_50k": 2.77,
+      "net_sharpe_sleeve_50m": 2.77
+    },
+    {
+      "cost_usd_per_1000_items": 30,
+      "net_sharpe_alex_50k": 2.76,
+      "net_sharpe_sleeve_50m": 2.77
+    },
+    {
+      "cost_usd_per_1000_items": 100,
+      "net_sharpe_alex_50k": 2.72,
+      "net_sharpe_sleeve_50m": 2.77
+    },
+    {
+      "cost_usd_per_1000_items": 300,
+      "net_sharpe_alex_50k": 2.61,
+      "net_sharpe_sleeve_50m": 2.77
+    },
+    {
+      "cost_usd_per_1000_items": 1000,
+      "net_sharpe_alex_50k": 2.24,
+      "net_sharpe_sleeve_50m": 2.77
+    },
+    {
+      "cost_usd_per_1000_items": 3000,
+      "net_sharpe_alex_50k": 1.16,
+      "net_sharpe_sleeve_50m": 2.77
+    },
+    {
+      "cost_usd_per_1000_items": 10000,
+      "net_sharpe_alex_50k": -2.6,
+      "net_sharpe_sleeve_50m": 2.77
+    }
+  ],
+  "cache": {
+    "duplicate_text_share_pct": 66.0,
+    "key": "sha256(text)[:12] + model id + prompt version"
+  },
+  "read_me": {
+    "llm_avg3_net_sharpe": 2.77,
+    "lexicon_net_sharpe": 0.03,
+    "single_prompt_net_sharpe_range": [
+      2.27,
+      2.69
+    ]
+  }
+}

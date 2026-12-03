@@ -1,0 +1,55 @@
+{
+  "label": "ILLUSTRATIVE timing inputs; SIM kill drill and chaos matrix; not a reconstruction of any firm",
+  "n_incidents": 20000,
+  "seed": 3,
+  "kill_drill_runaway_book": {
+    "minutes_to_flat_p50": 56.1,
+    "minutes_to_flat_p95": 5288.0,
+    "share_flat_within_60min": 0.51,
+    "share_flat_within_1_session": 0.82
+  },
+  "calm_year_daily_sigma_pct": 1.1442515551208614,
+  "clock": [
+    {
+      "protocol": "1 inbox email, diagnose first",
+      "first_sell_p50_min": 62.1893560688,
+      "first_sell_p90_min": 126.5526636168,
+      "median_name_flat_p50_min": 118.2893560688,
+      "median_name_flat_p90_min": 182.6526636168,
+      "share_selling_within_10_min_pct": 0.03
+    },
+    {
+      "protocol": "2 page, diagnose first",
+      "first_sell_p50_min": 33.1145605397,
+      "first_sell_p90_min": 76.7653621709,
+      "median_name_flat_p50_min": 89.2145605397,
+      "median_name_flat_p90_min": 132.8653621709,
+      "share_selling_within_10_min_pct": 2.0
+    },
+    {
+      "protocol": "3 page, flatten first",
+      "first_sell_p50_min": 5.6883926977,
+      "first_sell_p90_min": 7.9233512588,
+      "median_name_flat_p50_min": 61.7883926977,
+      "median_name_flat_p90_min": 64.0233512588,
+      "share_selling_within_10_min_pct": 98.2
+    }
+  ],
+  "saving_first_sell_p50_min_flatten_vs_diagnose": 27.426167842023865,
+  "saving_first_sell_p50_min_flatten_vs_email": 56.500963371113684,
+  "chaos": {
+    "faults": 14,
+    "needing_a_person": 3,
+    "names": [
+      "duplicate_fill_new_exec_id",
+      "lost_ack_new_id_retry_BUG",
+      "short_recall_buy_in"
+    ]
+  },
+  "runaway_leaks_x_nav_at_60s": {
+    "no controls (60 s mark)": 44.8337,
+    "notional-per-minute cap": 1.1371,
+    "position limits": 0.7906,
+    "heartbeat kill only": 0.6515
+  }
+}

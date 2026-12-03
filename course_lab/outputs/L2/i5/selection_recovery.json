@@ -1,0 +1,158 @@
+{
+  "week": {
+    "univariate": {
+      "top10_signal_family": 6,
+      "top10_pure_noise": 4,
+      "best_noise_rank": 1,
+      "planted_rev_rank": 5,
+      "planted_mom_rank": 12,
+      "top5": [
+        "noise_12",
+        "mom",
+        "copy_rev_02",
+        "noise_37",
+        "planted_rev"
+      ]
+    },
+    "gain": {
+      "top10_signal_family": 4,
+      "top10_pure_noise": 5,
+      "best_noise_rank": 2,
+      "planted_rev_rank": 72,
+      "planted_mom_rank": 41,
+      "top5": [
+        "vol",
+        "noise_57",
+        "rev",
+        "noise_33",
+        "mom"
+      ]
+    },
+    "permutation": {
+      "top10_signal_family": 4,
+      "top10_pure_noise": 6,
+      "best_noise_rank": 2,
+      "planted_rev_rank": 1,
+      "planted_mom_rank": 52,
+      "top5": [
+        "planted_rev",
+        "noise_58",
+        "noise_37",
+        "noise_30",
+        "noise_23"
+      ]
+    },
+    "shap": {
+      "top10_signal_family": 3,
+      "top10_pure_noise": 6,
+      "best_noise_rank": 3,
+      "planted_rev_rank": 29,
+      "planted_mom_rank": 19,
+      "top5": [
+        "vol",
+        "copy_mom_05",
+        "noise_56",
+        "noise_29",
+        "noise_55"
+      ]
+    },
+    "lasso_path": {
+      "top10_signal_family": 3,
+      "top10_pure_noise": 6,
+      "best_noise_rank": 1,
+      "planted_rev_rank": 8,
+      "planted_mom_rank": 43,
+      "top5": [
+        "noise_36",
+        "noise_12",
+        "mom",
+        "noise_37",
+        "noise_35"
+      ]
+    },
+    "meta": {
+      "n_sel": 183564,
+      "n_fit": 134614,
+      "n_val": 47997,
+      "val_corr_of_importance_model": -0.00046848048155715517
+    }
+  },
+  "month": {
+    "univariate": {
+      "top10_signal_family": 6,
+      "top10_pure_noise": 2,
+      "best_noise_rank": 7,
+      "planted_rev_rank": 37,
+      "planted_mom_rank": 4,
+      "top5": [
+        "mom",
+        "size",
+        "copy_mom_01",
+        "planted_mom",
+        "copy_mom_02"
+      ]
+    },
+    "gain": {
+      "top10_signal_family": 1,
+      "top10_pure_noise": 7,
+      "best_noise_rank": 2,
+      "planted_rev_rank": 62,
+      "planted_mom_rank": 14,
+      "top5": [
+        "vol",
+        "sticky_05",
+        "sticky_02",
+        "sticky_09",
+        "sticky_01"
+      ]
+    },
+    "permutation": {
+      "top10_signal_family": 4,
+      "top10_pure_noise": 6,
+      "best_noise_rank": 1,
+      "planted_rev_rank": 47,
+      "planted_mom_rank": 5,
+      "top5": [
+        "sticky_02",
+        "sticky_06",
+        "sticky_07",
+        "sticky_01",
+        "planted_mom"
+      ]
+    },
+    "shap": {
+      "top10_signal_family": 1,
+      "top10_pure_noise": 7,
+      "best_noise_rank": 3,
+      "planted_rev_rank": 63,
+      "planted_mom_rank": 19,
+      "top5": [
+        "mom",
+        "vol",
+        "sticky_01",
+        "sticky_02",
+        "sticky_09"
+      ]
+    },
+    "lasso_path": {
+      "top10_signal_family": 2,
+      "top10_pure_noise": 6,
+      "best_noise_rank": 4,
+      "planted_rev_rank": 49,
+      "planted_mom_rank": 31,
+      "top5": [
+        "mom",
+        "size",
+        "vol",
+        "sticky_04",
+        "sticky_07"
+      ]
+    },
+    "meta": {
+      "n_sel": 182083,
+      "n_fit": 133199,
+      "n_val": 46516,
+      "val_corr_of_importance_model": 0.0007016315416727216
+    }
+  }
+}

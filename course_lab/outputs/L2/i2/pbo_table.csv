@@ -1,0 +1,7 @@
+grid,n_configs,n_blocks,n_combos,block_days,pbo,prob_oos_loss,winner_is_sharpe_ann,winner_oos_sharpe_ann,top_winner,top_winner_share,distinct_winners,effective_n
+breakout,60,16,12870,189,0.0000,0.2129,0.3245,0.2712,high10_hold20,0.7205,4,1.1781
+ma,50,16,12870,189,0.2873,0.0450,0.8451,0.5180,ma40_200,0.2792,23,1.5640
+ma_active,50,16,12870,189,0.2713,0.6135,0.2563,-0.1413,ma40_200,0.3321,22,2.1146
+momentum,28,16,12870,189,0.1200,0.0956,0.8602,0.4716,mom200_skip0,0.4887,18,2.5067
+registry_89,89,16,12870,189,0.0224,0.1872,0.8998,0.3370,mom200_skip0,0.4451,21,2.3244
+coin_flips_1000,1000,16,3000,78,0.5620,0.5700,2.1443,-0.0845,flip947,0.1280,136,57.4995

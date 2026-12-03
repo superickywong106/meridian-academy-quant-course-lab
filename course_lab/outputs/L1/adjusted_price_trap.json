@@ -1,0 +1,22 @@
+{
+  "rule": "Each month-end, equal-weight every stock priced under $15; hold one month.",
+  "using_prices_as_they_were": {
+    "sharpe": 0.09,
+    "cagr_pct": -0.1,
+    "vol_pct": 18.4,
+    "max_dd_pct": -57.3,
+    "longest_underwater_days": 2199,
+    "final_wealth": 0.992
+  },
+  "using_vendor_split_adjusted_prices": {
+    "sharpe": 0.28,
+    "cagr_pct": 3.5,
+    "vol_pct": 18.7,
+    "max_dd_pct": -53.4,
+    "longest_underwater_days": 1948,
+    "final_wealth": 1.507
+  },
+  "share_of_picks_that_later_split_vendor_pct": 15.8,
+  "share_of_picks_that_later_split_asof_pct": 5.1,
+  "total_splits": 165
+}

@@ -1,0 +1,37 @@
+{
+  "as_of": "2026-11-04T00:00:00Z",
+  "equity": 5000000.0,
+  "rank_corr_day441_vs_day440": 0.9911956127824512,
+  "sweep": [
+    {
+      "cagr_pct": 10.1,
+      "lag_days": 0,
+      "net_sharpe": 1.12
+    },
+    {
+      "cagr_pct": 7.9,
+      "lag_days": 1,
+      "net_sharpe": 0.89
+    },
+    {
+      "cagr_pct": 9.0,
+      "lag_days": 2,
+      "net_sharpe": 1.0
+    },
+    {
+      "cagr_pct": 7.7,
+      "lag_days": 3,
+      "net_sharpe": 0.88
+    },
+    {
+      "cagr_pct": 5.6,
+      "lag_days": 5,
+      "net_sharpe": 0.66
+    },
+    {
+      "cagr_pct": 4.3,
+      "lag_days": 10,
+      "net_sharpe": 0.51
+    }
+  ]
+}

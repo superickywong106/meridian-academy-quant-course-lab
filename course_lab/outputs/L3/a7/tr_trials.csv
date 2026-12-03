@@ -1,0 +1,5 @@
+variants_tried,p_best_sharpe_gt_1,expected_best_sharpe,backtest_years
+1,0.0767,-0.00245531,2
+7,0.43475,0.959055,2
+20,0.8022,1.32376,2
+100,0.99975,1.77979,2

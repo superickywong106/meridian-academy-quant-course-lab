@@ -1,0 +1,42 @@
+# SKETCH. NOT EXECUTED in this repository: there is no GitHub runner here.
+# What WAS run end to end is the command in the `repro` step: `make -f course_lab/demos/e10_2_Makefile fresh`.
+# To use it: copy to .github/workflows/repro.yml in YOUR repo, read every line, and pin every `uses:` by commit SHA.
+# Action versions were not verified for this course; a moving tag is code you did not review.
+name: repro
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 5 * * 1"        # weekly, so the day a dependency or a data file changes underneath you shows up as a red build
+
+permissions:
+  contents: read                # least privilege: this job reads code and needs nothing else
+
+jobs:
+  repro:
+    runs-on: ubuntu-latest      # a clean machine every time: nothing cached on "your laptop" can help you here
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@<PIN-A-COMMIT-SHA>
+
+      - name: Install uv (official installer; see docs.astral.sh/uv for the current method)
+        run: curl -LsSf https://astral.sh/uv/install.sh | sh && echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+
+      - name: Clone-to-result, the same command a human runs
+        run: make -f course_lab/demos/e10_2_Makefile fresh      # locked install -> tests (warnings are errors) -> Lie Ledger vs golden files
+
+      - name: Canary, the check must be able to fail
+        run: make -f course_lab/demos/e10_2_Makefile canary     # rebuilds a different world; this step is green only if the golden check went red
+
+      - name: Keep the evidence
+        if: always()
+        uses: actions/upload-artifact@<PIN-A-COMMIT-SHA>
+        with:
+          name: repro-report
+          path: course_lab/outputs/L1/e10/repro_build/repro_report.json
+
+# Also set in the repository settings (not in this file):
+#   - branch protection on main: this job is a REQUIRED check
+#   - CODEOWNERS: a human must approve any change to the golden files (course_lab/outputs/**), to this workflow and to the Makefile

@@ -1,0 +1,6 @@
+standardization,max_abs_weight_difference,passed
+full-sample per-stock z-score (own-history signal),0.04255,False
+expanding per-stock z-score (own-history signal),0.00000,True
+rolling-252 per-stock z-score (own-history signal),0.00000,True
+cross-sectional z-score (momentum),0.00000,True
+no standardization (momentum),0.00000,True

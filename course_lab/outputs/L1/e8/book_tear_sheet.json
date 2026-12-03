@@ -1,0 +1,131 @@
+{
+  "spec": {
+    "frequency": "daily",
+    "annualisation": 252,
+    "std": "ddof=1",
+    "compounding": "compounded wealth",
+    "drawdown_peak": "includes the starting $1",
+    "risk_free": 0.0,
+    "window": "Y01-Y12, 3,024 days (Y00 is warm-up)",
+    "toolkit": "course_lab/toolkit/quantkit.py"
+  },
+  "book": "risk parity (equal risk contribution) of momentum, trend, market; 252-day trailing window, monthly rebalance, no leverage",
+  "headline_net": {
+    "sharpe": 0.72,
+    "cagr_pct": 6.7,
+    "vol_pct": 9.7,
+    "max_dd_pct": -19.7,
+    "longest_underwater_days": 709,
+    "final_wealth": 2.182
+  },
+  "sleeves_net": {
+    "momentum": {
+      "sharpe": 0.54,
+      "cagr_pct": 4.8,
+      "vol_pct": 9.4,
+      "max_dd_pct": -16.0,
+      "longest_underwater_days": 724,
+      "final_wealth": 1.749
+    },
+    "trend": {
+      "sharpe": 0.43,
+      "cagr_pct": 6.3,
+      "vol_pct": 18.1,
+      "max_dd_pct": -43.1,
+      "longest_underwater_days": 889,
+      "final_wealth": 2.089
+    },
+    "market": {
+      "sharpe": 0.5,
+      "cagr_pct": 7.5,
+      "vol_pct": 17.4,
+      "max_dd_pct": -46.9,
+      "longest_underwater_days": 922,
+      "final_wealth": 2.372
+    }
+  },
+  "avg_weights_pct": {
+    "momentum": 55.4,
+    "trend": 21.4,
+    "market": 23.2
+  },
+  "realised_risk_share_pct": {
+    "momentum": 33.1,
+    "trend": 33.6,
+    "market": 33.3
+  },
+  "correlation_raw": {
+    "momentum": {
+      "momentum": 1.0,
+      "trend": 0.1,
+      "market": 0.03
+    },
+    "trend": {
+      "momentum": 0.1,
+      "trend": 1.0,
+      "market": 0.97
+    },
+    "market": {
+      "momentum": 0.03,
+      "trend": 0.97,
+      "market": 1.0
+    }
+  },
+  "correlation_after_removing_market": {
+    "momentum": {
+      "momentum": 1.0,
+      "trend": 0.28
+    },
+    "trend": {
+      "momentum": 0.28,
+      "trend": 1.0
+    }
+  },
+  "costs": {
+    "book_gross_mean_return_pct_per_year": 11.23,
+    "book_cost_drag_pct_per_year": 4.25,
+    "costs_as_share_of_gross_pct": 37.9,
+    "book_gross_sharpe": 1.16,
+    "book_net_sharpe_at_2x_sleeve_costs": 0.28,
+    "cost_model": "half-spread only (GTM); NO market impact, NO financing, NO fees"
+  },
+  "capacity": {
+    "momentum_sleeve": {
+      "median_trade_pct_of_adv_per_1m_aum": 0.1876,
+      "aum_musd_where_1_in_20_trades_exceeds_10pct_of_adv": 4.9,
+      "aum_musd_where_median_trade_is_1pct_of_adv": 5.3,
+      "n_trades_measured": 26472
+    },
+    "trend_sleeve": {
+      "median_trade_pct_of_adv_per_1m_aum": 0.0002,
+      "aum_musd_where_1_in_20_trades_exceeds_10pct_of_adv": 2106.8,
+      "aum_musd_where_median_trade_is_1pct_of_adv": 4558.6,
+      "n_trades_measured": 655038
+    },
+    "market_sleeve": "not modelled: the market factor is an index proxy, not a basket of the simulated stocks",
+    "book_note": "the momentum sleeve is the capacity-limited one; at the risk-parity weights it carries 55.4% of book capital, so the book-level ceiling is the sleeve ceiling divided by that share"
+  },
+  "book_aum_ceiling_musd_1_in_20_trades_over_10pct_adv": 8.8,
+  "crash_window": {
+    "definition": "the 45 days from index 1335 (Y05)",
+    "sleeves_return_pct": {
+      "momentum": 21.5,
+      "trend": -11.6,
+      "market": -12.3
+    },
+    "book_return_pct": 8.1
+  },
+  "risk_log_summary": {
+    "quarters": 47,
+    "mean_ratio_realised_over_predicted": 1.03,
+    "median_ratio": 1.01,
+    "min_ratio": 0.46,
+    "max_ratio": 2.37,
+    "quarters_realised_above_predicted": 24
+  },
+  "first_live_day_index": {
+    "momentum": 131,
+    "trend": 201,
+    "market": 0
+  }
+}

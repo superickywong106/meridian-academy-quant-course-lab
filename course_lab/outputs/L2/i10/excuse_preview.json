@@ -1,0 +1,7 @@
+{
+  "event_drift_pbo": 0.229,
+  "pbo_limit": 0.2,
+  "other_v1_lines_failing": 0,
+  "verdict_under_policy_v1_if_limit_moved_to_0_25": "PROMOTE",
+  "verdict_on_record": "HOLD"
+}

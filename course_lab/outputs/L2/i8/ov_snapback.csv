@@ -1,0 +1,9 @@
+world,overlay,rebound_window_60d_return_pct,market_in_window_pct,net_sharpe,max_dd_pct
+base world,none,2.9558,-6.0540,1.4595,-5.2000
+base world,O1 volatility scaling,2.2939,-6.0540,1.3307,-4.3000
+base world,O2 drawdown-state de-gross,2.9558,-6.0540,1.4595,-5.2000
+base world,O4 panic rule (I4.1),1.4757,-6.0540,1.3857,-5.2000
+snap-back world (assumed),none,-4.5445,15.8566,1.3086,-6.4000
+snap-back world (assumed),O1 volatility scaling,-3.5761,15.8566,1.1976,-5.7000
+snap-back world (assumed),O2 drawdown-state de-gross,-4.5445,15.8566,1.3086,-6.4000
+snap-back world (assumed),O4 panic rule (I4.1),-2.2896,15.8566,1.2797,-5.2000

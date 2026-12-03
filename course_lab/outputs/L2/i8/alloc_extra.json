@@ -1,0 +1,17 @@
+{
+  "set_level_effective_bets_of_the_five": 2.274833236597637,
+  "market_net_sharpe_same_days": 0.5709343303054348,
+  "market_crash_window_pct": -12.322069392307633,
+  "correlation_trend_family_min": 0.9809814246957731,
+  "gated_strategies": [
+    "momentum",
+    "event_drift"
+  ],
+  "verdicts": {
+    "breakout": "KILL",
+    "ma_cross_50_200": "UNTESTED",
+    "ts_momentum_60": "UNTESTED",
+    "momentum": "HOLD",
+    "event_drift": "HOLD"
+  }
+}

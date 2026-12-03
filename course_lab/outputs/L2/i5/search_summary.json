@@ -1,0 +1,108 @@
+{
+  "n_trials": 200,
+  "registry_verify": "200 rows, chain intact",
+  "anchor": [
+    200,
+    "c8d7572670cb"
+  ],
+  "diag_rows": 206,
+  "diag_verify": "206 rows, chain intact",
+  "windows": {
+    "fit_through_day": 1512,
+    "validation_days": [
+      1537,
+      2268
+    ],
+    "holdout_days": [
+      2293,
+      3275
+    ]
+  },
+  "best_trial": {
+    "trial": 189,
+    "params": {
+      "learning_rate": 0.012543085068557499,
+      "num_leaves": 4,
+      "min_child_samples": 1057,
+      "reg_lambda": 8.76005394489124,
+      "reg_alpha": 0.0831951195053202,
+      "colsample_bytree": 0.8293328107758854,
+      "subsample": 0.4497503039457822
+    },
+    "trees_kept": 89,
+    "validation_net": 0.34,
+    "validation_net_2x": -0.22,
+    "validation_ci95": [
+      -0.81,
+      1.57
+    ],
+    "holdout_net": 0.95,
+    "holdout_net_2x": 0.62,
+    "holdout_ci95": [
+      -0.03,
+      1.96
+    ],
+    "cite_validation": "net Sharpe 0.34  N=189  run 49a289279bb1 on d-ff4b918aeac1"
+  },
+  "deflated_sharpe": {
+    "N": 200,
+    "dsr": 0.082,
+    "sr_annual": 0.34,
+    "expected_best_of_N_skill_free": 1.16,
+    "cross_trial_sd": 0.42,
+    "t_stat": 0.59,
+    "psr_vs_zero": 0.721,
+    "years": 2.9,
+    "dsr_if_N_were_1": 0.721,
+    "effective_n_of_the_200": 1.5,
+    "dsr_at_effective_n": 0.585,
+    "expected_best_at_effective_n": 0.22
+  },
+  "pbo_of_the_200": {
+    "pbo": 0.188,
+    "combos": 3000,
+    "mean_is_sharpe_pp": 0.0386,
+    "mean_oos_sharpe_pp": -0.0065,
+    "prob_oos_loss": 0.539
+  },
+  "validation_vs_holdout": {
+    "spearman_rho": 0.398,
+    "p": 0.0,
+    "median_val_net": -0.33,
+    "median_hold_net": 0.88,
+    "p5_val": -1.28,
+    "p95_val": 0.14,
+    "p5_hold": -0.09,
+    "p95_hold": 1.25,
+    "share_hold_net_positive_pct": 93.0,
+    "share_hold_net_2x_positive_pct": 79.5,
+    "best_hold_net": 1.46,
+    "best_hold_trial": 177
+  },
+  "house_default": {
+    "params": {
+      "learning_rate": 0.03,
+      "num_leaves": 7,
+      "min_child_samples": 5000,
+      "reg_lambda": 10.0,
+      "reg_alpha": 0.0,
+      "colsample_bytree": 0.8,
+      "subsample": 0.7
+    },
+    "validation_net": 0.34,
+    "holdout_net": 0.66,
+    "holdout_net_2x": 0.22,
+    "rank_of_house_validation_among_201": 1
+  },
+  "knob_importance_fanova": {
+    "num_leaves": 0.4394896969065244,
+    "colsample_bytree": 0.1776053549570752,
+    "min_child_samples": 0.16060191826935064,
+    "learning_rate": 0.11430341305270421,
+    "subsample": 0.06961197177872772,
+    "reg_lambda": 0.029625671906367144,
+    "reg_alpha": 0.008761973129250722
+  },
+  "n_trials_to_beat_house_on_validation": -1,
+  "runtime_seconds": 470
+}

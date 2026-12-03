@@ -1,0 +1,214 @@
+{
+  "oracle_positions": {
+    "decile": {
+      "gross_sharpe": -0.04,
+      "net_sharpe": -4.38,
+      "net_sharpe_2x_costs": -6.3,
+      "net_cagr_pct": -29.4,
+      "net_max_dd_pct": -97.0,
+      "turnover_x_per_year": 181.3,
+      "edge_bps_per_unit_traded": -0.1,
+      "cost_bps_per_unit_traded": 18.9,
+      "break_even_cost_multiple": -0.01
+    },
+    "rank_weighted": {
+      "gross_sharpe": 0.74,
+      "net_sharpe": -4.87,
+      "net_sharpe_2x_costs": -6.63,
+      "net_cagr_pct": -20.6,
+      "net_max_dd_pct": -90.1,
+      "turnover_x_per_year": 134.9,
+      "edge_bps_per_unit_traded": 1.9,
+      "cost_bps_per_unit_traded": 18.9,
+      "break_even_cost_multiple": 0.1
+    },
+    "no_trade_band": {
+      "gross_sharpe": 0.04,
+      "net_sharpe": -3.99,
+      "net_sharpe_2x_costs": -6.0,
+      "net_cagr_pct": -26.3,
+      "net_max_dd_pct": -95.3,
+      "turnover_x_per_year": 161.6,
+      "edge_bps_per_unit_traded": 0.2,
+      "cost_bps_per_unit_traded": 18.9,
+      "break_even_cost_multiple": 0.01
+    }
+  },
+  "rules_and_oracle": {
+    "rule_momentum": {
+      "model": "rule_momentum",
+      "ic": 0.0048,
+      "ic_t": 1.62,
+      "icir_weekly": 0.072,
+      "n_weeks": 502,
+      "truth_alignment": 0.178,
+      "accuracy_vs_median_pct": 50.07,
+      "accuracy_traded_deciles_pct": 50.63,
+      "gross_sharpe": 1.32,
+      "net_sharpe": 0.51,
+      "net_sharpe_2x_costs": -0.29,
+      "net_cagr_pct": 4.4,
+      "net_max_dd_pct": -13.8,
+      "turnover_x_per_year": 39.2,
+      "edge_bps_per_unit_traded": 30.7,
+      "cost_bps_per_unit_traded": 18.8,
+      "break_even_cost_multiple": 1.64
+    },
+    "rule_reversal": {
+      "model": "rule_reversal",
+      "ic": 0.0041,
+      "ic_t": 1.55,
+      "icir_weekly": 0.069,
+      "n_weeks": 502,
+      "truth_alignment": 0.889,
+      "accuracy_vs_median_pct": 50.2,
+      "accuracy_traded_deciles_pct": 50.23,
+      "gross_sharpe": -0.47,
+      "net_sharpe": -4.04,
+      "net_sharpe_2x_costs": -6.02,
+      "net_cagr_pct": -31.6,
+      "net_max_dd_pct": -97.8,
+      "turnover_x_per_year": 175.9,
+      "edge_bps_per_unit_traded": -2.2,
+      "cost_bps_per_unit_traded": 19.1,
+      "break_even_cost_multiple": -0.11
+    },
+    "rule_low_vol_artifact": {
+      "model": "rule_low_vol_artifact",
+      "ic": 0.0068,
+      "ic_t": 2.55,
+      "icir_weekly": 0.114,
+      "n_weeks": 502,
+      "truth_alignment": 0.005,
+      "accuracy_vs_median_pct": 50.22,
+      "accuracy_traded_deciles_pct": 50.69,
+      "gross_sharpe": 0.45,
+      "net_sharpe": -0.95,
+      "net_sharpe_2x_costs": -2.23,
+      "net_cagr_pct": -8.6,
+      "net_max_dd_pct": -63.8,
+      "turnover_x_per_year": 66.0,
+      "edge_bps_per_unit_traded": 6.0,
+      "cost_bps_per_unit_traded": 19.0,
+      "break_even_cost_multiple": 0.32
+    },
+    "rule_size_artifact": {
+      "model": "rule_size_artifact",
+      "ic": 0.0013,
+      "ic_t": 0.59,
+      "icir_weekly": 0.026,
+      "n_weeks": 502,
+      "truth_alignment": -0.001,
+      "accuracy_vs_median_pct": 50.04,
+      "accuracy_traded_deciles_pct": 50.05,
+      "gross_sharpe": 0.69,
+      "net_sharpe": 0.52,
+      "net_sharpe_2x_costs": 0.35,
+      "net_cagr_pct": 3.5,
+      "net_max_dd_pct": -15.0,
+      "turnover_x_per_year": 5.3,
+      "edge_bps_per_unit_traded": 91.5,
+      "cost_bps_per_unit_traded": 22.5,
+      "break_even_cost_multiple": 4.07
+    },
+    "noise_column": {
+      "model": "noise_column",
+      "ic": -0.0008,
+      "ic_t": -0.43,
+      "icir_weekly": -0.019,
+      "n_weeks": 502,
+      "truth_alignment": -0.002,
+      "accuracy_vs_median_pct": 50.01,
+      "accuracy_traded_deciles_pct": 49.97,
+      "gross_sharpe": 0.25,
+      "net_sharpe": -4.2,
+      "net_sharpe_2x_costs": -6.24,
+      "net_cagr_pct": -27.9,
+      "net_max_dd_pct": -96.2,
+      "turnover_x_per_year": 180.6,
+      "edge_bps_per_unit_traded": 0.9,
+      "cost_bps_per_unit_traded": 18.8,
+      "break_even_cost_multiple": 0.05
+    },
+    "oracle_planted_alpha": {
+      "model": "oracle_planted_alpha",
+      "ic": 0.0089,
+      "ic_t": 4.3,
+      "icir_weekly": 0.192,
+      "n_weeks": 502,
+      "truth_alignment": 1.0,
+      "accuracy_vs_median_pct": 50.44,
+      "accuracy_traded_deciles_pct": 50.32,
+      "gross_sharpe": -0.04,
+      "net_sharpe": -4.38,
+      "net_sharpe_2x_costs": -6.3,
+      "net_cagr_pct": -29.4,
+      "net_max_dd_pct": -97.0,
+      "turnover_x_per_year": 181.3,
+      "edge_bps_per_unit_traded": -0.1,
+      "cost_bps_per_unit_traded": 18.9,
+      "break_even_cost_multiple": -0.01
+    }
+  },
+  "rule_momentum_y01_y12_check": {
+    "gross_sharpe": 1.32,
+    "net_sharpe": 0.54,
+    "note": "equals outputs/L1/real_edge_momentum.json (gross 1.32 / net 0.54): same rule, same window. The ML tables below score only decision days that have a full label window (up to day 3268), so their rule row covers Y03-Y12."
+  },
+  "truncation_test": {
+    "honest_features_cells_changed": 0,
+    "centered_rev_cells_changed": 1500,
+    "cells_checked_per_feature": 1500,
+    "note": "features recomputed from data cut at day t (t = 800, 1500, 2600) vs full data; 0 changed cells means the future is not used"
+  },
+  "feature_persistence_weekly_rank_corr": {
+    "mom": 0.95,
+    "rev": -0.008,
+    "vol": 0.866,
+    "size": 0.999
+  },
+  "problem": {
+    "rows_stock_weeks": 306905,
+    "decision_days": 628,
+    "oos_weeks": 502,
+    "avg_eligible_stocks_per_week": 488.7,
+    "oos_window": "days 756-3275 (Y03-Y12, 10 years)",
+    "label": "open(t+1) -> open(t+6), same stock, delisting return kept, NaN -> 0",
+    "features": [
+      "mom (t-125 -> t-5)",
+      "rev (t-5 -> t)",
+      "vol (20d)",
+      "size (log cap)",
+      "noise (probe)"
+    ],
+    "gap_days": 10,
+    "retrain": "every 252 days, expanding window"
+  },
+  "ceiling": {
+    "oracle_rank_ic": {
+      "ic": 0.0089,
+      "ic_t": 4.3,
+      "icir_weekly": 0.192,
+      "n_weeks": 502
+    },
+    "true_mom_rank_ic": {
+      "ic": 0.0011,
+      "ic_t": 0.54,
+      "icir_weekly": 0.024,
+      "n_weeks": 502
+    },
+    "true_rev_rank_ic": {
+      "ic": 0.0088,
+      "ic_t": 4.29,
+      "icir_weekly": 0.191,
+      "n_weeks": 502
+    },
+    "oracle_pearson_ic": 0.0069,
+    "oracle_r2_pct": 0.0048,
+    "fundamental_law_math": {
+      "breadth_stock_weeks_per_year": 25413,
+      "sqrt_breadth": 159.4,
+      "ic_x_sqrt_breadth": 1.42
+    }
+  }
+}

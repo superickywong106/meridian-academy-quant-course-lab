@@ -1,0 +1,8 @@
+line,bps_per_unit_traded,drag_pct_per_year_at_38.7x,applies_to
+hk_stamp_duty,10,3.8706,every unit traded (buy and sell)
+hk_hkex_trading_fee,0.565,0.218689,every unit traded (buy and sell)
+hk_sfc_levy,0.27,0.104506,every unit traded (buy and sell)
+hk_afrc_levy,0.015,0.0058059,every unit traded (buy and sell)
+hk_ccass_settlement_fee,0.42,0.162565,every unit traded (buy and sell)
+us_sec_section31 (as of 2026-10-26),0.103,0.0398671,sales only: half of the units traded
+"us_finra_taf (as of 2026-09-30, USD 0.000195/share)",0.0430031,0.0166448,sales only; cap ignored

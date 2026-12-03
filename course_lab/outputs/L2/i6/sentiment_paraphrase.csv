@@ -1,0 +1,7 @@
+stat,value
+rank correlation p1-p2,0.7880
+rank correlation p1-p3,0.7920
+rank correlation p2-p3,0.7890
+share of items where all 3 prompts agree on the sign (%),69.9000
+"IC with tradable drift, items where all agree",0.1482
+"IC with tradable drift, items where they disagree",0.0389

@@ -1,0 +1,18 @@
+course,line,value,what_removed_it,source
+Course 1,"Strategy Zero, as built",2.47,same-bar fills,course_lab/outputs/L1/INDEX.md; E10.5
+Course 1,Line 1: T+1,0.6,E1.2,course_lab/outputs/L1/INDEX.md; E10.5
+Course 1,Line 2: point-in-time universe,0.46,E5.2,course_lab/outputs/L1/INDEX.md; E10.5
+Course 1,Line 3: costs,0.01,E5.2,course_lab/outputs/L1/INDEX.md; E10.5
+Course 1,Lie 4: buy-and-hold on the same years,0.5,E6.4,course_lab/outputs/L1/INDEX.md; E10.5
+Course 2,I8.6 book headline net Sharpe,1.63,verdict HOLD: 3 promote lines open,L2/i10/dossier.json
+Course 2,Pre-flight checks passed (of 11),7,"4 FAIL: pins, kill path, second signature, borrow",demos/i10_5_preflight.py
+Course 2,Trial counter N at the I10 freeze,314,every variant counted,L2/i10/dossier.json
+Course 3,Momentum 120/5: share of gross profit on delisting days (%),64.2,A1.2 locate stress; I4.1,L2/i4/mom_delist_attribution.json
+Course 3,Momentum 120/5 on 10 fresh markets: median net Sharpe,0.13,one path is one draw,L2/i4/mom_seeds.csv
+Course 3,"Desk net Sharpe, all names locatable",1.12,A1.2,L3/a1/locate_stress.json
+Course 3,"Desk net Sharpe, 50% of names not locatable off-peak",0.53,"stress, not an estimate",L3/a1/locate_stress.json
+Course 3,Vectorised twin net Sharpe,1.13,A4.4: 92% of the gap is the model,L3/a3/book_summary.json
+Course 3,Desk paper net Sharpe,1.06,A3.6,L3/a3/book_summary.json
+Course 3,Desk net Sharpe at 2x costs,0.91,A4.4,L3/a4/gap_summary.json
+Course 3,Live months so far,0,no live lane exists yet,L3/a9/a9_5_summary.json
+Course 3,Trial counter N after the A8 sprint,319,A8.6,L3/a8/a8_6_scoreboard.json

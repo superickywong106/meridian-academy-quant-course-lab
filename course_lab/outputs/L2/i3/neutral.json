@@ -1,0 +1,212 @@
+{
+  "base_score": "return from t-125 to t-5 (the Course 1 momentum), weekly decile long-short, gross exposure 2.0, next open",
+  "pipelines": [
+    {
+      "pipeline": "V0 naive: global decile on the raw score",
+      "gross_sharpe": 1.32,
+      "net_sharpe": 0.54,
+      "turnover_x_per_year": 38.7,
+      "cost_drag_pct_per_year": 7.27,
+      "gross_exposure": 2.0,
+      "avg_largest_net_sector_bet_pct": 22.8,
+      "max_largest_net_sector_bet_pct": 54.2,
+      "names_held_avg": 96.9
+    },
+    {
+      "pipeline": "V1 neutralise first: demean the score by sector, then global decile",
+      "gross_sharpe": 1.27,
+      "net_sharpe": 0.41,
+      "turnover_x_per_year": 39.0,
+      "cost_drag_pct_per_year": 7.37,
+      "gross_exposure": 2.0,
+      "avg_largest_net_sector_bet_pct": 7.1,
+      "max_largest_net_sector_bet_pct": 16.7,
+      "names_held_avg": 96.9
+    },
+    {
+      "pipeline": "V2 group rank: rank within sector, then the extremes",
+      "gross_sharpe": 1.4,
+      "net_sharpe": 0.43,
+      "turnover_x_per_year": 42.7,
+      "cost_drag_pct_per_year": 8.05,
+      "gross_exposure": 2.0,
+      "avg_largest_net_sector_bet_pct": 1.1,
+      "max_largest_net_sector_bet_pct": 2.1,
+      "names_held_avg": 96.9
+    },
+    {
+      "pipeline": "V3 neutralise AFTER sizing: demean the naive weights by sector",
+      "gross_sharpe": 1.3,
+      "net_sharpe": 0.02,
+      "turnover_x_per_year": 43.0,
+      "cost_drag_pct_per_year": 8.11,
+      "gross_exposure": 2.0,
+      "avg_largest_net_sector_bet_pct": 0.0,
+      "max_largest_net_sector_bet_pct": 0.0,
+      "names_held_avg": 460.2
+    },
+    {
+      "pipeline": "V4 neutralise AFTER ranking: demean the global ranks by sector",
+      "gross_sharpe": 1.02,
+      "net_sharpe": 0.14,
+      "turnover_x_per_year": 40.4,
+      "cost_drag_pct_per_year": 7.62,
+      "gross_exposure": 2.0,
+      "avg_largest_net_sector_bet_pct": 14.1,
+      "max_largest_net_sector_bet_pct": 26.5,
+      "names_held_avg": 96.9
+    },
+    {
+      "pipeline": "V5 neutral book, then drop names under $0.5bn AFTER the weights",
+      "gross_sharpe": 1.28,
+      "net_sharpe": 0.54,
+      "turnover_x_per_year": 38.0,
+      "cost_drag_pct_per_year": 5.93,
+      "gross_exposure": 1.71,
+      "avg_largest_net_sector_bet_pct": 4.8,
+      "max_largest_net_sector_bet_pct": 10.2,
+      "names_held_avg": 83.0
+    },
+    {
+      "pipeline": "V6 same filter BEFORE ranking: universe = cap >= $0.5bn, then group rank",
+      "gross_sharpe": 1.01,
+      "net_sharpe": 0.22,
+      "turnover_x_per_year": 45.2,
+      "cost_drag_pct_per_year": 6.94,
+      "gross_exposure": 1.99,
+      "avg_largest_net_sector_bet_pct": 1.6,
+      "max_largest_net_sector_bet_pct": 2.8,
+      "names_held_avg": 82.8
+    }
+  ],
+  "naive_cross_checks": {
+    "gross_sharpe": 1.32,
+    "net_sharpe": 0.54,
+    "avg_largest_net_sector_bet_pct_course1": 22.8,
+    "max_course1": 54.2
+  },
+  "most_concentrated_naive_date": {
+    "day": 1355,
+    "year_label": "Y05",
+    "largest_net_sector_bet_pct": 54.2,
+    "sector": 4
+  },
+  "v3_patch": {
+    "share_of_gross_left_in_the_original_decile_names": 0.728,
+    "names_held_avg": 460.2
+  },
+  "feature_ladder": [
+    {
+      "signal": "reversal",
+      "feature": "raw 5-day return",
+      "rebalance_every_days": 1,
+      "ic_next_day": 0.00558,
+      "t_next_day": 4.89,
+      "align_with_planted_signal": 0.91,
+      "gross_sharpe": 0.62,
+      "net_sharpe": -8.33,
+      "turnover_x_per_year": 410.6
+    },
+    {
+      "signal": "reversal",
+      "feature": "sector-relative 5-day return",
+      "rebalance_every_days": 1,
+      "ic_next_day": 0.00711,
+      "t_next_day": 7.51,
+      "align_with_planted_signal": 0.954,
+      "gross_sharpe": 0.6,
+      "net_sharpe": -8.74,
+      "turnover_x_per_year": 407.0
+    },
+    {
+      "signal": "reversal",
+      "feature": "sector-relative, divided by 60-day volatility",
+      "rebalance_every_days": 1,
+      "ic_next_day": 0.00706,
+      "t_next_day": 7.53,
+      "align_with_planted_signal": 0.961,
+      "gross_sharpe": 0.87,
+      "net_sharpe": -9.54,
+      "turnover_x_per_year": 423.7
+    },
+    {
+      "signal": "reversal",
+      "feature": "the planted signal itself (oracle, not tradeable in real life)",
+      "rebalance_every_days": 1,
+      "ic_next_day": 0.00776,
+      "t_next_day": 9.4,
+      "align_with_planted_signal": 1.0,
+      "gross_sharpe": 1.33,
+      "net_sharpe": -10.3,
+      "turnover_x_per_year": 425.5
+    },
+    {
+      "signal": "momentum",
+      "feature": "raw return t-125 to t-5",
+      "rebalance_every_days": 5,
+      "ic_next_day": 0.0034,
+      "t_next_day": 2.84,
+      "align_with_planted_signal": 0.903,
+      "gross_sharpe": 1.32,
+      "net_sharpe": 0.54,
+      "turnover_x_per_year": 38.7
+    },
+    {
+      "signal": "momentum",
+      "feature": "sector-relative return",
+      "rebalance_every_days": 5,
+      "ic_next_day": 0.00241,
+      "t_next_day": 2.44,
+      "align_with_planted_signal": 0.95,
+      "gross_sharpe": 1.27,
+      "net_sharpe": 0.41,
+      "turnover_x_per_year": 39.0
+    },
+    {
+      "signal": "momentum",
+      "feature": "sector-relative, divided by 60-day volatility",
+      "rebalance_every_days": 5,
+      "ic_next_day": 0.00247,
+      "t_next_day": 2.51,
+      "align_with_planted_signal": 0.957,
+      "gross_sharpe": 1.14,
+      "net_sharpe": 0.16,
+      "turnover_x_per_year": 41.0
+    },
+    {
+      "signal": "momentum",
+      "feature": "group rank (rank within sector)",
+      "rebalance_every_days": 5,
+      "ic_next_day": 0.00213,
+      "t_next_day": 2.18,
+      "align_with_planted_signal": 0.945,
+      "gross_sharpe": 1.4,
+      "net_sharpe": 0.43,
+      "turnover_x_per_year": 42.7
+    },
+    {
+      "signal": "momentum",
+      "feature": "the planted signal itself (oracle, not tradeable in real life)",
+      "rebalance_every_days": 5,
+      "ic_next_day": 0.00093,
+      "t_next_day": 1.12,
+      "align_with_planted_signal": 1.0,
+      "gross_sharpe": 1.12,
+      "net_sharpe": 0.02,
+      "turnover_x_per_year": 41.1
+    }
+  ],
+  "truncation": [
+    {
+      "pipeline": "V6: universe filter -> group rank -> decile weights",
+      "max_abs_weight_difference": 0.0,
+      "passed": true
+    }
+  ],
+  "trial_counter": {
+    "n_pipelines_scored": 17,
+    "note": "7 order-of-operations pipelines + the V3 re-run + 9 ladder features; a diagnostic comparison, no winner picked from it"
+  },
+  "untradeable_rule": "market cap < $0.5bn on the decision date (illustrative)",
+  "share_of_eligible_names_untradeable_avg_pct": 14.3
+}

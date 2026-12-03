@@ -1,0 +1,5 @@
+strategy,trial,gross_sharpe,net_sharpe,net_sharpe_2x,turnover_x,cost_drag_pct,max_dd_pct,market_sharpe
+pairs_z2,10,-0.1900,-1.0000,-1.7900,9.0000,1.6800,-25.0000,0.5000
+pairs_z1.5,11,-0.0800,-1.0400,-1.9800,12.0000,2.2700,-28.4000,0.5000
+pairs_z2.5,12,-0.6100,-1.3200,-2.0100,6.5000,1.2300,-25.3000,0.5000
+bug_pairs_hindsight_z2,13,7.0500,6.5500,6.0100,5.5000,0.9700,-0.4000,0.5000

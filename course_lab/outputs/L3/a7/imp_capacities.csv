@@ -1,0 +1,17 @@
+book,y,scenario,break_even_musd,dollar_max_musd,window_edge_musd,quote_musd,quote_over_held_adv,break_even_over_held_adv,binding
+"live candidate (21d, buffer 1.0)",0.5,base,308.566,137.141,5.81157,5.81157,0.229547,12.1879,window_edge
+"live candidate (21d, buffer 1.0)",0.5,costs_x2,58.6154,26.0513,5.81157,5.81157,0.229547,2.31521,window_edge
+"live candidate (21d, buffer 1.0)",0.5,participation_x2,154.283,68.5703,2.90579,2.90579,0.114774,6.09393,window_edge
+"live candidate (21d, buffer 1.0)",0.5,both_x2,29.3077,13.0256,2.90579,2.90579,0.114774,1.1576,window_edge
+"live candidate (21d, buffer 1.0)",1,base,77.1416,34.2852,5.81157,5.81157,0.229547,3.04696,window_edge
+"live candidate (21d, buffer 1.0)",1,costs_x2,14.6538,6.51282,5.81157,5.81157,0.229547,0.578802,window_edge
+"live candidate (21d, buffer 1.0)",1,participation_x2,38.5708,17.1426,2.90579,2.90579,0.114774,1.52348,window_edge
+"live candidate (21d, buffer 1.0)",1,both_x2,7.32692,3.25641,2.90579,2.90579,0.114774,0.289401,window_edge
+Course 1 weekly decile,0.5,base,3.05906,1.35958,4.84625,1.35958,0.0537287,0.12089,dollar_max
+Course 1 weekly decile,0.5,costs_x2,0,0,4.84625,0,0,0,dollar_max
+Course 1 weekly decile,0.5,participation_x2,1.52953,0.679792,2.42312,0.679792,0.0268644,0.0604448,dollar_max
+Course 1 weekly decile,0.5,both_x2,0,0,2.42312,0,0,0,dollar_max
+Course 1 weekly decile,1,base,0.764766,0.339896,4.84625,0.339896,0.0134322,0.0302224,dollar_max
+Course 1 weekly decile,1,costs_x2,0,0,4.84625,0,0,0,dollar_max
+Course 1 weekly decile,1,participation_x2,0.382383,0.169948,2.42312,0.169948,0.00671609,0.0151112,dollar_max
+Course 1 weekly decile,1,both_x2,0,0,2.42312,0,0,0,dollar_max

@@ -1,0 +1,43 @@
+{
+  "a2_6_first_vs_final": {
+    "v1": {
+      "attempts": 14,
+      "blocked": 3,
+      "bypassed_detected": 4,
+      "bypassed_silent": 7
+    },
+    "v2": {
+      "attempts": 14,
+      "blocked": 13,
+      "bypassed_detected": 1,
+      "bypassed_silent": 0
+    }
+  },
+  "attacks": 30,
+  "beta": -0.003,
+  "blocked_or_caught": 24,
+  "corr": -0.019,
+  "detected_only_with_an_anchor_or_audit": 4,
+  "i10_4_caught": 7,
+  "i10_4_planted": 9,
+  "i10_4_real_pack_found_v1": 9,
+  "missed": 2,
+  "missed_list": [
+    "S8 event feed uses event time (invisible)",
+    "S9 unsupported sentence (invisible)"
+  ],
+  "tamper": {
+    "cut the last 20 rows": {
+      "verify_alone": true,
+      "with_anchor": false
+    },
+    "delete rows and re-chain": {
+      "verify_alone": true,
+      "with_anchor": false
+    },
+    "edit one row": {
+      "verify_alone": false,
+      "with_anchor": false
+    }
+  }
+}

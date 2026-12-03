@@ -1,0 +1,5 @@
+threshold_multiple,alarm_checks,of_checks_armed,alarm_checks_in_crash_window,crash_window_checks,first_alarm_day_in_crash_window,days_after_crash_start
+1,17,113,0,18,,
+0.5,54,113,10,18,1360,25
+0.25,88,113,17,18,1360,25
+0.1,104,113,18,18,1340,5

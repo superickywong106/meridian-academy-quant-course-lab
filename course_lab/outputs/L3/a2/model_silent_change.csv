@@ -1,0 +1,7 @@
+edit,net_sharpe,gross_sharpe,turnover_x_per_year,cost_drag_pct_per_year,max_dd_pct,params_hash,approved_hash,pre_open_hash_gate
+"approved: lookback 120, skip 5, every 21, buffer 1.0",1.23,1.39,7.5,1.42,-12.5,db1d832239ee,db1d832239ee,PASS
+'tidy' lookback 120 -> 60,0.55,0.84,13.3,2.53,-21.2,af0ea4baed95,db1d832239ee,BLOCK (HASH_MISMATCH)
+'tidy' skip 5 -> 0,1.17,1.33,7.6,1.44,-12.9,09b8cfc84612,db1d832239ee,BLOCK (HASH_MISMATCH)
+'faster' rebalance every 21 -> 5 days,1.08,1.27,8.9,1.66,-15.3,d17a4beb5d15,db1d832239ee,BLOCK (HASH_MISMATCH)
+'simplify' exit buffer 1.0 -> 0 (plain deciles),0.98,1.37,18.8,3.56,-15.7,23a69ee35d6a,db1d832239ee,BLOCK (HASH_MISMATCH)
+'more risk' gross 2.0 -> 3.0,1.23,1.39,11.3,2.13,-18.3,aea6c25f6aab,db1d832239ee,BLOCK (HASH_MISMATCH)

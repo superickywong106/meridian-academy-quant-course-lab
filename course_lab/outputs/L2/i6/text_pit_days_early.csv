@@ -1,0 +1,20 @@
+acceptance_time,days_early,n_filings,share_pct
+after close,1,4271,17.3400
+after close,2,3514,14.2600
+after close,3,1204,4.8900
+after close,4,373,1.5100
+after close,5,184,0.7500
+after close,6,175,0.7100
+after close,7,49,0.2000
+before open,1,3255,13.2100
+before open,2,1056,4.2900
+before open,3,397,1.6100
+before open,4,79,0.3200
+before open,5,90,0.3700
+before open,6,84,0.3400
+in session,1,6453,26.1900
+in session,2,2192,8.9000
+in session,3,777,3.1500
+in session,4,174,0.7100
+in session,5,144,0.5800
+in session,6,166,0.6700

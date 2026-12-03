@@ -1,0 +1,33 @@
+{
+  "rule": "Rank stocks on return from t-125 to t-5; long top 10%, short bottom 10%; rebalance weekly; trade next open.",
+  "gross": {
+    "sharpe": 1.32,
+    "cagr_pct": 12.7,
+    "vol_pct": 9.4,
+    "max_dd_pct": -10.8,
+    "longest_underwater_days": 273,
+    "final_wealth": 4.187
+  },
+  "net": {
+    "sharpe": 0.54,
+    "cagr_pct": 4.8,
+    "vol_pct": 9.4,
+    "max_dd_pct": -16.0,
+    "longest_underwater_days": 724,
+    "final_wealth": 1.749
+  },
+  "annual_turnover_x": 38.7,
+  "annualized_return_by_decile_pct": [
+    -2.13,
+    4.9,
+    9.86,
+    9.95,
+    7.57,
+    6.84,
+    9.33,
+    7.78,
+    10.57,
+    11.69
+  ],
+  "truth": "Planted: k_mom slow momentum (real) and k_rev 5-day reversal (real but uneconomic). Nothing else."
+}

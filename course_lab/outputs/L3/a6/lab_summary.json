@@ -1,0 +1,17 @@
+{
+  "approved_hash": "1897a1566ecf",
+  "audit_anchor": [
+    3,
+    "68419a86fd23"
+  ],
+  "audit_verify": "3 rows, chain intact",
+  "days": [
+    1500,
+    1580
+  ],
+  "equity": 1000000.0,
+  "fixed_clock": "2026-11-04T00:00:00Z",
+  "kill_day": 1555,
+  "kill_minutes_after_open": 20,
+  "label": "Ground-Truth Market seed 3 on the SIMULATED desk; LLM component SIMULATED; synthetic dollars"
+}

@@ -1,0 +1,8 @@
+eval_year,return_pct,p_stress_day_before_smoothed,p_stress_day_before_filtered,p_stress_same_day_filtered
+Y02,-10.83,0.9,0.4,1.0
+Y05,-10.2,0.97,0.69,1.0
+Y06,-4.92,0.95,0.56,1.0
+Y08,-5.54,0.96,0.66,1.0
+Y08,-4.96,0.99,0.9,1.0
+Y08,-5.33,0.94,0.53,1.0
+Y10,-4.57,0.39,0.04,1.0

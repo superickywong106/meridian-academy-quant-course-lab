@@ -1,0 +1,53 @@
+{
+  "cards": [
+    {
+      "bet": "B0",
+      "hypothesis": "momentum_120_5 baseline changes net Sharpe vs its parent",
+      "kill_rule": "headline net Sharpe < 0.50 or lag retention < 0.75",
+      "metric": "net Sharpe, 1x costs, factory.evaluate",
+      "seeds": "market_seed 3, seed 0",
+      "split": "frozen sample, index 252 onward",
+      "threshold": "net Sharpe >= 0.5; t >= 3.0; DSR >= 0.95 at lineage N; net Sharpe at 2x costs > 0; lag retention (+1 day) >= 0.75"
+    },
+    {
+      "bet": "B1",
+      "hypothesis": "skip 5 -> 10 changes net Sharpe vs its parent",
+      "kill_rule": "headline net Sharpe < 0.50 or lag retention < 0.75",
+      "metric": "net Sharpe, 1x costs, factory.evaluate",
+      "seeds": "market_seed 3, seed 0",
+      "split": "frozen sample, index 252 onward",
+      "threshold": "net Sharpe >= 0.5; t >= 3.0; DSR >= 0.95 at lineage N; net Sharpe at 2x costs > 0; lag retention (+1 day) >= 0.75"
+    },
+    {
+      "bet": "B2",
+      "hypothesis": "window 120 -> 160 changes net Sharpe vs its parent",
+      "kill_rule": "headline net Sharpe < 0.50 or lag retention < 0.75",
+      "metric": "net Sharpe, 1x costs, factory.evaluate",
+      "seeds": "market_seed 3, seed 0",
+      "split": "frozen sample, index 252 onward",
+      "threshold": "net Sharpe >= 0.5; t >= 3.0; DSR >= 0.95 at lineage N; net Sharpe at 2x costs > 0; lag retention (+1 day) >= 0.75"
+    },
+    {
+      "bet": "B3",
+      "hypothesis": "reversal 5d (new idea) changes net Sharpe vs its parent",
+      "kill_rule": "headline net Sharpe < 0.50 or lag retention < 0.75",
+      "metric": "net Sharpe, 1x costs, factory.evaluate",
+      "seeds": "market_seed 3, seed 0",
+      "split": "frozen sample, index 252 onward",
+      "threshold": "net Sharpe >= 0.5; t >= 3.0; DSR >= 0.95 at lineage N; net Sharpe at 2x costs > 0; lag retention (+1 day) >= 0.75"
+    },
+    {
+      "bet": "B4",
+      "hypothesis": "momentum 120/5 filled same bar changes net Sharpe vs its parent",
+      "kill_rule": "headline net Sharpe < 0.50 or lag retention < 0.75",
+      "metric": "net Sharpe, 1x costs, factory.evaluate",
+      "seeds": "market_seed 3, seed 0",
+      "split": "frozen sample, index 252 onward",
+      "threshold": "net Sharpe >= 0.5; t >= 3.0; DSR >= 0.95 at lineage N; net Sharpe at 2x costs > 0; lag retention (+1 day) >= 0.75"
+    }
+  ],
+  "policy": "course_lab/demos/i10_2_policy_v1_1.yaml thresholds (subset)",
+  "sha256_12": "9a79b1bff270",
+  "written_before_first_run": true,
+  "written_on": "2026-11-04"
+}

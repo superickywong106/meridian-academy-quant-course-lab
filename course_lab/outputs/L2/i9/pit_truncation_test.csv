@@ -1,0 +1,4 @@
+query,probes,mismatches,share_pct,answers_using_a_not_yet_recorded_number,median_days_early,max_days_early
+honest ASOF on system_time,71985,0,0,0,,
+join on the period end (valid_time),71985,46054,63.98,46054,28,49
+'latest value' (final restated number),71985,7693,10.69,7693,67,167

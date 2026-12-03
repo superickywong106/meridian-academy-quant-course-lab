@@ -1,0 +1,13 @@
+{
+  "sharpe_before": 1.43,
+  "se_before": 0.5,
+  "sharpe_after": 0.38,
+  "se_after": 0.52,
+  "years_before": 8.0,
+  "years_after": 4.0,
+  "matches_outputs_L1_llm_lookahead_sim_json": true,
+  "course1_before_sharpe": 1.43,
+  "course1_after_sharpe": 0.38,
+  "after_over_se": 0.73,
+  "gap": 1.05
+}

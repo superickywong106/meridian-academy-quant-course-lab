@@ -1,0 +1,245 @@
+{
+  "setup": {
+    "n_slots_used": 150,
+    "of_slots": 500,
+    "max_trials": 10000,
+    "dev_days": 2016,
+    "holdout_days": 1005,
+    "dev_years": 8.0,
+    "holdout_years": 4.0,
+    "agent_seed": 41,
+    "windows": [
+      2,
+      3,
+      5,
+      10,
+      15,
+      20,
+      30,
+      40,
+      60,
+      90,
+      120,
+      125,
+      150,
+      200,
+      250
+    ],
+    "grammar_depth": 3,
+    "note": "SIMULATED agent: a seeded random formula generator stands in for the LLM; volume is synthetic"
+  },
+  "registry": {
+    "n": 10000,
+    "verify": "10000 rows, chain intact",
+    "anchor": [
+      10000,
+      "8c9b60284709"
+    ],
+    "budget_stopped_10001st": true,
+    "distinct_formulas": 7699,
+    "duplicate_proposals": 2301,
+    "holdout_reads_by_agent_loop": 0
+  },
+  "headline": {
+    "best_abs_t_in_sample": 3.87,
+    "best_trial": 1316,
+    "best_formula": "neg(div(ts_sum(ret, 90), open))",
+    "best_label": "momentum-like",
+    "best_dev_sharpe": 1.37,
+    "best_holdout_t": 2.78,
+    "count_t_gt_3": 55,
+    "count_t_gt_3_expected_if_all_noise": 27.0,
+    "count_t_gt_2": 647,
+    "count_t_gt_2_expected_if_all_noise": 455.0,
+    "dsr_best_at_n10000": 0.314,
+    "sr0_expected_best_of_n_annual": 1.53,
+    "cross_trial_sharpe_spread": 0.4,
+    "dsr_best_with_noise_only_spread": 0.507,
+    "sr0_with_noise_only_spread": 1.36,
+    "noise_only_spread": 0.354,
+    "psr_vs_zero_best": 1.0,
+    "years_dev": 8.0,
+    "t_hurdle_bonferroni_n10000": 4.56,
+    "sharpe_needed_for_dsr_pass_note": "DSR >= 0.95 needs the best Sharpe to beat SR0 by about 1.65 standard errors"
+  },
+  "grader": {
+    "labels_all_10000": {
+      "noise": 9224,
+      "volatility-like": 511,
+      "momentum-like": 201,
+      "reversal-like": 64
+    },
+    "labels_in_t_gt_3_list": {
+      "noise": 31,
+      "momentum-like": 23,
+      "volatility-like": 1
+    },
+    "by_label": [
+      {
+        "label": "momentum-like",
+        "n_formulas": 201,
+        "best_abs_t": 3.87,
+        "n_t_gt_2": 138,
+        "n_t_gt_3": 23
+      },
+      {
+        "label": "noise",
+        "n_formulas": 9224,
+        "best_abs_t": 3.79,
+        "n_t_gt_2": 482,
+        "n_t_gt_3": 31
+      },
+      {
+        "label": "reversal-like",
+        "n_formulas": 64,
+        "best_abs_t": 2.45,
+        "n_t_gt_2": 1,
+        "n_t_gt_3": 0
+      },
+      {
+        "label": "volatility-like",
+        "n_formulas": 511,
+        "best_abs_t": 3.85,
+        "n_t_gt_2": 26,
+        "n_t_gt_3": 1
+      }
+    ],
+    "noise_formulas": 9224,
+    "noise_false_positives_expected_t_gt_3": 24.9
+  },
+  "gate": {
+    "lines": {
+      "dsr_at_least": 0.95,
+      "holdout_t_at_least": 2.0,
+      "net_sharpe_1x_above": 0.0,
+      "dup_corr_at_most": 0.7,
+      "grader_corr": 0.5
+    },
+    "effective_n_of_shortlist": 6.0,
+    "clusters_in_shortlist": 31,
+    "verdicts": {
+      "REJECT": 45,
+      "HOLD": 10
+    },
+    "hold_factors": [
+      1305,
+      4124,
+      4578,
+      4660,
+      5135,
+      5425,
+      6430,
+      6698,
+      6802,
+      7068
+    ],
+    "confirmed": [
+      1305,
+      4124,
+      4578,
+      4660,
+      5135,
+      6698,
+      6802,
+      7068
+    ]
+  },
+  "funnel": [
+    {
+      "stage": "10,000 formulas proposed",
+      "shipped": 10000,
+      "momentum_like": 201,
+      "reversal_like": 64,
+      "not_planted": 9735
+    },
+    {
+      "stage": "no gate: ship everything with in-sample |t| > 3",
+      "shipped": 55,
+      "momentum_like": 23,
+      "reversal_like": 0,
+      "not_planted": 32
+    },
+    {
+      "stage": "+ hidden holdout, same sign, t >= 2 (opened once)",
+      "shipped": 24,
+      "momentum_like": 22,
+      "reversal_like": 0,
+      "not_planted": 2
+    },
+    {
+      "stage": "+ net Sharpe > 0 at 1x costs",
+      "shipped": 10,
+      "momentum_like": 9,
+      "reversal_like": 0,
+      "not_planted": 1
+    },
+    {
+      "stage": "+ DSR >= 0.95 at N = 10,000 (the SHIP line)",
+      "shipped": 0,
+      "momentum_like": 0,
+      "reversal_like": 0,
+      "not_planted": 0
+    },
+    {
+      "stage": "HOLD: referred to one pre-registered confirmation, then confirmed on 10 new markets",
+      "shipped": 8,
+      "momentum_like": 7,
+      "reversal_like": 0,
+      "not_planted": 1
+    }
+  ],
+  "dsr_vs_n": [
+    {
+      "n_trials": 1,
+      "sr0_annual_trial_spread": 0.0,
+      "dsr_trial_spread": 1.0,
+      "sr0_annual_noise_spread": 0.0,
+      "dsr_noise_spread": 1.0
+    },
+    {
+      "n_trials": 10,
+      "sr0_annual_trial_spread": 0.62,
+      "dsr_trial_spread": 0.988,
+      "sr0_annual_noise_spread": 0.56,
+      "dsr_noise_spread": 0.993
+    },
+    {
+      "n_trials": 100,
+      "sr0_annual_trial_spread": 1.0,
+      "dsr_trial_spread": 0.867,
+      "sr0_annual_noise_spread": 0.89,
+      "dsr_noise_spread": 0.925
+    },
+    {
+      "n_trials": 1000,
+      "sr0_annual_trial_spread": 1.29,
+      "dsr_trial_spread": 0.595,
+      "sr0_annual_noise_spread": 1.15,
+      "dsr_noise_spread": 0.747
+    },
+    {
+      "n_trials": 10000,
+      "sr0_annual_trial_spread": 1.53,
+      "dsr_trial_spread": 0.314,
+      "sr0_annual_noise_spread": 1.36,
+      "dsr_noise_spread": 0.507
+    }
+  ],
+  "volatility_mechanism": {
+    "p_distress_delisting_next_year_by_trailing_vol_tercile": {
+      "low": 0.0069,
+      "mid": 0.0203,
+      "high": 0.0559
+    },
+    "note": "computed every 60 days from Y01; the GTM delists a stock at -50% when it falls 85% from its peak, which volatile stocks reach more often"
+  },
+  "reversal": [
+    {
+      "label": "reversal-like",
+      "n_formulas": 64,
+      "best_abs_t": 2.45,
+      "n_t_gt_2": 1,
+      "n_t_gt_3": 0
+    }
+  ]
+}

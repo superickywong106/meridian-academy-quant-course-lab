@@ -1,0 +1,5 @@
+trigger,cut_events,sleeve_days_at_half,pnl_of_the_cut_halves_pct_of_nav,cuts_that_avoided_a_loss,net_sharpe,max_dd_pct,return_in_crash_window_pct
+none,0,0,0,0,1.0348,-14.8038,1.1622
+1.0 x vol budget,13,819,3.1983,6,1.0272,-16.0305,2.1255
+1.5 x vol budget,6,378,-2.8764,4,1.0633,-13.4782,1.1622
+2.0 x vol budget,5,315,0.9098,2,1.0292,-14.7738,1.1622

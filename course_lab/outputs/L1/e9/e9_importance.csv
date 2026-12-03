@@ -1,0 +1,6 @@
+feature,gain_share_overfit_pct,gain_share_regularised_pct,mean_abs_contribution_overfit_bps,mean_abs_contribution_regularised_bps
+mom,18.76461,24.91015,9.65667,0.77244
+rev,19.79227,16.15019,8.89726,0.56518
+vol,18.82784,21.08230,9.31905,0.52305
+size,20.94852,13.32257,8.68515,0.33372
+noise,21.66676,24.53480,8.91261,0.69613

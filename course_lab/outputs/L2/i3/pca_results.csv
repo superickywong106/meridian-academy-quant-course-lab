@@ -1,0 +1,8 @@
+pipeline,ic,t,n_weeks,paired_t_vs_pca_train_only
+raw40: ridge on all 40 features,0.00562,1.71000,301,-0.64000
+"pca_train_only: PCA(8) fit on training rows, then frozen",0.00734,2.29000,301,
+pca_full_sample: PCA(8) fit on train + test rows,0.00727,2.30000,301,-0.12000
+pca_expanding: PCA(8) refit each year on the past only,0.00732,2.33000,301,-0.03000
+"groupwise_train: PCA(2) inside each family, train only",0.00697,2.20000,301,-0.42000
+select_train: top 8 features by |IC| on training rows,-0.00165,-0.48000,301,-3.54000
+select_full: top 8 features by |IC| on ALL rows (test labels seen),0.00033,0.10000,301,-2.60000

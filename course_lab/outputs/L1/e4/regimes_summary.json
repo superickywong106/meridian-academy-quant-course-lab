@@ -1,0 +1,339 @@
+{
+  "rule": "stress when 20-day vol > expanding 80th percentile, off below the 60th; exposure applies the next day",
+  "stress_share_of_days_pct": 23.0,
+  "overlay_table": [
+    {
+      "strategy": "Buy-and-hold (single-regime null)",
+      "sharpe": 0.5,
+      "cagr_pct": 7.5,
+      "vol_pct": 17.4,
+      "max_dd_pct": -46.9,
+      "longest_underwater_days": 922,
+      "avg_exposure": 1.0,
+      "flips_per_year": 0.0
+    },
+    {
+      "strategy": "Flat null: constant 0.88 exposure",
+      "sharpe": 0.5,
+      "cagr_pct": 6.7,
+      "vol_pct": 15.4,
+      "max_dd_pct": -42.6,
+      "longest_underwater_days": 898,
+      "avg_exposure": 0.88,
+      "flips_per_year": 0.0
+    },
+    {
+      "strategy": "Two-state DIAL (100% calm / 50% stress)",
+      "sharpe": 0.49,
+      "cagr_pct": 6.2,
+      "vol_pct": 14.3,
+      "max_dd_pct": -40.5,
+      "longest_underwater_days": 980,
+      "avg_exposure": 0.88,
+      "flips_per_year": 2.8
+    },
+    {
+      "strategy": "Two-state TIMER (100% calm / 0% stress)",
+      "sharpe": 0.41,
+      "cagr_pct": 4.6,
+      "vol_pct": 13.0,
+      "max_dd_pct": -34.8,
+      "longest_underwater_days": 1804,
+      "avg_exposure": 0.77,
+      "flips_per_year": 2.8
+    },
+    {
+      "strategy": "Dial without hysteresis",
+      "sharpe": 0.52,
+      "cagr_pct": 6.8,
+      "vol_pct": 14.9,
+      "max_dd_pct": -41.3,
+      "longest_underwater_days": 896,
+      "avg_exposure": 0.91,
+      "flips_per_year": 4.8
+    },
+    {
+      "strategy": "Dial re-levered x1.22 to buy-and-hold volatility",
+      "sharpe": 0.49,
+      "cagr_pct": 7.4,
+      "vol_pct": 17.4,
+      "max_dd_pct": -47.3,
+      "longest_underwater_days": 980,
+      "avg_exposure": 1.08,
+      "flips_per_year": 2.8
+    }
+  ],
+  "dial_vs_nulls": {
+    "n_shifts": 2000,
+    "stress_share_pct": 23.0,
+    "dial_sharpe": 0.49,
+    "null_sharpe_median": 0.49,
+    "null_sharpe_p5_p95": [
+      0.38,
+      0.6
+    ],
+    "share_of_null_with_sharpe_at_least_dial_pct": 44.7,
+    "dial_max_dd_pct": -40.5,
+    "null_max_dd_median_pct": -43.2,
+    "null_max_dd_p5_p95_pct": [
+      -47.4,
+      -36.3
+    ],
+    "share_of_null_with_dd_at_least_as_shallow_pct": 29.6
+  },
+  "rolling_60d_vol_range_annual_pct_by_strategy": {
+    "buy_and_hold": [
+      7.4,
+      38.4
+    ],
+    "flat_null": [
+      6.5,
+      34.0
+    ],
+    "dial": [
+      7.4,
+      23.2
+    ],
+    "timer": [
+      0.0,
+      20.3
+    ]
+  },
+  "grid_n_tries": 9,
+  "grid_sharpe_range": [
+    0.41,
+    0.64
+  ],
+  "grid_best": {
+    "enter_quantile": 0.9,
+    "stress_exposure": 0.0,
+    "stress_share_pct": 16.0,
+    "sharpe": 0.64,
+    "vol_pct": 14.4,
+    "max_dd_pct": -34.8,
+    "flat_null_max_dd_pct": -40.9,
+    "share_of_shifted_labels_with_sharpe_at_least_this_pct": 7.0
+  },
+  "grid": [
+    {
+      "enter_quantile": 0.67,
+      "stress_exposure": 0.5,
+      "stress_share_pct": 39.0,
+      "sharpe": 0.57,
+      "vol_pct": 12.8,
+      "max_dd_pct": -35.9,
+      "flat_null_max_dd_pct": -39.5,
+      "share_of_shifted_labels_with_sharpe_at_least_this_pct": 13.0
+    },
+    {
+      "enter_quantile": 0.67,
+      "stress_exposure": 0.25,
+      "stress_share_pct": 39.0,
+      "sharpe": 0.57,
+      "vol_pct": 11.4,
+      "max_dd_pct": -30.5,
+      "flat_null_max_dd_pct": -35.6,
+      "share_of_shifted_labels_with_sharpe_at_least_this_pct": 15.0
+    },
+    {
+      "enter_quantile": 0.67,
+      "stress_exposure": 0.0,
+      "stress_share_pct": 39.0,
+      "sharpe": 0.53,
+      "vol_pct": 10.8,
+      "max_dd_pct": -27.2,
+      "flat_null_max_dd_pct": -31.4,
+      "share_of_shifted_labels_with_sharpe_at_least_this_pct": 20.0
+    },
+    {
+      "enter_quantile": 0.8,
+      "stress_exposure": 0.5,
+      "stress_share_pct": 23.0,
+      "sharpe": 0.49,
+      "vol_pct": 14.3,
+      "max_dd_pct": -40.5,
+      "flat_null_max_dd_pct": -42.6,
+      "share_of_shifted_labels_with_sharpe_at_least_this_pct": 46.0
+    },
+    {
+      "enter_quantile": 0.8,
+      "stress_exposure": 0.25,
+      "stress_share_pct": 23.0,
+      "sharpe": 0.47,
+      "vol_pct": 13.4,
+      "max_dd_pct": -37.4,
+      "flat_null_max_dd_pct": -40.4,
+      "share_of_shifted_labels_with_sharpe_at_least_this_pct": 50.0
+    },
+    {
+      "enter_quantile": 0.8,
+      "stress_exposure": 0.0,
+      "stress_share_pct": 23.0,
+      "sharpe": 0.41,
+      "vol_pct": 13.0,
+      "max_dd_pct": -34.8,
+      "flat_null_max_dd_pct": -38.1,
+      "share_of_shifted_labels_with_sharpe_at_least_this_pct": 58.0
+    },
+    {
+      "enter_quantile": 0.9,
+      "stress_exposure": 0.5,
+      "stress_share_pct": 16.0,
+      "sharpe": 0.59,
+      "vol_pct": 15.2,
+      "max_dd_pct": -38.3,
+      "flat_null_max_dd_pct": -43.9,
+      "share_of_shifted_labels_with_sharpe_at_least_this_pct": 5.0
+    },
+    {
+      "enter_quantile": 0.9,
+      "stress_exposure": 0.25,
+      "stress_share_pct": 16.0,
+      "sharpe": 0.62,
+      "vol_pct": 14.6,
+      "max_dd_pct": -34.6,
+      "flat_null_max_dd_pct": -42.4,
+      "share_of_shifted_labels_with_sharpe_at_least_this_pct": 5.0
+    },
+    {
+      "enter_quantile": 0.9,
+      "stress_exposure": 0.0,
+      "stress_share_pct": 16.0,
+      "sharpe": 0.64,
+      "vol_pct": 14.4,
+      "max_dd_pct": -34.8,
+      "flat_null_max_dd_pct": -40.9,
+      "share_of_shifted_labels_with_sharpe_at_least_this_pct": 7.0
+    }
+  ],
+  "dial_turnover_units_per_year": 1.4,
+  "dial_value_over_flat_null_cagr_pp": -0.52,
+  "dial_edge_over_flat_null_bps_per_unit_traded": -37.0,
+  "kstate_table": [
+    {
+      "states_K": 1,
+      "sharpe_peeking_full_sample": 0.5,
+      "sharpe_walk_forward": 0.5,
+      "share_invested_peeking": 1.0,
+      "share_invested_walk_forward": 1.0
+    },
+    {
+      "states_K": 2,
+      "sharpe_peeking_full_sample": 0.5,
+      "sharpe_walk_forward": 0.42,
+      "share_invested_peeking": 1.0,
+      "share_invested_walk_forward": 0.88
+    },
+    {
+      "states_K": 3,
+      "sharpe_peeking_full_sample": 0.5,
+      "sharpe_walk_forward": 0.27,
+      "share_invested_peeking": 1.0,
+      "share_invested_walk_forward": 0.78
+    },
+    {
+      "states_K": 5,
+      "sharpe_peeking_full_sample": 0.5,
+      "sharpe_walk_forward": 0.22,
+      "share_invested_peeking": 1.0,
+      "share_invested_walk_forward": 0.69
+    },
+    {
+      "states_K": 10,
+      "sharpe_peeking_full_sample": 0.69,
+      "sharpe_walk_forward": 0.33,
+      "share_invested_peeking": 0.8,
+      "share_invested_walk_forward": 0.66
+    },
+    {
+      "states_K": 15,
+      "sharpe_peeking_full_sample": 0.85,
+      "sharpe_walk_forward": 0.31,
+      "share_invested_peeking": 0.8,
+      "share_invested_walk_forward": 0.65
+    },
+    {
+      "states_K": 20,
+      "sharpe_peeking_full_sample": 0.92,
+      "sharpe_walk_forward": 0.01,
+      "share_invested_peeking": 0.7,
+      "share_invested_walk_forward": 0.66
+    },
+    {
+      "states_K": 30,
+      "sharpe_peeking_full_sample": 1.11,
+      "sharpe_walk_forward": 0.3,
+      "share_invested_peeking": 0.63,
+      "share_invested_walk_forward": 0.67
+    },
+    {
+      "states_K": 50,
+      "sharpe_peeking_full_sample": 1.23,
+      "sharpe_walk_forward": 0.31,
+      "share_invested_peeking": 0.66,
+      "share_invested_walk_forward": 0.76
+    }
+  ],
+  "vol_regimes_forecastable": {
+    "corr_next_20d_vol_vs_this_20d_vol": 0.5,
+    "corr_next_20d_return_vs_this_20d_return": -0.03,
+    "non_overlapping_20d_blocks": 151,
+    "approx_standard_error_of_each_corr": 0.08
+  },
+  "rolling_60d_vol_range_annual_pct": [
+    7.4,
+    38.4
+  ],
+  "y05_crash_window_return_pct": {
+    "buy_and_hold": -12.3,
+    "dial": -3.5,
+    "timer": 5.4
+  },
+  "dial_exposure_on_the_seven_days_beyond_minus_4_sigma": [
+    {
+      "eval_year": "Y02",
+      "market_return_pct": -10.83,
+      "dial_exposure": 0.5,
+      "dial_return_pct": -5.42
+    },
+    {
+      "eval_year": "Y05",
+      "market_return_pct": -10.2,
+      "dial_exposure": 0.5,
+      "dial_return_pct": -5.1
+    },
+    {
+      "eval_year": "Y06",
+      "market_return_pct": -4.92,
+      "dial_exposure": 0.5,
+      "dial_return_pct": -2.46
+    },
+    {
+      "eval_year": "Y08",
+      "market_return_pct": -5.54,
+      "dial_exposure": 1.0,
+      "dial_return_pct": -5.54
+    },
+    {
+      "eval_year": "Y08",
+      "market_return_pct": -4.96,
+      "dial_exposure": 0.5,
+      "dial_return_pct": -2.48
+    },
+    {
+      "eval_year": "Y08",
+      "market_return_pct": -5.33,
+      "dial_exposure": 1.0,
+      "dial_return_pct": -5.33
+    },
+    {
+      "eval_year": "Y10",
+      "market_return_pct": -4.57,
+      "dial_exposure": 1.0,
+      "dial_return_pct": -4.57
+    }
+  ],
+  "dial_reduced_on_how_many_of_the_seven": 4,
+  "crash_window_days_into_crash_when_dial_first_turned_on": 0,
+  "note": "Ground-Truth Market: vol regimes planted (clustering + one crash), no directional predictability. [SIM] only."
+}

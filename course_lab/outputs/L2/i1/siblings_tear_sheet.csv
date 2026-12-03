@@ -1,0 +1,4 @@
+strategy,gross_sharpe,net_sharpe,market_sharpe,net_cagr_pct,net_max_dd_pct,turnover_x,cost_drag_pct,lag_t1_close,lag_t1_open,lag_t2_open,net_sharpe_2x
+breakout_20_10,0.4600,0.0100,0.5000,-1.4000,-58.1000,43.1000,8.0400,0.4400,0.4600,0.4600,-0.4300
+momentum_120_5,1.3200,0.5400,0.5000,4.8000,-16.0000,38.7000,7.2700,1.3400,1.3200,1.3900,-0.2300
+reversal_5,0.6600,-8.3700,0.5000,-51.9000,-100.0000,410.8000,78.4900,1.0500,0.6600,0.5100,-17.2100

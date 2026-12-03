@@ -1,0 +1,106 @@
+{
+  "freeze_id": "capstone-freeze-v1",
+  "frozen_on": "2026-10-27",
+  "rules": {
+    "freeze": "capstone-freeze-v1",
+    "frozen_on": "2026-10-27",
+    "book": "I8.6 winners-only paper book (momentum 120/5 + event drift, six limits, no-trade zone)",
+    "universe": {
+      "id": "pit-gtm-seed3-v1",
+      "market_seed": 3,
+      "evaluation_start_index": 252,
+      "listed_on_or_before_t": true,
+      "not_delisted_before_t": true,
+      "seasoning_days_min": 1,
+      "liquidity_gate": "none in the sleeves; size is controlled by the name cap and the capacity method (I7.6), a recorded choice",
+      "liquidity_window_days_if_a_gate_is_ever_added": 60,
+      "liquidity_window_alignment": "trailing, ending at t, never centred",
+      "survivors_projected_backwards": "forbidden",
+      "adr_and_dual_list_key": "not applicable in the simulator (one line per company); on real data one security id per issuer",
+      "halts_and_short_sale_eligibility": "not modelled in the simulator; on real data dated lists as of t (HKEX publishes a dated CSV)"
+    },
+    "delisting": {
+      "rule": "use the recorded final-day return and never fill a missing one with zero",
+      "distress_return_as_simulated": -0.5,
+      "stress_return_a": 0.0,
+      "stress_return_b": -0.3,
+      "real_data_rule": "use the vendor's delisting returns; a missing one is an error to fix"
+    },
+    "capital": {
+      "currency": "synthetic US dollars",
+      "band_low_musd": 0.65,
+      "band_high_musd": 1.3,
+      "basis": "the I8.6 tell-the-allocator number, the smaller of three break points (I7.6), and half of it",
+      "status_gate": "HOLD books get an incubation budget (paper) and no real capital",
+      "review_date": "2027-01-26",
+      "reference_small_musd": 0.05,
+      "reference_large_musd": 3000
+    },
+    "costs": {
+      "model": "the Ground-Truth Market half-spread model (gtm.pnl_from_weights)",
+      "cost_multiples": "1.0,2.0",
+      "participation_y": "0.5,1.0",
+      "borrow_and_financing": "not modelled",
+      "fees_and_stamp_duty": "not in the book's numbers; the dated fee table of I7.4 is needed before any live use"
+    },
+    "environment": {
+      "python": 3.12,
+      "pinned_in_the_run_command": true
+    },
+    "amendment": {
+      "rule": "a frozen value changes only by a dated amendment row with field, old value, new value, reason, approver and evidence",
+      "never_upward": "the capital band does not rise on the strength of a good month",
+      "post_result_flag": "an amendment dated after a result was read is marked post-result and cannot be used to re-score that result",
+      "past_results": "stay on record unchanged"
+    }
+  },
+  "rules_sha256_12": "fa8d887fe2c1",
+  "universe": {
+    "id": "pit-gtm-seed3-v1",
+    "sha256": "a57802c1257cda639c234b339c119e7631653b598c38af8480213c7ec5446598",
+    "sha256_12": "a57802c1257c",
+    "cells_in_window": 1511730,
+    "names_in_window": 770,
+    "names_that_traded_in_window": 770,
+    "names_ever_listed": 783,
+    "survivors_on_last_day": 500
+  },
+  "data_version": "d-b9b72efed345",
+  "factory_config_hash_1x": "dea2d9cdd013",
+  "policy_v1_sha256_12": "4bf358945260",
+  "lockfile_sha256_12": "7cd13928fb42",
+  "n_at_freeze": 314,
+  "n_parts": {
+    "strategy_level_bake_off": 236,
+    "I8.1": 8,
+    "I8.2": 25,
+    "I8.3": 8,
+    "I8.4": 10,
+    "I8.5": 20,
+    "I8.6": 7
+  },
+  "registry_heads": {
+    "trials_i8_1": "e96971cac98e",
+    "trials_i8_2": "5636cd9f402a",
+    "trials_i8_3": "e1d007c497a7",
+    "trials_i8_4": "6d95d0c9dcea",
+    "trials_i8_5": "e5e8f270fb87",
+    "trials_i8_6": "ecac5bedca13"
+  },
+  "environment_pins": {
+    "python": "3.12",
+    "numpy": "2.5.4",
+    "pandas": "3.0.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "cvxpy": "1.9.3"
+  },
+  "capital_band_musd": [
+    0.65,
+    1.3
+  ],
+  "review_date": "2027-01-26",
+  "tell_number_check_musd": 1.305,
+  "amendment_rule": "a frozen value changes only by a dated amendment row with field, old value, new value, reason, approver and evidence",
+  "freeze_sha256_12": "5bb83f013f8d"
+}

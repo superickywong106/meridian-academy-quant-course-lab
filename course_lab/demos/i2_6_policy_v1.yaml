@@ -1,0 +1,46 @@
+# policy-v1: the Factory's evaluation policy (lesson I2.6).
+# FROZEN 2026-10-26, before the lab re-run. A number may change only by a dated amendment (policy-v1.1, ...), never after
+# looking at a result. In git: `git tag policy-v1`. The research agent may read this file and may not edit it.
+#
+# Where each threshold comes from (none was tuned to the capstone's results):
+#   baseline_sharpe 0.50        buy-and-hold market Sharpe, Course 1 lesson E6.4
+#   cpcv 10 groups, 3 test      C(10,3) = 120 splits and 36 paths, so a 5th percentile is a real quantile (lesson I2.2)
+#   lag retention 0.75          Course 1 lesson E1.2: a real edge decays gently when you add a day of delay; a timing bug collapses
+#   dsr 0.95                    the usual 5% bar (lesson I2.3)
+#   pbo 0.20                    about the 5th percentile of PBO on pure noise (0.196, lesson I2.4): below it the ranking is not noise
+#   2x costs > 0                Course 1 charter line P2 (lesson E1.4)
+#   t >= 3.0                    Course 1 charter line P3 (lesson E4.2); [FACT-TBC] Harvey-Liu-Zhu, R5 F054
+policy: policy-v1
+frozen_on: 2026-10-26
+evaluation:
+  periods_per_year: 252
+  label_window_days: 5
+  embargo_days: 5
+  baseline_sharpe: 0.50
+cpcv:
+  n_groups: 10
+  k_test: 3
+bootstrap:
+  n_boot: 5000
+  seed: 20261026
+pbo:
+  n_blocks: 16
+dsr:
+  n_trials_source: registry
+kill_if_any:
+  headline_sharpe_below_baseline: true
+  cpcv_p5_path_sharpe_at_or_below: 0.0
+  lag_retention_below: 0.75
+promote_only_if_all:
+  cpcv_median_path_sharpe_at_least_baseline: true
+  dsr_at_least: 0.95
+  pbo_at_most: 0.20
+  ci_lower_bound_above: 0.0
+  net_sharpe_at_2x_costs_above: 0.0
+  t_stat_at_least: 3.0
+  confirmation_passed: true
+confirmation:
+  n_markets: 10
+  first_seed: 101
+  pass_if_median_net_sharpe_above: 0.0
+  pass_if_share_positive_at_least: 0.7

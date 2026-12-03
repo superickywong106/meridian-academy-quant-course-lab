@@ -1,0 +1,99 @@
+{
+  "signal": "planted slow momentum: long top decile / short bottom decile on return from t-125 to t-5; T+1 open; PIT universe",
+  "tries": 6,
+  "sharpe_standard_error_approx_12y": 0.29,
+  "best_net_sharpe_1x_row": {
+    "rebalance_every_days": 21,
+    "net_sharpe_0x": 1.37,
+    "net_sharpe_1x": 0.98,
+    "net_sharpe_2x": 0.59,
+    "net_sharpe_3x": 0.21,
+    "gross_sharpe": 1.37,
+    "turnover_x": 18.8,
+    "gross_return_pct_per_year": 12.69,
+    "cost_drag_pct_per_year_1x": 3.56,
+    "cost_to_gross_ratio": 0.28,
+    "break_even_cost_multiple": 3.56
+  },
+  "rows": [
+    {
+      "rebalance_every_days": 1,
+      "net_sharpe_0x": 1.42,
+      "net_sharpe_1x": -0.32,
+      "net_sharpe_2x": -2.05,
+      "net_sharpe_3x": -3.78,
+      "gross_sharpe": 1.42,
+      "turnover_x": 86.6,
+      "gross_return_pct_per_year": 13.29,
+      "cost_drag_pct_per_year_1x": 16.29,
+      "cost_to_gross_ratio": 1.23,
+      "break_even_cost_multiple": 0.82
+    },
+    {
+      "rebalance_every_days": 5,
+      "net_sharpe_0x": 1.32,
+      "net_sharpe_1x": 0.54,
+      "net_sharpe_2x": -0.23,
+      "net_sharpe_3x": -0.97,
+      "gross_sharpe": 1.32,
+      "turnover_x": 38.7,
+      "gross_return_pct_per_year": 12.37,
+      "cost_drag_pct_per_year_1x": 7.27,
+      "cost_to_gross_ratio": 0.59,
+      "break_even_cost_multiple": 1.7
+    },
+    {
+      "rebalance_every_days": 10,
+      "net_sharpe_0x": 1.4,
+      "net_sharpe_1x": 0.83,
+      "net_sharpe_2x": 0.27,
+      "net_sharpe_3x": -0.28,
+      "gross_sharpe": 1.4,
+      "turnover_x": 27.1,
+      "gross_return_pct_per_year": 12.68,
+      "cost_drag_pct_per_year_1x": 5.11,
+      "cost_to_gross_ratio": 0.4,
+      "break_even_cost_multiple": 2.48
+    },
+    {
+      "rebalance_every_days": 21,
+      "net_sharpe_0x": 1.37,
+      "net_sharpe_1x": 0.98,
+      "net_sharpe_2x": 0.59,
+      "net_sharpe_3x": 0.21,
+      "gross_sharpe": 1.37,
+      "turnover_x": 18.8,
+      "gross_return_pct_per_year": 12.69,
+      "cost_drag_pct_per_year_1x": 3.56,
+      "cost_to_gross_ratio": 0.28,
+      "break_even_cost_multiple": 3.56
+    },
+    {
+      "rebalance_every_days": 42,
+      "net_sharpe_0x": 1.16,
+      "net_sharpe_1x": 0.88,
+      "net_sharpe_2x": 0.59,
+      "net_sharpe_3x": 0.31,
+      "gross_sharpe": 1.16,
+      "turnover_x": 13.3,
+      "gross_return_pct_per_year": 10.51,
+      "cost_drag_pct_per_year_1x": 2.5,
+      "cost_to_gross_ratio": 0.24,
+      "break_even_cost_multiple": 4.19
+    },
+    {
+      "rebalance_every_days": 63,
+      "net_sharpe_0x": 1.11,
+      "net_sharpe_1x": 0.87,
+      "net_sharpe_2x": 0.64,
+      "net_sharpe_3x": 0.4,
+      "gross_sharpe": 1.11,
+      "turnover_x": 10.7,
+      "gross_return_pct_per_year": 9.81,
+      "cost_drag_pct_per_year_1x": 2.01,
+      "cost_to_gross_ratio": 0.2,
+      "break_even_cost_multiple": 4.88
+    }
+  ],
+  "caveat": "6 rebalance frequencies were tried on one 12-year path: differences of a few tenths of Sharpe are inside one standard error. The lab charges the half-spread on every change in target weights; it does not charge impact, drift or taxes."
+}

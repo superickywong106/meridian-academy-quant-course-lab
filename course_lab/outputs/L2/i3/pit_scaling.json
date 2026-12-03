@@ -1,0 +1,162 @@
+{
+  "universe": "pit & age >= 130; weekly decile long-short (gross exposure 2.0), next open, gross of costs unless stated",
+  "leak_matrix_rows": 19,
+  "holes": {
+    "hole_rate": 0.03,
+    "holes": 48488,
+    "stock_days": 1637217
+  },
+  "biggest_inflation": [
+    {
+      "signal": "mom_125_0",
+      "leak": "centred 21-day window",
+      "inflation": 6.19
+    },
+    {
+      "signal": "own_history_value",
+      "leak": "full-sample z-score",
+      "inflation": 5.53
+    },
+    {
+      "signal": "own_history_value",
+      "leak": "full-sample z-score (vs rolling 252)",
+      "inflation": 5.2
+    },
+    {
+      "signal": "mom_125_0",
+      "leak": "same-bar fill",
+      "inflation": 2.92
+    },
+    {
+      "signal": "mom_120_5",
+      "leak": "centred 21-day window",
+      "inflation": 2.26
+    },
+    {
+      "signal": "rev_5",
+      "leak": "full-sample z-score",
+      "inflation": 0.5
+    }
+  ],
+  "biggest_abs_distortion": [
+    {
+      "signal": "rev_5",
+      "leak": "same-bar fill",
+      "inflation": -53.13,
+      "abs_distortion": 53.13
+    },
+    {
+      "signal": "rev_5",
+      "leak": "centred 21-day window",
+      "inflation": -36.4,
+      "abs_distortion": 36.4
+    },
+    {
+      "signal": "mom_125_0",
+      "leak": "centred 21-day window",
+      "inflation": 6.19,
+      "abs_distortion": 6.19
+    },
+    {
+      "signal": "own_history_value",
+      "leak": "centred 21-day window",
+      "inflation": -5.79,
+      "abs_distortion": 5.79
+    },
+    {
+      "signal": "own_history_value",
+      "leak": "full-sample z-score",
+      "inflation": 5.53,
+      "abs_distortion": 5.53
+    },
+    {
+      "signal": "own_history_value",
+      "leak": "full-sample z-score (vs rolling 252)",
+      "inflation": 5.2,
+      "abs_distortion": 5.2
+    },
+    {
+      "signal": "mom_125_0",
+      "leak": "same-bar fill",
+      "inflation": 2.92,
+      "abs_distortion": 2.92
+    },
+    {
+      "signal": "own_history_value",
+      "leak": "same-bar fill",
+      "inflation": -2.84,
+      "abs_distortion": 2.84
+    }
+  ],
+  "zscore_decomposition_mom_120_5": [
+    {
+      "part_borrowed_from": "mean only",
+      "expanding": 0.87,
+      "full": -0.09,
+      "change_full_minus_expanding": -0.96
+    },
+    {
+      "part_borrowed_from": "std only",
+      "expanding": 1.26,
+      "full": 0.84,
+      "change_full_minus_expanding": -0.42
+    },
+    {
+      "part_borrowed_from": "mean and std",
+      "expanding": 1.17,
+      "full": -0.66,
+      "change_full_minus_expanding": -1.83
+    }
+  ],
+  "largest_abs_distortion_by_leak": {
+    "back-fill of vendor holes": 1.78,
+    "centred 21-day window": 36.4,
+    "full-sample z-score": 5.53,
+    "full-sample z-score (vs rolling 252)": 5.2,
+    "global full-sample scaler": 0.0,
+    "same-bar fill": 53.13
+  },
+  "median_abs_distortion_by_leak": {
+    "back-fill of vendor holes": 0.06,
+    "centred 21-day window": 5.99,
+    "full-sample z-score": 1.81,
+    "full-sample z-score (vs rolling 252)": 5.2,
+    "global full-sample scaler": 0.0,
+    "same-bar fill": 2.88
+  },
+  "truncation": [
+    {
+      "standardization": "full-sample per-stock z-score (own-history signal)",
+      "max_abs_weight_difference": 0.0425531914893617,
+      "passed": false
+    },
+    {
+      "standardization": "expanding per-stock z-score (own-history signal)",
+      "max_abs_weight_difference": 0.0,
+      "passed": true
+    },
+    {
+      "standardization": "rolling-252 per-stock z-score (own-history signal)",
+      "max_abs_weight_difference": 0.0,
+      "passed": true
+    },
+    {
+      "standardization": "cross-sectional z-score (momentum)",
+      "max_abs_weight_difference": 0.0,
+      "passed": true
+    },
+    {
+      "standardization": "no standardization (momentum)",
+      "max_abs_weight_difference": 0.0,
+      "passed": true
+    }
+  ],
+  "trial_counter": {
+    "n_books_scored": 35,
+    "note": "every P&L book scored in this file (matrix + z-score decomposition); a diagnostic table, no winner is selected from it; N shown for honesty"
+  },
+  "feature_dictionary_n": 16,
+  "course1_cross_check": {
+    "mom_125_5_gross_sharpe": 1.32
+  }
+}

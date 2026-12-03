@@ -1,0 +1,9 @@
+T_months,recipe,reported_sharpe,delivered_sharpe,equal_weight_sharpe,share_of_trials_beating_equal_weight_pct,largest_long_pct,largest_short_pct,gross_exposure_x
+60,raw means,4.2121,0.6629,1.6432,0.0000,27.3733,-20.8003,2.9447
+60,means shrunk 50%,3.9924,0.9303,1.6432,0.0000,15.2679,-8.3019,1.6223
+60,means shrunk 100%,2.3837,1.1780,1.6432,0.0000,10.1808,-3.5065,1.1666
+60,means shrunk 50% + Ledoit-Wolf covariance,2.8722,1.2952,1.6432,0.0000,8.8913,-2.2506,1.1087
+120,raw means,2.7512,0.9824,1.6432,0.0000,13.0811,-6.4849,1.4109
+120,means shrunk 50%,2.6124,1.2566,1.6432,0.0000,9.2393,-2.6211,1.1103
+120,means shrunk 100%,1.8986,1.4287,1.6432,0.0000,7.2821,-0.6450,1.0197
+120,means shrunk 50% + Ledoit-Wolf covariance,2.2854,1.4431,1.6432,0.0000,7.0918,-0.4709,1.0210

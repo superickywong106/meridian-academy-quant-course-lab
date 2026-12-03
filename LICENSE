@@ -1,0 +1,36 @@
+Meridian Academy — Course Lab terms
+
+This is not a legal opinion.
+
+Copyright © 2026 Argo Consulting and Corporate Services Limited.
+The brand name "Meridian Academy" is a course brand and is not the legal
+copyright owner.
+
+This repository is educational material for the Meridian Academy Full-Stack AI
+Quant courses.
+
+The market data and numerical results in this lab ARE simulated and are tagged
+[SIM]. Dates use a synthetic calendar (Y01–Y13). Stocks have numeric
+identifiers. There are no real tickers and no real market prices.
+
+This material is not investment advice, not a recommendation to buy or sell any
+security, and not a promise or guarantee of returns. Do not use this code or
+these figures to make personal trading or investment decisions.
+
+THE MATERIAL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+
+Grant: if you are a subscriber or enrolled student of the Meridian Academy
+course through meridemy.com or udemy.com, you may use this material for your
+own personal learning, including running the code and reading the fixtures
+on your own machine.
+
+Not granted: redistribution, modification for republication, and public forks.
+A personal-learning license for course subscribers is not a license to
+republish the lab or to treat a public copy as a grant to the general public.
+
+Do not present simulated results as live trading performance or as historical
+results from real markets.
+
+No SPDX license identifier is claimed for these custom terms.

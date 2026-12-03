@@ -1,0 +1,4 @@
+lane,cagr_pct,sharpe,max_dd_pct,months
+"BACKTEST (vectorised twin, ideal fills; monthly closes)",10.804,1.16613,-12.5394,144
+"PAPER (desk simulator, realistic execution; monthly closes)",10.1356,1.0883,-13.5371,144
+LIVE,,,,0

@@ -1,0 +1,11 @@
+{
+  "n_tests": 18,
+  "best_bucket": "month_06",
+  "best_t": -2.23,
+  "best_mean_bps_vs_rest": -16.1,
+  "naive_p_value": 0.0257,
+  "share_of_shuffles_with_a_best_bucket_at_least_this_good_pct": 36.5,
+  "median_best_t_under_the_null": 2.06,
+  "buckets_with_abs_t_over_2": 1,
+  "expected_over_2_by_chance": 0.9
+}

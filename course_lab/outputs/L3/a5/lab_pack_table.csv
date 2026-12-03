@@ -1,0 +1,4 @@
+scenario,aum_at_decision_musd,tell_number_musd,trailing504_net_sharpe,trailing504_net_sharpe_ex_delisting,haircut_line_0.74,haircut_line_0.42,ex_delisting_ic_z_504d,any_headline_alarm_so_far,decomposed_alarm_so_far,p95_order_pct_adv,share_dollars_above_10pct_adv,last_month_net_pct,verdict
+null,12.494,2.90579,2.35616,1.726,0.911107,0.517115,1.25791,False,False,21.4985,0.184081,3.72653,RESIZE
+halve,12.494,2.90579,0.699211,0.194477,0.911107,0.517115,0.16289,False,False,21.2581,0.191951,3.92022,RESIZE
+dies,12.494,2.90579,0.78645,0.229825,0.911107,0.517115,-0.563816,False,False,21.4325,0.181796,0.813224,RESIZE

@@ -1,0 +1,6 @@
+case,max_abs_break_usd,last_day_break_usd,ties_within_1_cent
+clean rebuild,2.14204e-08,-1.76951e-08,True
+one fill dropped (the largest),5954.82,-4885.78,False
+one fill mispriced by 0.05 per share,9.25,-9.25,False
+one fill counted twice (a duplicate message),3331.61,3331.61,False
+stale mark on the last day,1727.82,1727.82,False

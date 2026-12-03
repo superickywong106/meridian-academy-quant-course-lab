@@ -1,0 +1,4 @@
+candidate,mean_daily_bps,worst_day_pct,worst_day_sds,tail_ratio,n_days,net_sharpe
+I8.6 book,2.0850,-1.1720,-5.7620,56.2105,3024,1.6273
+momentum 120/5 sleeve,2.0235,-2.7183,-4.5937,134.3358,3024,0.5428
+event drift sleeve,3.9834,-2.2120,-5.3619,55.5309,3024,1.5328

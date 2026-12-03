@@ -1,0 +1,60 @@
+{
+  "crash_window_absolute_days": [
+    1335,
+    1380
+  ],
+  "crash_window_eval_days": [
+    1083,
+    1128
+  ],
+  "book_estimation_window_days": 252,
+  "var_recap_L1": {
+    "days": 3024,
+    "normal_var99_pct": -2.52,
+    "breaches": 40,
+    "expected_breaches": 30.2,
+    "empirical_q01_pct": -2.88,
+    "worst_day_pct": -10.83,
+    "worst_day_in_sigmas": -9.9,
+    "days_beyond_4_sigma": 7,
+    "normal_expected_days_beyond_4_sigma": 0.096
+  },
+  "market_vol_target_recap_L1": {
+    "raw": {
+      "sharpe": 0.5,
+      "cagr_pct": 7.5,
+      "vol_pct": 17.4,
+      "max_dd_pct": -46.9,
+      "longest_underwater_days": 922,
+      "final_wealth": 2.372
+    },
+    "vol_targeted_10pct": {
+      "sharpe": 0.63,
+      "cagr_pct": 6.3,
+      "vol_pct": 10.7,
+      "max_dd_pct": -26.7,
+      "longest_underwater_days": 952,
+      "final_wealth": 2.081
+    }
+  },
+  "O2_fire_days_book_A_eval_coordinates_after_estimation_window": [
+    151,
+    638,
+    1559,
+    2407,
+    2468
+  ],
+  "avg_gross_exposure_x": {
+    "A equal-capital five": 1.1878,
+    "B winners-only": 1.3745507117168942
+  },
+  "cost_per_unit_of_exposure_change_bps": {
+    "A equal-capital five": 22.473176000000002,
+    "B winners-only": 26.006499465683643
+  },
+  "hedge_ratio": 0.6,
+  "put_spread_strikes": [
+    -0.05,
+    -0.2
+  ]
+}

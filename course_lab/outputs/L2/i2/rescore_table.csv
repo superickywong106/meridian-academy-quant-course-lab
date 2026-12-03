@@ -1,0 +1,21 @@
+candidate,kind,gate,threshold,value,passed
+Momentum 120/5,kill,headline net Sharpe >= baseline,0.5000,0.5428,True
+Momentum 120/5,kill,CPCV 5th-percentile path Sharpe > 0,0.0000,0.1320,True
+Momentum 120/5,kill,lag retention (+1 day) >= 0.75,0.7500,1.1185,True
+Momentum 120/5,promote,CPCV median path Sharpe >= baseline,0.5000,0.4554,False
+Momentum 120/5,promote,DSR >= 0.95 (N from registry),0.9500,0.0035,False
+Momentum 120/5,promote,PBO <= 0.20,0.2000,0.1200,True
+Momentum 120/5,promote,95% CI lower bound > 0,0.0000,-0.0160,False
+Momentum 120/5,promote,net Sharpe at 2x costs > 0,0.0000,-0.2283,False
+Momentum 120/5,promote,t-statistic >= 3.0,3.0000,1.8804,False
+Momentum 120/5,promote,pre-registered confirmation passed,1.0000,1.0000,True
+Strategy Zero 20/10,kill,headline net Sharpe >= baseline,0.5000,0.0129,False
+Strategy Zero 20/10,kill,CPCV 5th-percentile path Sharpe > 0,0.0000,0.3071,True
+Strategy Zero 20/10,kill,lag retention (+1 day) >= 0.75,0.7500,1.3670,True
+Strategy Zero 20/10,promote,CPCV median path Sharpe >= baseline,0.5000,0.3071,False
+Strategy Zero 20/10,promote,DSR >= 0.95 (N from registry),0.9500,0.0000,False
+Strategy Zero 20/10,promote,PBO <= 0.20,0.2000,0.0000,True
+Strategy Zero 20/10,promote,95% CI lower bound > 0,0.0000,-0.5590,False
+Strategy Zero 20/10,promote,net Sharpe at 2x costs > 0,0.0000,-0.4309,False
+Strategy Zero 20/10,promote,t-statistic >= 3.0,3.0000,0.0445,False
+Strategy Zero 20/10,promote,pre-registered confirmation passed,1.0000,0.0000,False

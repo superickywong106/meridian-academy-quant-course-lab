@@ -1,0 +1,299 @@
+{
+  "part1_rule": {
+    "story": "A stock that falls much further than its own noise often bounces, because someone was forced to sell. A buyer is paid for taking the other side.",
+    "entry": "5-day return at least 2 standard deviations below normal (own trailing 60-day vol); buy the next open; one position per stock",
+    "size": "0.5% of capital per position, exposure capped at 100%",
+    "exits": {
+      "A": "hold 5 days",
+      "B": "sell at +2% (next open); no stop; sell after 20 days if neither",
+      "C": "as B, plus a stop at -5%"
+    },
+    "n_exit_variants": 3
+  },
+  "exits": {
+    "A_fixed_5_days": {
+      "trades": {
+        "n_trades": 14181,
+        "win_rate_pct": 50.3,
+        "avg_win_pct": 4.27,
+        "avg_loss_pct": -4.11,
+        "payoff_ratio": 1.04,
+        "expectancy_bps_per_trade": 10.8,
+        "expectancy_standard_error_bps": 5.0,
+        "round_trip_toll_bps": 39.2,
+        "expectancy_after_toll_bps": -28.3,
+        "worst_1pct_of_trades_pct": -13.9,
+        "worst_trade_pct": -73.7,
+        "skew": -0.9,
+        "avg_days_held_winners": 5.0,
+        "avg_days_held_losers": 5.0,
+        "share_ended_by_delisting_pct": 0.13,
+        "share_ended_by_take_profit_pct": 0.0,
+        "share_ended_by_time_stop_pct": 99.9,
+        "share_ended_by_stop_pct": 0.0,
+        "share_of_open_positions_under_water_avg_pct": 46.0,
+        "share_of_open_positions_under_water_in_crash_pct": 47.3
+      },
+      "book": {
+        "intended_exposure_avg_pct": 11.7,
+        "intended_exposure_in_crash_window_pct": 30.2,
+        "crash_vs_average_exposure_ratio": 2.58,
+        "intended_exposure_peak_pct": 170.5,
+        "days_capped_at_100pct": 21,
+        "gross_sharpe": 0.23,
+        "net_sharpe": -0.36,
+        "net_cagr_pct": -1.5,
+        "net_max_dd_pct": -25.3,
+        "turnover_x_per_year": 11.8,
+        "cost_drag_pct_per_year": 2.32,
+        "crash_window_return_pct": -1.6
+      }
+    },
+    "B_take_profit_2pct_no_stop": {
+      "trades": {
+        "n_trades": 13345,
+        "win_rate_pct": 72.5,
+        "avg_win_pct": 3.63,
+        "avg_loss_pct": -9.03,
+        "payoff_ratio": 0.4,
+        "expectancy_bps_per_trade": 14.6,
+        "expectancy_standard_error_bps": 6.5,
+        "round_trip_toll_bps": 39.0,
+        "expectancy_after_toll_bps": -24.4,
+        "worst_1pct_of_trades_pct": -24.6,
+        "worst_trade_pct": -73.7,
+        "skew": -2.65,
+        "avg_days_held_winners": 5.8,
+        "avg_days_held_losers": 18.7,
+        "share_ended_by_delisting_pct": 0.33,
+        "share_ended_by_take_profit_pct": 72.9,
+        "share_ended_by_time_stop_pct": 26.8,
+        "share_ended_by_stop_pct": 0.0,
+        "share_of_open_positions_under_water_avg_pct": 71.7,
+        "share_of_open_positions_under_water_in_crash_pct": 82.5
+      },
+      "book": {
+        "intended_exposure_avg_pct": 20.7,
+        "intended_exposure_in_crash_window_pct": 52.4,
+        "crash_vs_average_exposure_ratio": 2.53,
+        "intended_exposure_peak_pct": 153.5,
+        "days_capped_at_100pct": 60,
+        "gross_sharpe": 0.17,
+        "net_sharpe": -0.19,
+        "net_cagr_pct": -1.3,
+        "net_max_dd_pct": -31.7,
+        "turnover_x_per_year": 11.2,
+        "cost_drag_pct_per_year": 2.18,
+        "crash_window_return_pct": -1.4
+      }
+    },
+    "C_take_profit_2pct_stop_5pct": {
+      "trades": {
+        "n_trades": 15136,
+        "win_rate_pct": 64.0,
+        "avg_win_pct": 3.65,
+        "avg_loss_pct": -6.14,
+        "payoff_ratio": 0.59,
+        "expectancy_bps_per_trade": 12.5,
+        "expectancy_standard_error_bps": 4.6,
+        "round_trip_toll_bps": 39.2,
+        "expectancy_after_toll_bps": -26.7,
+        "worst_1pct_of_trades_pct": -11.7,
+        "worst_trade_pct": -73.7,
+        "skew": -1.53,
+        "avg_days_held_winners": 4.7,
+        "avg_days_held_losers": 6.9,
+        "share_ended_by_delisting_pct": 0.0,
+        "share_ended_by_take_profit_pct": 65.2,
+        "share_ended_by_time_stop_pct": 2.8,
+        "share_ended_by_stop_pct": 32.1,
+        "share_of_open_positions_under_water_avg_pct": 60.4,
+        "share_of_open_positions_under_water_in_crash_pct": 62.2
+      },
+      "book": {
+        "intended_exposure_avg_pct": 13.8,
+        "intended_exposure_in_crash_window_pct": 23.2,
+        "crash_vs_average_exposure_ratio": 1.68,
+        "intended_exposure_peak_pct": 140.0,
+        "days_capped_at_100pct": 13,
+        "gross_sharpe": 0.25,
+        "net_sharpe": -0.4,
+        "net_cagr_pct": -1.6,
+        "net_max_dd_pct": -27.6,
+        "turnover_x_per_year": 12.6,
+        "cost_drag_pct_per_year": 2.47,
+        "crash_window_return_pct": -1.9
+      }
+    }
+  },
+  "comparison": {
+    "same_entries": false,
+    "win_rate_pct": [
+      50.3,
+      72.5,
+      64.0
+    ],
+    "expectancy_bps": [
+      10.8,
+      14.6,
+      12.5
+    ],
+    "standard_error_bps": [
+      5.0,
+      6.5,
+      4.6
+    ],
+    "worst_1pct_pct": [
+      -13.9,
+      -24.6,
+      -11.7
+    ],
+    "note": "Exit rules change the win rate and the tail; the expectancy per trade moves by less than about one standard error."
+  },
+  "part2_planted_reversal": {
+    "book": "5-day reversal, long the 10% biggest losers, short the 10% biggest winners, rebalanced daily, trade next open",
+    "gross_sharpe": 0.66,
+    "net_sharpe_1x": -8.37,
+    "net_sharpe_2x": -17.21,
+    "net_cagr_pct_1x": -51.9,
+    "turnover_x_per_year": 410.8,
+    "edge_bps_per_unit_traded": 1.4,
+    "cost_bps_per_unit_traded": 19.1,
+    "break_even_cost_multiple": 0.07,
+    "lag_gross_sharpe_honest_fills": {
+      "t+1_close": 1.05,
+      "t+1_open": 0.66,
+      "t+2_open": 0.51
+    }
+  },
+  "fix_ladder": {
+    "n_variants": 10,
+    "rows": [
+      {
+        "variant": "every 1d, all names",
+        "rebalance_every_days": 1,
+        "universe": "all names",
+        "turnover_x_per_year": 410.8,
+        "toll_pct_per_year": 78.49,
+        "gross_return_pct_per_year": 5.71,
+        "break_even_cost_multiple": 0.07,
+        "gross_sharpe": 0.66,
+        "net_sharpe": -8.37,
+        "net_cagr_pct": -51.9
+      },
+      {
+        "variant": "every 1d, 100 largest",
+        "rebalance_every_days": 1,
+        "universe": "100 largest",
+        "turnover_x_per_year": 422.6,
+        "toll_pct_per_year": 30.66,
+        "gross_return_pct_per_year": 9.43,
+        "break_even_cost_multiple": 0.31,
+        "gross_sharpe": 0.56,
+        "net_sharpe": -1.26,
+        "net_cagr_pct": -20.3
+      },
+      {
+        "variant": "every 1d, 50 largest",
+        "rebalance_every_days": 1,
+        "universe": "50 largest",
+        "turnover_x_per_year": 433.6,
+        "toll_pct_per_year": 26.23,
+        "gross_return_pct_per_year": 15.85,
+        "break_even_cost_multiple": 0.6,
+        "gross_sharpe": 0.68,
+        "net_sharpe": -0.44,
+        "net_cagr_pct": -12.3
+      },
+      {
+        "variant": "every 5d, all names",
+        "rebalance_every_days": 5,
+        "universe": "all names",
+        "turnover_x_per_year": 176.1,
+        "toll_pct_per_year": 33.71,
+        "gross_return_pct_per_year": -2.51,
+        "break_even_cost_multiple": -0.07,
+        "gross_sharpe": -0.29,
+        "net_sharpe": -3.83,
+        "net_cagr_pct": -30.7
+      },
+      {
+        "variant": "every 5d, 100 largest",
+        "rebalance_every_days": 5,
+        "universe": "100 largest",
+        "turnover_x_per_year": 177.2,
+        "toll_pct_per_year": 12.78,
+        "gross_return_pct_per_year": 4.47,
+        "break_even_cost_multiple": 0.35,
+        "gross_sharpe": 0.27,
+        "net_sharpe": -0.5,
+        "net_cagr_pct": -9.2
+      },
+      {
+        "variant": "every 5d, 50 largest",
+        "rebalance_every_days": 5,
+        "universe": "50 largest",
+        "turnover_x_per_year": 178.3,
+        "toll_pct_per_year": 10.73,
+        "gross_return_pct_per_year": 5.92,
+        "break_even_cost_multiple": 0.55,
+        "gross_sharpe": 0.26,
+        "net_sharpe": -0.21,
+        "net_cagr_pct": -7.2
+      },
+      {
+        "variant": "every 21d, all names",
+        "rebalance_every_days": 21,
+        "universe": "all names",
+        "turnover_x_per_year": 41.8,
+        "toll_pct_per_year": 7.96,
+        "gross_return_pct_per_year": -3.77,
+        "break_even_cost_multiple": -0.47,
+        "gross_sharpe": -0.43,
+        "net_sharpe": -1.3,
+        "net_cagr_pct": -11.4
+      },
+      {
+        "variant": "every 21d, 100 largest",
+        "rebalance_every_days": 21,
+        "universe": "100 largest",
+        "turnover_x_per_year": 42.2,
+        "toll_pct_per_year": 3.07,
+        "gross_return_pct_per_year": -1.42,
+        "break_even_cost_multiple": -0.46,
+        "gross_sharpe": -0.09,
+        "net_sharpe": -0.28,
+        "net_cagr_pct": -5.6
+      },
+      {
+        "variant": "every 21d, 50 largest",
+        "rebalance_every_days": 21,
+        "universe": "50 largest",
+        "turnover_x_per_year": 42.2,
+        "toll_pct_per_year": 2.55,
+        "gross_return_pct_per_year": 9.63,
+        "break_even_cost_multiple": 3.78,
+        "gross_sharpe": 0.44,
+        "net_sharpe": 0.32,
+        "net_cagr_pct": 4.8
+      },
+      {
+        "variant": "band 10% in / 30% out, all names, daily",
+        "rebalance_every_days": 1,
+        "universe": "all names (band)",
+        "turnover_x_per_year": 233.7,
+        "toll_pct_per_year": 44.65,
+        "gross_return_pct_per_year": 1.64,
+        "break_even_cost_multiple": 0.04,
+        "gross_sharpe": 0.23,
+        "net_sharpe": -6.07,
+        "net_cagr_pct": -35.1
+      }
+    ],
+    "n_positive_net_sharpe": 1,
+    "positive_rungs": [
+      "every 21d, 50 largest"
+    ],
+    "verdict": "One rung of ten is positive after costs: a book of 5 names per side whose neighbouring rungs are all negative. Twelve years of that has a Sharpe standard error near 0.3 (1/sqrt(12) = 0.29), so it is a one-standard-error result, the best of N = 10, not an edge. The daily book of the 411x turnover, all names, loses 8.4 Sharpe points."
+  }
+}

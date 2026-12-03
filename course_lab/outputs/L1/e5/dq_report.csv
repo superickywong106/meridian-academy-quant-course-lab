@@ -1,0 +1,11 @@
+gate,check,severity,cells_flagged,first_example
+G0,gap rule from E2.4 (> 4 calendar days),warn,3,stock 415 on 2012-04-18
+G1,completeness vs dates found in the file,block,30,stock 40 on 2024-02-27
+G2,completeness vs reference calendar,block,130,stock 0 on 2013-12-05
+G3,date not on the reference calendar,block,3,stock 378 on 2014-05-24
+G4,"key (date, stock) unique",block,20,stock 189 on 2013-04-23
+G5,dates increase in file order,block,220,stock 0 on 2018-02-23
+G6,price present and > 0,block,11,stock 351 on 2013-03-13
+G7,stale run >= 5 identical closes,block,50,stock 0 on 2016-06-06
+G8,one-day move beyond 35%,warn,56,stock 0 on 2017-03-06
+G9,V-shaped spike (move undone next day),block,6,stock 3 on 2015-09-01

@@ -1,0 +1,8 @@
+pr,edit,ruff_findings,test_banned_patterns,test_truncation_3_days,test_truncation_24_days,test_pairing_is_next_day,test_golden_headline,headline_gross_sharpe,sharpe_with_next_day_pairing,truncation_days_flagged_of_3,truncation_days_flagged_of_24,pytest
+clean,(no edit),0,PASS,PASS,PASS,PASS,PASS,0.67,0.67,0,0,5 passed
+PR1,same-bar fills,0,PASS,PASS,PASS,FAIL,FAIL,-23.66,0.67,0,0,"2 failed, 3 passed"
+PR2,centred window,0,FAIL,FAIL,FAIL,PASS,FAIL,20.63,20.63,3,24,"4 failed, 1 passed"
+PR3,full-sample normalising,0,FAIL,FAIL,FAIL,PASS,FAIL,0.82,0.82,3,24,"4 failed, 1 passed"
+PR4,back-filling gaps,0,FAIL,FAIL,FAIL,PASS,FAIL,0.61,0.61,3,7,"4 failed, 1 passed"
+PR5,resampling label,0,FAIL,FAIL,FAIL,PASS,FAIL,4.47,4.47,3,21,"4 failed, 1 passed"
+PR6,same-bar breakout fill,0,PASS,PASS,PASS,FAIL,FAIL,21.78,0.67,0,0,"2 failed, 3 passed"

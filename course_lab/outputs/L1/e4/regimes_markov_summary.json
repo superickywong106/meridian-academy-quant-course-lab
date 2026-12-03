@@ -1,0 +1,85 @@
+{
+  "model": "statsmodels MarkovRegression, 2 regimes, trend='c', switching_variance=True, fitted once on 3,024 days of the market (returns x 100)",
+  "calm": {
+    "mean_pct_per_day": 0.011,
+    "vol_pct_per_year": 10.9
+  },
+  "stress": {
+    "mean_pct_per_day": 0.093,
+    "vol_pct_per_year": 27.6
+  },
+  "share_of_days_p_stress_above_half": {
+    "smoothed": 0.251,
+    "filtered": 0.219
+  },
+  "adf_p_value": {
+    "log_price": 0.92,
+    "daily_returns": 0.0
+  },
+  "next_block_correlation_20d": {
+    "volatility": 0.5,
+    "return": -0.03,
+    "blocks": 151,
+    "approx_standard_error": 0.08
+  },
+  "seven_worst_days": [
+    {
+      "eval_year": "Y02",
+      "return_pct": -10.83,
+      "p_stress_day_before_smoothed": 0.9,
+      "p_stress_day_before_filtered": 0.4,
+      "p_stress_same_day_filtered": 1.0
+    },
+    {
+      "eval_year": "Y05",
+      "return_pct": -10.2,
+      "p_stress_day_before_smoothed": 0.97,
+      "p_stress_day_before_filtered": 0.69,
+      "p_stress_same_day_filtered": 1.0
+    },
+    {
+      "eval_year": "Y06",
+      "return_pct": -4.92,
+      "p_stress_day_before_smoothed": 0.95,
+      "p_stress_day_before_filtered": 0.56,
+      "p_stress_same_day_filtered": 1.0
+    },
+    {
+      "eval_year": "Y08",
+      "return_pct": -5.54,
+      "p_stress_day_before_smoothed": 0.96,
+      "p_stress_day_before_filtered": 0.66,
+      "p_stress_same_day_filtered": 1.0
+    },
+    {
+      "eval_year": "Y08",
+      "return_pct": -4.96,
+      "p_stress_day_before_smoothed": 0.99,
+      "p_stress_day_before_filtered": 0.9,
+      "p_stress_same_day_filtered": 1.0
+    },
+    {
+      "eval_year": "Y08",
+      "return_pct": -5.33,
+      "p_stress_day_before_smoothed": 0.94,
+      "p_stress_day_before_filtered": 0.53,
+      "p_stress_same_day_filtered": 1.0
+    },
+    {
+      "eval_year": "Y10",
+      "return_pct": -4.57,
+      "p_stress_day_before_smoothed": 0.39,
+      "p_stress_day_before_filtered": 0.04,
+      "p_stress_same_day_filtered": 1.0
+    }
+  ],
+  "average_p_stress_day_before": {
+    "smoothed": 0.87,
+    "filtered": 0.54
+  },
+  "corr_with_next_day_abs_return": {
+    "smoothed": 0.45,
+    "filtered": 0.19
+  },
+  "note": "Even the filtered line uses parameters fitted on all the data; only the probabilities are causal."
+}

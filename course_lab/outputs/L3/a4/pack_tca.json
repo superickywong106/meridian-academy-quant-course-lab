@@ -1,0 +1,43 @@
+{
+  "live": {
+    "delay_bps": 2.090326047305701,
+    "fill_rate": 0.863134283344643,
+    "filled_shares": 228955,
+    "intended_shares": 265260,
+    "n_fills": 4072,
+    "not_filled_pct_of_intended": 13.686571665535697,
+    "not_filled_usd": -2773.8218493685335,
+    "shortfall_bps_of_traded": 12.003034069451276,
+    "spread_bps": 16.880150706892564,
+    "timing_bps": -6.96744268474699,
+    "traded_notional": 5105675.88927912,
+    "within_budget": false
+  },
+  "live_fix": {
+    "delay_bps": -0.9228803795373651,
+    "fill_rate": 0.9728282928006494,
+    "filled_shares": 266052,
+    "intended_shares": 273483,
+    "n_fills": 9313,
+    "not_filled_pct_of_intended": 2.717170719935058,
+    "not_filled_usd": -2478.4654232293856,
+    "shortfall_bps_of_traded": 8.34017001676061,
+    "spread_bps": 16.969825763589203,
+    "timing_bps": -7.706775367291226,
+    "traded_notional": 5932574.760729456,
+    "within_budget": true
+  },
+  "paper": {
+    "delay_bps": 1.3652289136036588,
+    "fill_rate": 1.0,
+    "filled_shares": 238671,
+    "intended_shares": 238671,
+    "n_fills": 684,
+    "not_filled_pct_of_intended": 0.0,
+    "not_filled_usd": 0.0,
+    "shortfall_bps_of_traded": -3.2234983210517694,
+    "spread_bps": -0.0,
+    "timing_bps": -4.588727234655428,
+    "traded_notional": 5266831.512745109
+  }
+}

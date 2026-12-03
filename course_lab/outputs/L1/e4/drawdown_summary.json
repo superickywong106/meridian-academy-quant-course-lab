@@ -1,0 +1,122 @@
+{
+  "assumptions": "normal i.i.d. daily returns, 15% annual vol, 10 years, 2,000 paths per Sharpe, seed 5 (reproduces sharpe_math.json)",
+  "base_case_by_true_sharpe": {
+    "0.5": {
+      "median_max_dd_pct": -30.4,
+      "p90_worst_max_dd_pct": -44.7,
+      "p95_worst_max_dd_pct": -49.1,
+      "median_longest_underwater_days": 855,
+      "p90_longest_underwater_days": 1833,
+      "prob_at_least_one_20pct_drawdown_pct": 94.0
+    },
+    "1.0": {
+      "median_max_dd_pct": -23.0,
+      "p90_worst_max_dd_pct": -32.6,
+      "p95_worst_max_dd_pct": -36.1,
+      "median_longest_underwater_days": 471,
+      "p90_longest_underwater_days": 941,
+      "prob_at_least_one_20pct_drawdown_pct": 69.8
+    },
+    "2.0": {
+      "median_max_dd_pct": -15.6,
+      "p90_worst_max_dd_pct": -21.4,
+      "p95_worst_max_dd_pct": -23.3,
+      "median_longest_underwater_days": 208,
+      "p90_longest_underwater_days": 351,
+      "prob_at_least_one_20pct_drawdown_pct": 15.8
+    }
+  },
+  "median_path_example_sharpe1": {
+    "path_index_in_2000": 183,
+    "max_dd_pct": -23.0,
+    "longest_underwater_days": 502,
+    "final_wealth": 2.88
+  },
+  "years_underwater_sharpe1_median": 1.9,
+  "years_underwater_sharpe2_median": 0.8,
+  "drawdown_per_point_of_vol_p90_sharpe1": 2.17,
+  "vol_that_keeps_p90_drawdown_inside_budget_pct": {
+    "10pct": 4.6,
+    "15pct": 6.9,
+    "20pct": 9.2
+  },
+  "fat_tails_and_clustering_sharpe1_15vol": {
+    "median_max_dd_pct": -22.1,
+    "p90_worst_max_dd_pct": -31.5,
+    "median_longest_underwater_days": 446,
+    "prob_at_least_one_20pct_drawdown_pct": 65.0,
+    "realised_sharpe_mean_of_paths": 1.04
+  },
+  "recovery_arithmetic": [
+    {
+      "loss_pct": 10,
+      "gain_needed_pct": 11.1
+    },
+    {
+      "loss_pct": 20,
+      "gain_needed_pct": 25.0
+    },
+    {
+      "loss_pct": 33,
+      "gain_needed_pct": 49.3
+    },
+    {
+      "loss_pct": 50,
+      "gain_needed_pct": 100.0
+    },
+    {
+      "loss_pct": 70,
+      "gain_needed_pct": 233.3
+    }
+  ],
+  "three_year_record_sharpe1_worst_dd_percentiles_pct": {
+    "median": -16.5,
+    "p90": -25.2,
+    "p95": -28.7,
+    "p99": -35.1
+  },
+  "touch_table": [
+    {
+      "vol_pct": 3,
+      "sharpe": 1.0,
+      "years": 1,
+      "touch_5pct_dd_chance_pct": 3.3,
+      "touch_7p5pct_dd_chance_pct": 0.2
+    },
+    {
+      "vol_pct": 3,
+      "sharpe": 1.0,
+      "years": 3,
+      "touch_5pct_dd_chance_pct": 16.2,
+      "touch_7p5pct_dd_chance_pct": 2.3
+    },
+    {
+      "vol_pct": 5,
+      "sharpe": 1.0,
+      "years": 1,
+      "touch_5pct_dd_chance_pct": 26.5,
+      "touch_7p5pct_dd_chance_pct": 5.6
+    },
+    {
+      "vol_pct": 5,
+      "sharpe": 1.0,
+      "years": 3,
+      "touch_5pct_dd_chance_pct": 66.8,
+      "touch_7p5pct_dd_chance_pct": 24.1
+    },
+    {
+      "vol_pct": 8,
+      "sharpe": 1.0,
+      "years": 1,
+      "touch_5pct_dd_chance_pct": 70.8,
+      "touch_7p5pct_dd_chance_pct": 32.0
+    },
+    {
+      "vol_pct": 8,
+      "sharpe": 1.0,
+      "years": 3,
+      "touch_5pct_dd_chance_pct": 98.2,
+      "touch_7p5pct_dd_chance_pct": 74.3
+    }
+  ]
+}

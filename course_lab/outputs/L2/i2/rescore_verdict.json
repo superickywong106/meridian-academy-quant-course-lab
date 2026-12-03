@@ -1,0 +1,267 @@
+{
+  "policy": {
+    "policy": "policy-v1",
+    "frozen_on": "2026-10-26",
+    "evaluation": {
+      "periods_per_year": 252,
+      "label_window_days": 5,
+      "embargo_days": 5,
+      "baseline_sharpe": 0.5
+    },
+    "cpcv": {
+      "n_groups": 10,
+      "k_test": 3
+    },
+    "bootstrap": {
+      "n_boot": 5000,
+      "seed": 20261026
+    },
+    "pbo": {
+      "n_blocks": 16
+    },
+    "dsr": {
+      "n_trials_source": "registry"
+    },
+    "kill_if_any": {
+      "headline_sharpe_below_baseline": true,
+      "cpcv_p5_path_sharpe_at_or_below": 0.0,
+      "lag_retention_below": 0.75
+    },
+    "promote_only_if_all": {
+      "cpcv_median_path_sharpe_at_least_baseline": true,
+      "dsr_at_least": 0.95,
+      "pbo_at_most": 0.2,
+      "ci_lower_bound_above": 0.0,
+      "net_sharpe_at_2x_costs_above": 0.0,
+      "t_stat_at_least": 3.0,
+      "confirmation_passed": true
+    },
+    "confirmation": {
+      "n_markets": 10,
+      "first_seed": 101,
+      "pass_if_median_net_sharpe_above": 0.0,
+      "pass_if_share_positive_at_least": 0.7
+    }
+  },
+  "n_registry": 89,
+  "candidates": [
+    {
+      "name": "Momentum 120/5",
+      "verdict": "HOLD",
+      "claim": "Momentum 120/5: net Sharpe 0.54 (95% CI -0.02 to 1.08; N = 89; DSR 0.00; PBO 0.12; CPCV median 0.46, 5th percentile 0.13). Verdict HOLD.",
+      "failed_gates": [
+        "CPCV median path Sharpe >= baseline",
+        "DSR >= 0.95 (N from registry)",
+        "95% CI lower bound > 0",
+        "net Sharpe at 2x costs > 0",
+        "t-statistic >= 3.0"
+      ],
+      "evidence": {
+        "headline_net_sharpe": 0.5428,
+        "ci_lo": -0.016,
+        "ci_hi": 1.0826,
+        "t_stat": 1.8804,
+        "n_trials_registry": 89,
+        "sr0": 1.3179,
+        "dsr": 0.0035,
+        "pbo": 0.12,
+        "cpcv_paths": 36,
+        "cpcv_median": 0.4554,
+        "cpcv_p5": 0.132,
+        "cpcv_p95": 0.7754,
+        "net_sharpe_2x_costs": -0.2283,
+        "net_sharpe_lag_plus_1": 0.6071,
+        "lag_retention": 1.1185,
+        "confirmation_median": 0.3946,
+        "confirmation_share_positive": 0.7,
+        "confirmation_passed": true
+      },
+      "gates": [
+        {
+          "kind": "kill",
+          "gate": "headline net Sharpe >= baseline",
+          "threshold": 0.5,
+          "value": 0.5428,
+          "passed": true
+        },
+        {
+          "kind": "kill",
+          "gate": "CPCV 5th-percentile path Sharpe > 0",
+          "threshold": 0.0,
+          "value": 0.132,
+          "passed": true
+        },
+        {
+          "kind": "kill",
+          "gate": "lag retention (+1 day) >= 0.75",
+          "threshold": 0.75,
+          "value": 1.1185,
+          "passed": true
+        },
+        {
+          "kind": "promote",
+          "gate": "CPCV median path Sharpe >= baseline",
+          "threshold": 0.5,
+          "value": 0.4554,
+          "passed": false
+        },
+        {
+          "kind": "promote",
+          "gate": "DSR >= 0.95 (N from registry)",
+          "threshold": 0.95,
+          "value": 0.0035,
+          "passed": false
+        },
+        {
+          "kind": "promote",
+          "gate": "PBO <= 0.20",
+          "threshold": 0.2,
+          "value": 0.12,
+          "passed": true
+        },
+        {
+          "kind": "promote",
+          "gate": "95% CI lower bound > 0",
+          "threshold": 0.0,
+          "value": -0.016,
+          "passed": false
+        },
+        {
+          "kind": "promote",
+          "gate": "net Sharpe at 2x costs > 0",
+          "threshold": 0.0,
+          "value": -0.2283,
+          "passed": false
+        },
+        {
+          "kind": "promote",
+          "gate": "t-statistic >= 3.0",
+          "threshold": 3.0,
+          "value": 1.8804,
+          "passed": false
+        },
+        {
+          "kind": "promote",
+          "gate": "pre-registered confirmation passed",
+          "threshold": 1,
+          "value": 1.0,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Strategy Zero 20/10",
+      "verdict": "KILL",
+      "claim": "Strategy Zero 20/10: net Sharpe 0.01 (95% CI -0.56 to 0.58; N = 89; DSR 0.00; PBO 0.00; CPCV median 0.31, 5th percentile 0.31). Verdict KILL.",
+      "failed_gates": [
+        "headline net Sharpe >= baseline",
+        "CPCV median path Sharpe >= baseline",
+        "DSR >= 0.95 (N from registry)",
+        "95% CI lower bound > 0",
+        "net Sharpe at 2x costs > 0",
+        "t-statistic >= 3.0",
+        "pre-registered confirmation passed"
+      ],
+      "evidence": {
+        "headline_net_sharpe": 0.0129,
+        "ci_lo": -0.559,
+        "ci_hi": 0.5769,
+        "t_stat": 0.0445,
+        "n_trials_registry": 89,
+        "sr0": 2.4548,
+        "dsr": 0.0,
+        "pbo": 0.0,
+        "cpcv_paths": 36,
+        "cpcv_median": 0.3071,
+        "cpcv_p5": 0.3071,
+        "cpcv_p95": 0.3071,
+        "net_sharpe_2x_costs": -0.4309,
+        "net_sharpe_lag_plus_1": 0.0176,
+        "lag_retention": 1.367,
+        "confirmation_median": -0.0159,
+        "confirmation_share_positive": 0.5,
+        "confirmation_passed": false
+      },
+      "gates": [
+        {
+          "kind": "kill",
+          "gate": "headline net Sharpe >= baseline",
+          "threshold": 0.5,
+          "value": 0.0129,
+          "passed": false
+        },
+        {
+          "kind": "kill",
+          "gate": "CPCV 5th-percentile path Sharpe > 0",
+          "threshold": 0.0,
+          "value": 0.3071,
+          "passed": true
+        },
+        {
+          "kind": "kill",
+          "gate": "lag retention (+1 day) >= 0.75",
+          "threshold": 0.75,
+          "value": 1.367,
+          "passed": true
+        },
+        {
+          "kind": "promote",
+          "gate": "CPCV median path Sharpe >= baseline",
+          "threshold": 0.5,
+          "value": 0.3071,
+          "passed": false
+        },
+        {
+          "kind": "promote",
+          "gate": "DSR >= 0.95 (N from registry)",
+          "threshold": 0.95,
+          "value": 0.0,
+          "passed": false
+        },
+        {
+          "kind": "promote",
+          "gate": "PBO <= 0.20",
+          "threshold": 0.2,
+          "value": 0.0,
+          "passed": true
+        },
+        {
+          "kind": "promote",
+          "gate": "95% CI lower bound > 0",
+          "threshold": 0.0,
+          "value": -0.559,
+          "passed": false
+        },
+        {
+          "kind": "promote",
+          "gate": "net Sharpe at 2x costs > 0",
+          "threshold": 0.0,
+          "value": -0.4309,
+          "passed": false
+        },
+        {
+          "kind": "promote",
+          "gate": "t-statistic >= 3.0",
+          "threshold": 3.0,
+          "value": 0.0445,
+          "passed": false
+        },
+        {
+          "kind": "promote",
+          "gate": "pre-registered confirmation passed",
+          "threshold": 1,
+          "value": 0.0,
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "momentum_what_would_promote_it": {
+    "years_for_t3_at_sharpe_0_54": 30.9,
+    "years_for_t2_at_sharpe_0_54": 13.7,
+    "sr0_expected_best_of_89": 1.32,
+    "note": "[MATH] years = (t / Sharpe)^2; DSR cannot pass while the observed Sharpe is below SR0"
+  },
+  "confirmation_seeds": "101-110",
+  "confirmation_market_sharpe_median": 0.45
+}

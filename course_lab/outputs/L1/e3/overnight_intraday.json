@@ -1,0 +1,20 @@
+{
+  "note": "In the lab the overnight share of variance and of drift is a DIAL (overnight_share = 0.4 in gtm.py), not a discovery.",
+  "stock_level": {
+    "overnight_share_of_variance_pct": 38.7,
+    "mean_abs_overnight_return_bps": 103,
+    "mean_abs_intraday_return_bps": 125,
+    "n_stock_days": 1511730
+  },
+  "equal_weight_market_mean_bps_per_day": {
+    "overnight": 1.33,
+    "intraday": 1.6
+  },
+  "compounding_identity_max_error": 1.1102230246251565e-16,
+  "phantom_gaps": {
+    "rule": "raw-price overnight return below -40% (implied open = close / (1 + r_id))",
+    "from_raw_unadjusted_prices": 166,
+    "from_lab_r_on": 1,
+    "splits_in_window": 165
+  }
+}

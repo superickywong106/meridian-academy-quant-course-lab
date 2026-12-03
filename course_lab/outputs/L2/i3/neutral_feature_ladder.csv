@@ -1,0 +1,10 @@
+signal,feature,rebalance_every_days,ic_next_day,t_next_day,align_with_planted_signal,gross_sharpe,net_sharpe,turnover_x_per_year
+reversal,raw 5-day return,1,0.00558,4.89000,0.91000,0.62000,-8.33000,410.60000
+reversal,sector-relative 5-day return,1,0.00711,7.51000,0.95400,0.60000,-8.74000,407.00000
+reversal,"sector-relative, divided by 60-day volatility",1,0.00706,7.53000,0.96100,0.87000,-9.54000,423.70000
+reversal,"the planted signal itself (oracle, not tradeable in real life)",1,0.00776,9.40000,1.00000,1.33000,-10.30000,425.50000
+momentum,raw return t-125 to t-5,5,0.00340,2.84000,0.90300,1.32000,0.54000,38.70000
+momentum,sector-relative return,5,0.00241,2.44000,0.95000,1.27000,0.41000,39.00000
+momentum,"sector-relative, divided by 60-day volatility",5,0.00247,2.51000,0.95700,1.14000,0.16000,41.00000
+momentum,group rank (rank within sector),5,0.00213,2.18000,0.94500,1.40000,0.43000,42.70000
+momentum,"the planted signal itself (oracle, not tradeable in real life)",5,0.00093,1.12000,1.00000,1.12000,0.02000,41.10000

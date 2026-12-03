@@ -1,0 +1,8 @@
+{
+  "training_cutoff": "start of Y09",
+  "clean_years_after_cutoff": 4.0,
+  "standard_error_of_sharpe_over_clean_years": 0.53,
+  "years_needed_for_t2_at_sharpe_0_5": 16.0,
+  "years_needed_for_t2_at_sharpe_1_0": 4.0,
+  "formula": "t = Sharpe x sqrt(years)  ->  years = (t / Sharpe)^2  [MATH]"
+}

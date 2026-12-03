@@ -1,0 +1,4 @@
+grid,n_full,pbo_full,n_pruned,pbo_pruned,trials_the_registry_must_still_count
+breakout,60,0.0000,10,0.1648,60
+ma,50,0.2873,10,0.6871,50
+momentum,28,0.1200,10,0.6081,28

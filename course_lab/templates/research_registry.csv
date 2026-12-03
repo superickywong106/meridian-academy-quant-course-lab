@@ -1,0 +1,3 @@
+bet_id,sprint,name,parent_bet,declared_change,cost_days,info_gain_0_3,priority,card_sha256_12,first_trial,last_trial,status,verdict_date,decision_file,reviewer,lessons
+B0,S2026-11-A,momentum 120/5 baseline,,none (reference run),0.5,1,2.0,<sha256_12 of the card>,1,1,held,2026-11-04,docs/minutes/2026-11-04.md,<name or agent>,<one line or test name>
+B1,S2026-11-A,skip 5 -> 10,B0,skip: 5 -> 10,0.5,2,4.0,<sha256_12 of the card>,2,2,held,2026-11-04,docs/minutes/2026-11-04.md,<name or agent>,<one line or test name>

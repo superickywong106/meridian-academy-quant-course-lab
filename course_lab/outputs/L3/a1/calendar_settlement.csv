@@ -1,0 +1,9 @@
+venue,sell_date,weekday,naive_plus_weekdays,calendar_settlement_date,naive_is_wrong,assumed_calendar
+US,2026-12-21,Mon,2026-12-22,2026-12-22,False,False
+US,2026-12-22,Tue,2026-12-23,2026-12-23,False,False
+US,2026-12-23,Wed,2026-12-24,2026-12-24,False,False
+US,2026-12-24,Thu,2026-12-25,2026-12-28,True,False
+HK,2026-12-21,Mon,2026-12-23,2026-12-23,False,True
+HK,2026-12-22,Tue,2026-12-24,2026-12-28,True,True
+HK,2026-12-23,Wed,2026-12-25,2026-12-29,True,True
+HK,2026-12-24,Thu,2026-12-28,2026-12-29,True,True

@@ -1,0 +1,67 @@
+{
+  "data": "synthetic market index, zero true predictability of 20-day returns from these features",
+  "model": "k-nearest-neighbours (k=10) on vol20, mom60, ret5; label = next 20-day return (overlapping)",
+  "rows": 3197,
+  "label_horizon_days": 20,
+  "longest_feature_window_days": 60,
+  "schemes": {
+    "1_shuffled_5fold": {
+      "correlation": 0.369,
+      "r2_pct": 12.5,
+      "rows_scored": 3197,
+      "note": "random rows to the test fold"
+    },
+    "2_blocked_5fold_no_gap": {
+      "correlation": -0.007,
+      "r2_pct": -26.3,
+      "rows_scored": 3197,
+      "note": "contiguous test blocks, nothing removed"
+    },
+    "3_blocked_5fold_purged": {
+      "correlation": -0.01,
+      "r2_pct": -27.0,
+      "rows_scored": 3197,
+      "note": "20 rows purged before each block (label overlap), 60 rows embargoed after (feature overlap)"
+    },
+    "4_expanding_window_gap0": {
+      "correlation": -0.012,
+      "r2_pct": -23.2,
+      "rows_scored": 2660,
+      "note": "forward-only, five test blocks, no gap"
+    },
+    "5_expanding_window_gap20": {
+      "correlation": -0.031,
+      "r2_pct": -24.2,
+      "rows_scored": 2660,
+      "note": "forward-only, five test blocks, 20-row gap = label horizon"
+    },
+    "6_chronological_60_40": {
+      "correlation": -0.015,
+      "r2_pct": -16.5,
+      "rows_scored": 1279,
+      "note": "first 60% train, last 40% test"
+    }
+  },
+  "neighbours_in_time": {
+    "shuffled_5fold": {
+      "mean_neighbours_of_10_within_20_days": 2.06,
+      "share_of_rows_with_at_least_one_such_neighbour_pct": 78.9,
+      "median_days_to_closest_of_the_10_neighbours": 1.0,
+      "correlation_on_rows_with_such_a_neighbour": 0.457,
+      "correlation_on_rows_without": 0.009
+    },
+    "blocked_5fold_no_gap": {
+      "mean_neighbours_of_10_within_20_days": 0.0,
+      "share_of_rows_with_at_least_one_such_neighbour_pct": 0.2,
+      "median_days_to_closest_of_the_10_neighbours": 546.0,
+      "correlation_on_rows_without": -0.008
+    },
+    "chronological_60_40": {
+      "mean_neighbours_of_10_within_20_days": 0.0,
+      "share_of_rows_with_at_least_one_such_neighbour_pct": 0.1,
+      "median_days_to_closest_of_the_10_neighbours": 854.0,
+      "correlation_on_rows_without": -0.015
+    }
+  },
+  "reading": "On a market with zero predictability the honest score is about zero (and R-squared is below zero: the model is worse than predicting the average). Shuffling puts training rows from the same few weeks next to most test rows; their 20-day labels share most of the test row's days, so the model 'predicts' by copying. All of the shuffled skill sits on the rows that have such a neighbour."
+}

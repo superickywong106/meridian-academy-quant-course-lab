@@ -1,0 +1,16 @@
+{
+  "recompute the 20-day window each day (np.std, ddof=1)": {
+    "bit_identical_cells_pct": 5.2,
+    "cells": 1622373,
+    "cells_over_1e-12": 0,
+    "cells_over_1e-9": 0,
+    "max_rel_diff": 2.77481512855454e-13
+  },
+  "running sums (add today, subtract the day that left)": {
+    "bit_identical_cells_pct": 4.5,
+    "cells": 1622373,
+    "cells_over_1e-12": 0,
+    "cells_over_1e-9": 0,
+    "max_rel_diff": 3.2748988380892375e-13
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "checks": [
+    {
+      "check": "inventory entry with owner, tier, validator != owner",
+      "evidence": "lab_model_card.json",
+      "pass": true
+    },
+    {
+      "check": "hash gate: running hash equals the approved hash",
+      "evidence": "approved 1897a1566ecf; D6 shows a mismatch is refused",
+      "pass": true
+    },
+    {
+      "check": "kill drill executed: flag -> first refusal",
+      "evidence": "76.5 simulated minutes (D2)",
+      "pass": true
+    },
+    {
+      "check": "working orders cancelled by the supervisor",
+      "evidence": "4.0 simulated minutes; 14 cancels requested",
+      "pass": true
+    },
+    {
+      "check": "unwind works: REDUCE_ONLY reaches flat",
+      "evidence": "2.0 trading days after the kill day (D2)",
+      "pass": true
+    },
+    {
+      "check": "the gate holds when the book ignores the flag",
+      "evidence": "D3 refused 5074 orders",
+      "pass": true
+    },
+    {
+      "check": "fail closed: missing, corrupt and swapped-model flags all refuse",
+      "evidence": {
+        "D4_flag_file_deleted": {
+          "FLAG_MISSING": 10182
+        },
+        "D5_flag_file_corrupted": {
+          "FLAG_UNREADABLE": 10182
+        },
+        "D6_model_hash_mismatch": {
+          "MODEL_HASH": 10208
+        }
+      },
+      "pass": true
+    },
+    {
+      "check": "audit log is append-only and verifies",
+      "evidence": "3 rows, chain intact; anchor (3, '68419a86fd23')",
+      "pass": true
+    },
+    {
+      "check": "model card complete (owner, validator, approver, retire-when, kill path)",
+      "evidence": "lab_model_card.json",
+      "pass": true
+    },
+    {
+      "check": "the LLM component has its own switch and the sleeve runs without it",
+      "evidence": "D0 vetoed 24 name-days; D7 after the switch 17; D7 refused 0",
+      "pass": true
+    }
+  ],
+  "of": 10,
+  "passed": 10
+}

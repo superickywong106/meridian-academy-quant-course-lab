@@ -1,0 +1,86 @@
+{
+  "base": {
+    "panic_share_of_days_pct": 11.1,
+    "average_exposure": 0.944,
+    "panic_days_share_of_book_net_profit_pct": 58.3,
+    "panic_label_on_share_of_crash_window_pct": 100.0,
+    "book_unscaled": {
+      "sharpe": 0.54,
+      "cagr_pct": 4.8,
+      "vol_pct": 9.4,
+      "max_dd_pct": -16.0,
+      "longest_underwater_days": 724,
+      "final_wealth": 1.749
+    },
+    "overlay_observed": {
+      "sharpe": 0.41,
+      "cagr_pct": 3.3,
+      "vol_pct": 8.7,
+      "max_dd_pct": -16.0,
+      "longest_underwater_days": 739,
+      "final_wealth": 1.474
+    },
+    "flat_exposure_null": {
+      "sharpe": 0.54,
+      "cagr_pct": 4.5,
+      "vol_pct": 8.9,
+      "max_dd_pct": -15.1,
+      "longest_underwater_days": 724,
+      "final_wealth": 1.7
+    },
+    "shifted_label_null_net_sharpe_p5_p50_p95": [
+      0.47,
+      0.54,
+      0.6
+    ],
+    "shifted_label_null_max_dd_p5_p50_p95": [
+      -18.0,
+      -15.7,
+      -13.8
+    ],
+    "share_of_shifted_labels_with_sharpe_at_least_observed_pct": 100.0,
+    "share_of_shifted_labels_with_max_dd_at_least_as_good_pct": 54.4
+  },
+  "snapback_0.5": {
+    "panic_share_of_days_pct": 10.1,
+    "average_exposure": 0.949,
+    "panic_days_share_of_book_net_profit_pct": 43.8,
+    "panic_label_on_share_of_crash_window_pct": 100.0,
+    "book_unscaled": {
+      "sharpe": 0.34,
+      "cagr_pct": 2.8,
+      "vol_pct": 9.4,
+      "max_dd_pct": -21.4,
+      "longest_underwater_days": 1122,
+      "final_wealth": 1.391
+    },
+    "overlay_observed": {
+      "sharpe": 0.29,
+      "cagr_pct": 2.1,
+      "vol_pct": 8.7,
+      "max_dd_pct": -16.0,
+      "longest_underwater_days": 1078,
+      "final_wealth": 1.289
+    },
+    "flat_exposure_null": {
+      "sharpe": 0.34,
+      "cagr_pct": 2.7,
+      "vol_pct": 8.9,
+      "max_dd_pct": -20.4,
+      "longest_underwater_days": 1119,
+      "final_wealth": 1.372
+    },
+    "shifted_label_null_net_sharpe_p5_p50_p95": [
+      0.27,
+      0.34,
+      0.4
+    ],
+    "shifted_label_null_max_dd_p5_p50_p95": [
+      -23.7,
+      -21.2,
+      -17.2
+    ],
+    "share_of_shifted_labels_with_sharpe_at_least_observed_pct": 88.7,
+    "share_of_shifted_labels_with_max_dd_at_least_as_good_pct": 3.2
+  }
+}

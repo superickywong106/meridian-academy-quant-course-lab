@@ -1,0 +1,48 @@
+{
+  "approved_by": "risk officer (Morgan)",
+  "approved_on": "2026-11-04",
+  "beta": [
+    0.00199585,
+    0.00073153,
+    -0.00171941,
+    0.00114628
+  ],
+  "components": [
+    {
+      "id": "M10",
+      "kill": "flag mode",
+      "kind": "ml",
+      "tier": 1
+    },
+    {
+      "id": "M11",
+      "kill": "flag llm: off",
+      "kind": "llm (SIMULATED keyword veto)",
+      "tier": 2
+    }
+  ],
+  "data_version": "d-b9b72efed345",
+  "features": [
+    "mom",
+    "rev",
+    "vol",
+    "size"
+  ],
+  "fixed_clock": "2026-11-04T00:00:00Z",
+  "kill_path": "control/sleeve.flag read by the risk gate on every approve(); modes RUN / REDUCE_ONLY / HALT; fails closed",
+  "model_id": "1897a1566ecf",
+  "monitors": {
+    "drift": "shock PSI, >= 2 of 4 features (A6.3): opens a ticket, never a retrain",
+    "evidence": "Fama-MacBeth z on 104 finished weeks, |z| > 3 twice in a row"
+  },
+  "owner": "research lead (Alex)",
+  "recipe": "score = beta . z(mom, rev, vol, size); beta = Fama-MacBeth mean slope of the 21-day demeaned label",
+  "retire_when": "evidence gate (A6.3) opens twice in a row, OR the validation lapses, OR the hash differs from the approved one",
+  "training_decision_dates": [
+    130,
+    1475
+  ],
+  "training_rule": "labels finished by day 1500 (date + 22 <= 1500)",
+  "validator": "independent validator (not the owner)",
+  "version": "v1"
+}

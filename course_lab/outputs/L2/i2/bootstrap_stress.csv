@@ -1,0 +1,5 @@
+stress,point,lo,hi,p_boot_sharpe_below_zero
+1x costs (the headline),0.5428,-0.0160,1.0826,0.0286
+2x costs,-0.2283,-0.7924,0.3200,0.7930
+one more day of lag (T+2 open),0.6071,0.0485,1.1602,0.0156
+without the crash year (Y05),0.3939,-0.1698,0.9423,0.0822

@@ -1,0 +1,4 @@
+market,checks,psi_alarm_checks,psi_first_alarm_day_after_crash_start,psi_days_after_crash_start,psi_alarm_checks_outside_crash_window,psi_alarm_checks_in_crash_window_1335_1700,evidence_first_alarm_day,evidence_first_alarm_day_oracle,evidence_alarm_checks
+S0_stationary,126,17,,,17,0,,,0
+S1_halve,126,17,,,17,0,,,0
+S2_dies,126,16,,,16,0,,,0

@@ -1,0 +1,124 @@
+{
+  "reproduction": {
+    "best_in_sample_cell_matches_parameter_mining_json": true,
+    "rank_corr_IS_vs_OOS_matches": true
+  },
+  "breakout_family": {
+    "n_settings": 60,
+    "strategy_zero_cell": {
+      "lookback": 20,
+      "hold": 10,
+      "net_sharpe_full": 0.01,
+      "net_sharpe_IS": -0.14,
+      "net_sharpe_OOS": 0.21,
+      "rank_of_60_by_full_period_net_sharpe": 23
+    },
+    "best_full_period_cell": {
+      "lookback": 10,
+      "hold": 20,
+      "net_sharpe_full": 0.31
+    },
+    "best_in_sample_cell": {
+      "lookback": 120,
+      "hold": 20,
+      "net_sharpe_IS": 0.17,
+      "net_sharpe_OOS": 0.36
+    },
+    "settings_beating_market_sharpe_0_50_full_period": 0,
+    "settings_with_positive_net_sharpe_full_period": 24,
+    "settings_passing_P1_beat_the_market": 0,
+    "best_net_sharpe_at_2x_costs_of_any_setting": 0.17,
+    "median_net_sharpe_full": -0.47,
+    "market_sharpe_full_period": 0.5
+  },
+  "momentum_search": {
+    "n_cells": 28,
+    "lookbacks": [
+      40,
+      60,
+      80,
+      100,
+      120,
+      160,
+      200
+    ],
+    "skips": [
+      0,
+      5,
+      10,
+      21
+    ],
+    "planted_cell_120_5": {
+      "net_sharpe_full": 0.54,
+      "net_sharpe_2x": -0.23,
+      "rank_of_28_by_full_period_net_sharpe": 7
+    },
+    "best_full_period_cell": {
+      "lookback": 200,
+      "skip": 0,
+      "net_sharpe_full": 0.78,
+      "net_sharpe_2x": 0.16
+    },
+    "best_in_sample_cell": {
+      "lookback": 200,
+      "skip": 0,
+      "net_sharpe_IS": 1.22,
+      "net_sharpe_OOS": 0.26,
+      "net_sharpe_full": 0.78
+    },
+    "planted_cell_IS_OOS": {
+      "net_sharpe_IS": 0.85,
+      "net_sharpe_OOS": 0.19
+    },
+    "rank_corr_IS_vs_OOS_across_cells": 0.74,
+    "cells_with_net_sharpe_at_least_0_50": 9,
+    "cells_with_t_stat_at_least_3": 0,
+    "highest_t_stat_of_any_cell": 2.7,
+    "net_sharpe_needed_for_t_3_on_12_years": 0.87,
+    "cells_with_positive_net_sharpe": 17,
+    "cells_positive_at_2x_costs": 2,
+    "median_net_sharpe_full": 0.35,
+    "min_net_sharpe_full": -1.15,
+    "max_net_sharpe_full": 0.78,
+    "note": "A real effect is planted at 120/5, so neighbouring cells share it: a plateau, not a spike. The search still has a cost: N=28 goes next to the headline."
+  },
+  "reversal": {
+    "net_sharpe_full": -8.37,
+    "net_sharpe_2x": -17.21,
+    "turnover_x": 410.8
+  },
+  "tally": {
+    "n_tried": 89,
+    "by_family": {
+      "breakout": 60,
+      "momentum": 28,
+      "reversal": 1
+    },
+    "n_promote": 0,
+    "n_hold": 9,
+    "n_kill": 80,
+    "hold_trials": [
+      "mom100_skip5",
+      "mom120_skip0",
+      "mom120_skip5",
+      "mom120_skip10",
+      "mom160_skip0",
+      "mom160_skip5",
+      "mom200_skip0",
+      "mom200_skip5",
+      "mom200_skip10"
+    ],
+    "note": "Statuses apply the E10.1 charter (P1, P2, P3) to every row. 'hold' rows in the momentum family are neighbours on one plateau, not independent edges.",
+    "not_counted": "The 50-setting MA-timing grid of lesson E6.5 asks a different question (timing the market) and is not in this registry."
+  },
+  "charter": {
+    "P1": "net Sharpe at 1x >= 0.50",
+    "P2": "net Sharpe at 2x > 0",
+    "P3": "t-stat >= 3.0 (net Sharpe >= 0.87 on 12 years)",
+    "promote": "P1 and P2 and P3",
+    "hold": "P1 passes, P2 or P3 fails",
+    "kill": "P1 fails"
+  },
+  "seed": 3,
+  "evaluation_years": "Y01-Y12"
+}

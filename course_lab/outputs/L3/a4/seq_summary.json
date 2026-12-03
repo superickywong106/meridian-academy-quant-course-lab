@@ -1,0 +1,86 @@
+{
+  "a3_6_reference": {
+    "cagr_pct": 10.135577737179279,
+    "net_sharpe": 1.0638542004557119,
+    "rejects": 146189
+  },
+  "as_of": "2026-11-04T00:00:00Z",
+  "registry": "5 rows, chain intact",
+  "twin": {
+    "cagr_pct": 10.804016389275661,
+    "final_wealth": 3.4250430467369246,
+    "net_sharpe": 1.1265667368782237
+  },
+  "variants": [
+    {
+      "accepted_of_intended_pct": 71.4025156745813,
+      "break_days": 0,
+      "cagr_gap_vs_twin_pts": -0.6684386520963823,
+      "cagr_pct": 10.135577737179279,
+      "children": 356336,
+      "filled_shares": 33957097,
+      "final_wealth": 3.1851626302713525,
+      "net_sharpe": 1.0638542004557119,
+      "reject_pct": 41.025605046922,
+      "rejects": 146189,
+      "sharpe_gap_vs_twin": -0.06271253642251184,
+      "variant": "baseline"
+    },
+    {
+      "accepted_of_intended_pct": 71.21496485247611,
+      "break_days": 0,
+      "cagr_gap_vs_twin_pts": -0.6614807523700019,
+      "cagr_pct": 10.14253563690566,
+      "children": 356353,
+      "filled_shares": 33961423,
+      "final_wealth": 3.1875781706273236,
+      "net_sharpe": 1.0642569797019237,
+      "reject_pct": 40.94058419600789,
+      "rejects": 145893,
+      "sharpe_gap_vs_twin": -0.06230975717630005,
+      "variant": "sorted"
+    },
+    {
+      "accepted_of_intended_pct": 70.36982098843927,
+      "break_days": 0,
+      "cagr_gap_vs_twin_pts": -0.6842398895878343,
+      "cagr_pct": 10.119776499687827,
+      "children": 243431,
+      "filled_shares": 34068037,
+      "final_wealth": 3.179683222068015,
+      "net_sharpe": 1.0670824041705533,
+      "reject_pct": 27.96274919792467,
+      "rejects": 68070,
+      "sharpe_gap_vs_twin": -0.059484332707670395,
+      "variant": "phased"
+    },
+    {
+      "accepted_of_intended_pct": 100.0,
+      "break_days": 0,
+      "cagr_gap_vs_twin_pts": -0.661871390093749,
+      "cagr_pct": 10.142144999181912,
+      "children": 208575,
+      "filled_shares": 34356600,
+      "final_wealth": 3.187442510341184,
+      "net_sharpe": 1.0601589483941312,
+      "reject_pct": 0.0,
+      "rejects": 0,
+      "sharpe_gap_vs_twin": -0.06640778848409257,
+      "variant": "no_limit"
+    },
+    {
+      "accepted_of_intended_pct": 100.0,
+      "break_days": 0,
+      "cagr_gap_vs_twin_pts": -0.633268008934861,
+      "cagr_pct": 10.1707483803408,
+      "children": 206257,
+      "filled_shares": 34420700,
+      "final_wealth": 3.1973898708263664,
+      "net_sharpe": 1.0631947795973578,
+      "reject_pct": 0.0,
+      "rejects": 0,
+      "sharpe_gap_vs_twin": -0.06337195728086598,
+      "variant": "ideal"
+    }
+  ]
+}

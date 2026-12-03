@@ -1,0 +1,10 @@
+{
+  "extra_column": "refused: header changed: expected 'trade_date,stock_id,close,dollar_volume_musd', got 'trade_date,stock_id,close,dollar_volume_musd,exchange_code'",
+  "from_pandas_adds_metadata_bytes_differ": true,
+  "pandas_metadata_keys": [
+    "pandas"
+  ],
+  "pandas_to_datetime_default_unit": "datetime64[us]",
+  "parquet_created_by": "parquet-cpp-arrow version 26.0.0",
+  "same_instant_ns_vs_us_bytes_differ": true
+}

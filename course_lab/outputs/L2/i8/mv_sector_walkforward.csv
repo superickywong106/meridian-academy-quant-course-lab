@@ -1,0 +1,7 @@
+method,reported_in_sample_sharpe,delivered_gross_sharpe,delivered_net_sharpe,turnover_x_per_year,avg_gross_exposure_x,largest_long_pct_avg,largest_short_pct_avg,largest_single_weight_pct_ever,max_dd_pct,vol_pct
+1/N,0.5391,0.4276,0.4205,0.4087,0.6074,6.0739,6.0739,10.1967,-31.1000,10.9000
+raw mean-variance,1.5522,0.0470,-0.2116,14.5658,2.4611,54.2277,-45.1621,106.3304,-48.6000,10.7000
+means shrunk 50%,1.6695,0.0502,-0.1664,12.1925,2.1663,50.0430,-37.9224,102.3826,-47.7000,10.7000
+means shrunk 100% (minimum variance),0.5800,0.5314,0.4850,2.7705,0.8401,20.5598,-7.2335,35.7423,-30.5000,11.3000
+Ledoit-Wolf + means shrunk 50%,1.6551,0.0915,-0.1200,11.7884,2.0754,48.1232,-35.9198,100.9725,-45.6000,10.6000
+long-only maximum Sharpe,1.4132,0.5891,0.5232,3.8734,0.5557,42.3339,0.0000,79.2030,-32.0000,10.8000

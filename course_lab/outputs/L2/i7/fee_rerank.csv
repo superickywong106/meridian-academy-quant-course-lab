@@ -1,0 +1,4 @@
+book,turnover_x,gross_mean_pct,spread_drag_pct,hk_five_lines_drag_pct,break_even_spread_multiple_spread_only,break_even_spread_multiple_after_hk_lines,spread_only,plus_hk_stamp,after_hk_stamp_duty,after_hk_hkex_trading_fee,after_hk_sfc_levy,after_hk_afrc_levy,after_hk_ccass_settlement_fee,plus_us_lines_asof_2026_09_30,plus_us_lines_asof_2026_10_26,rank_spread_only,rank_plus_hk_stamp,rank_after_hk_ccass_settlement_fee,rank_plus_us_lines_asof_2026_10_26
+momentum_5d,38.706,12.3728,7.2738,4.36216,1.70101,1.1013,0.542815,0.129966,0.129966,0.106783,0.0957111,0.0950961,0.0778825,0.536762,0.538544,2,2,2,2
+momentum_21d,18.8262,12.6874,3.56011,2.12171,3.56377,2.9678,0.97693,0.76905,0.76905,0.757336,0.75174,0.751429,0.742728,0.973875,0.974787,1,1,1,1
+strategy_zero,43.063,8.2772,8.04463,4.8532,1.02891,0.425626,0.0128536,-0.224951,-0.224951,-0.238374,-0.244787,-0.245144,-0.25512,0.00945331,0.0104021,3,3,3,3

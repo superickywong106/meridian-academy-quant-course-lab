@@ -1,0 +1,53 @@
+{
+  "assumption": "STRESS scenarios, not estimates: R6 has no borrow data",
+  "delisting_day_gross_pnl_usd": 1625218,
+  "delisting_day_share_of_gross_pnl_pick": 0.647,
+  "equity": 1000000.0,
+  "gross_pnl_usd": 2512546,
+  "i4_1_weekly_book_share": 0.642,
+  "scenarios": {
+    "A_all_locatable": {
+      "breaks": 0,
+      "cagr_pct_mean": 10.1,
+      "fill_rate_mean": 0.974,
+      "net_sharpe_max": 1.12,
+      "net_sharpe_mean": 1.12,
+      "net_sharpe_min": 1.12,
+      "no_locate_rejects_mean": 0
+    },
+    "B_5pct_random": {
+      "breaks": 0,
+      "cagr_pct_mean": 10.0,
+      "fill_rate_mean": 0.324,
+      "net_sharpe_max": 1.1,
+      "net_sharpe_mean": 1.1,
+      "net_sharpe_min": 1.1,
+      "no_locate_rejects_mean": 8226
+    },
+    "C_50pct_off_peak": {
+      "breaks": 0,
+      "cagr_pct_mean": 6.0,
+      "fill_rate_mean": 0.02,
+      "net_sharpe_max": 0.53,
+      "net_sharpe_mean": 0.53,
+      "net_sharpe_min": 0.53,
+      "no_locate_rejects_mean": 96429
+    },
+    "D_70pct_off_peak": {
+      "breaks": 0,
+      "cagr_pct_mean": 6.0,
+      "fill_rate_mean": 0.064,
+      "net_sharpe_max": 0.7,
+      "net_sharpe_mean": 0.7,
+      "net_sharpe_min": 0.7,
+      "no_locate_rejects_mean": 38522
+    }
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ]
+}

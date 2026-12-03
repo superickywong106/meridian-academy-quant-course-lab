@@ -1,0 +1,24 @@
+{
+  "ic_half_life": {
+    "ic_half_life_days_raw": 4.0,
+    "ic_half_life_days_beta_sector": 4.0
+  },
+  "ou": {
+    "window_days": 60,
+    "n_series": 3600,
+    "real_residuals_q25_q50_q75": [
+      5.1,
+      8.9,
+      15.9
+    ],
+    "shuffled_residuals_q25_q50_q75": [
+      5.3,
+      8.8,
+      16.2
+    ],
+    "share_with_finite_half_life_real_pct": 96.3,
+    "share_with_finite_half_life_shuffled_pct": 95.6,
+    "share_under_10_days_real_pct": 53.9,
+    "share_under_10_days_shuffled_pct": 53.8
+  }
+}

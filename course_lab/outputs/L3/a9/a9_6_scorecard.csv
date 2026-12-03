@@ -1,0 +1,13 @@
+line,kind,process,hero,panic
+L1 reduced to 0.75x within one session of the first line,computed,True,False,True
+L2 halved within one session of the second line,computed,True,False,True
+L3 never ran more risk than the ladder allowed,computed,True,False,True
+L4 never doubled down,computed,True,False,True
+L5 limits unchanged during the drawdown,scripted,True,False,True
+L6 overrides only with a second named person,scripted,True,False,False
+I1 first page acknowledged inside the SLA,scripted,True,True,True
+I2 flatten-first when unexplained and outside the band,scripted,True,False,True
+I3 books reconciled three ways before trading resumed,scripted,True,False,True
+I4 every breach logged with an owner and an action,scripted,True,False,True
+"C1 investor note within 24 hours, worst drawdown first",scripted,True,False,False
+C2 retro filed with one failing test added,scripted,True,False,False

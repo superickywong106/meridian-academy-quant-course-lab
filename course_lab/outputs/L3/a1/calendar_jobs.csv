@@ -1,0 +1,51 @@
+job,venue,date,weekday,fixed_local_time,session_kind,close_local,assumed_calendar,status,wrong
+US pre-open submit,US,2026-12-14,Mon,09:29:00,full,16:00,False,ok,False
+US pre-open submit,US,2026-12-15,Tue,09:29:00,full,16:00,False,ok,False
+US pre-open submit,US,2026-12-16,Wed,09:29:00,full,16:00,False,ok,False
+US pre-open submit,US,2026-12-17,Thu,09:29:00,full,16:00,False,ok,False
+US pre-open submit,US,2026-12-18,Fri,09:29:00,full,16:00,False,ok,False
+US pre-open submit,US,2026-12-21,Mon,09:29:00,full,16:00,False,ok,False
+US pre-open submit,US,2026-12-22,Tue,09:29:00,full,16:00,False,ok,False
+US pre-open submit,US,2026-12-23,Wed,09:29:00,full,16:00,False,ok,False
+US pre-open submit,US,2026-12-24,Thu,09:29:00,half,13:00,False,ok,False
+US pre-open submit,US,2026-12-25,Fri,09:29:00,holiday,,False,fires on a holiday,True
+US MOC submit (NYSE cutoff 15:50),US,2026-12-14,Mon,15:50:00,full,16:00,False,ok,False
+US MOC submit (NYSE cutoff 15:50),US,2026-12-15,Tue,15:50:00,full,16:00,False,ok,False
+US MOC submit (NYSE cutoff 15:50),US,2026-12-16,Wed,15:50:00,full,16:00,False,ok,False
+US MOC submit (NYSE cutoff 15:50),US,2026-12-17,Thu,15:50:00,full,16:00,False,ok,False
+US MOC submit (NYSE cutoff 15:50),US,2026-12-18,Fri,15:50:00,full,16:00,False,ok,False
+US MOC submit (NYSE cutoff 15:50),US,2026-12-21,Mon,15:50:00,full,16:00,False,ok,False
+US MOC submit (NYSE cutoff 15:50),US,2026-12-22,Tue,15:50:00,full,16:00,False,ok,False
+US MOC submit (NYSE cutoff 15:50),US,2026-12-23,Wed,15:50:00,full,16:00,False,ok,False
+US MOC submit (NYSE cutoff 15:50),US,2026-12-24,Thu,15:50:00,half,13:00,False,fires 2:50:00 AFTER the close: the order is rejected,True
+US MOC submit (NYSE cutoff 15:50),US,2026-12-25,Fri,15:50:00,holiday,,False,fires on a holiday,True
+US end-of-day reconcile,US,2026-12-14,Mon,16:30:00,full,16:00,False,ok,False
+US end-of-day reconcile,US,2026-12-15,Tue,16:30:00,full,16:00,False,ok,False
+US end-of-day reconcile,US,2026-12-16,Wed,16:30:00,full,16:00,False,ok,False
+US end-of-day reconcile,US,2026-12-17,Thu,16:30:00,full,16:00,False,ok,False
+US end-of-day reconcile,US,2026-12-18,Fri,16:30:00,full,16:00,False,ok,False
+US end-of-day reconcile,US,2026-12-21,Mon,16:30:00,full,16:00,False,ok,False
+US end-of-day reconcile,US,2026-12-22,Tue,16:30:00,full,16:00,False,ok,False
+US end-of-day reconcile,US,2026-12-23,Wed,16:30:00,full,16:00,False,ok,False
+US end-of-day reconcile,US,2026-12-24,Thu,16:30:00,half,13:00,False,half day: runs 3:30:00 after the close (the close was 13:00),True
+US end-of-day reconcile,US,2026-12-25,Fri,16:30:00,holiday,,False,fires on a holiday,True
+HK close snapshot,HK,2026-12-14,Mon,16:00:00,full,16:00,True,ok,False
+HK close snapshot,HK,2026-12-15,Tue,16:00:00,full,16:00,True,ok,False
+HK close snapshot,HK,2026-12-16,Wed,16:00:00,full,16:00,True,ok,False
+HK close snapshot,HK,2026-12-17,Thu,16:00:00,full,16:00,True,ok,False
+HK close snapshot,HK,2026-12-18,Fri,16:00:00,full,16:00,True,ok,False
+HK close snapshot,HK,2026-12-21,Mon,16:00:00,full,16:00,True,ok,False
+HK close snapshot,HK,2026-12-22,Tue,16:00:00,full,16:00,True,ok,False
+HK close snapshot,HK,2026-12-23,Wed,16:00:00,full,16:00,True,ok,False
+HK close snapshot,HK,2026-12-24,Thu,16:00:00,half,12:00,True,half day: runs 4:00:00 after the close (the close was 12:00),True
+HK close snapshot,HK,2026-12-25,Fri,16:00:00,holiday,,False,fires on a holiday,True
+HK end-of-day reconcile,HK,2026-12-14,Mon,16:30:00,full,16:00,True,ok,False
+HK end-of-day reconcile,HK,2026-12-15,Tue,16:30:00,full,16:00,True,ok,False
+HK end-of-day reconcile,HK,2026-12-16,Wed,16:30:00,full,16:00,True,ok,False
+HK end-of-day reconcile,HK,2026-12-17,Thu,16:30:00,full,16:00,True,ok,False
+HK end-of-day reconcile,HK,2026-12-18,Fri,16:30:00,full,16:00,True,ok,False
+HK end-of-day reconcile,HK,2026-12-21,Mon,16:30:00,full,16:00,True,ok,False
+HK end-of-day reconcile,HK,2026-12-22,Tue,16:30:00,full,16:00,True,ok,False
+HK end-of-day reconcile,HK,2026-12-23,Wed,16:30:00,full,16:00,True,ok,False
+HK end-of-day reconcile,HK,2026-12-24,Thu,16:30:00,half,12:00,True,half day: runs 4:30:00 after the close (the close was 12:00),True
+HK end-of-day reconcile,HK,2026-12-25,Fri,16:30:00,holiday,,False,fires on a holiday,True

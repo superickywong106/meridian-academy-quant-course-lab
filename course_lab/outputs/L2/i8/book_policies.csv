@@ -1,0 +1,5 @@
+policy,momentum_variance_share_pct,sharpe__W0 as simulated,sharpe__W1 momentum without its delisting windfall,sharpe__W2 event premium halved,sharpe__W3 both haircuts,max_regret
+equal risk (x = 50%),50.0000,1.4730,0.9236,0.6803,0.1296,0.6092
+Sharpe-proportional at the headline numbers,10.0000,1.6293,1.3846,0.5673,0.3216,0.1482
+minimum-regret (chosen),10.0000,1.6293,1.3846,0.5673,0.3216,0.1482
+event drift only (x = 0),0.0000,1.5328,1.5328,0.4157,0.4157,0.2703

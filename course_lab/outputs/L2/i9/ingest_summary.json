@@ -1,0 +1,85 @@
+{
+  "calibration_ledger_explained_cells": 435,
+  "calibration_unexplained_big_moves": 11,
+  "faults_meta": {
+    "alerts_on_clean_store": 20,
+    "alerts_on_clean_store_pages": 1,
+    "alerts_on_faulty_store": 31,
+    "clean_alert_levels": {
+      "page": 1,
+      "ticket": 19
+    },
+    "dup_error_is_half_of_the_days_pnl": true,
+    "monitor_days": 140,
+    "pages_on_faulty_store_deduped": 5,
+    "retry_skipped_by_idempotent_store": true,
+    "s10_leg2_error_bps": 44.2,
+    "spike10_alert_dates": [
+      "2015-11-24",
+      "2015-11-25"
+    ],
+    "spike10_alert_levels": [
+      "ticket",
+      "ticket"
+    ],
+    "spike10_alert_values": [
+      10.9,
+      8.2
+    ],
+    "spike10_sigma_pct": 2.29,
+    "spike10_stock": 2,
+    "spike10_weight": -0.0238,
+    "stale_catchup_error_bps_day7": 5.0,
+    "stale_final_cum_error_bps": 0.35,
+    "stale_stock": 0,
+    "stale_weight": -0.0238,
+    "tickets_on_faulty_store_deduped": 21,
+    "worst_case_dup_error_bps": 94.4,
+    "worst_day_pnl_bps_in_window": 188.9,
+    "x10_alert_dates": [
+      "2015-11-26",
+      "2015-11-27"
+    ],
+    "x10_alert_levels": [
+      "page",
+      "page"
+    ],
+    "x10_alert_values": [
+      354.2,
+      34.7
+    ],
+    "x10_leg2_error_bps": -220.4,
+    "x10_stock": 4
+  },
+  "thresholds": {
+    "completeness_ratio": {
+      "page": [
+        0.995,
+        1.005
+      ],
+      "ticket": [
+        1.0,
+        1.0
+      ]
+    },
+    "duplicate_keys": {
+      "page": 1,
+      "ticket": 1
+    },
+    "spike_sigma": {
+      "page": 15.0,
+      "ticket": 8.0
+    },
+    "stale_run_days": {
+      "page": 5,
+      "ticket": 3
+    }
+  },
+  "versions": {
+    "duckdb": "2.0.0",
+    "numpy": "2.5.4",
+    "pandas": "3.0.5",
+    "pyarrow": "26.0.0",
+    "python": "3.12.3"
+  }
+}

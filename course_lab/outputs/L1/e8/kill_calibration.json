@@ -1,0 +1,170 @@
+{
+  "sleeve": "momentum 120/5 long-short, net of 1x costs, Y01-Y12",
+  "sleeve_tear_sheet": {
+    "sharpe": 0.54,
+    "cagr_pct": 4.8,
+    "vol_pct": 9.4,
+    "max_dd_pct": -16.0,
+    "longest_underwater_days": 724,
+    "final_wealth": 1.749
+  },
+  "annual_vol_pct": 9.4,
+  "thresholds_pct_of_sleeve_equity": {
+    "yellow": -9.4,
+    "orange": -14.1,
+    "red": -18.8
+  },
+  "threshold_multiples_of_annual_vol": {
+    "yellow": 1.0,
+    "orange": 1.5,
+    "red": 2.0
+  },
+  "in_sample": {
+    "yellow": {
+      "threshold_pct": -9.4,
+      "touched": true,
+      "days_below": 441,
+      "first_day_index": 501
+    },
+    "orange": {
+      "threshold_pct": -14.1,
+      "touched": true,
+      "days_below": 16,
+      "first_day_index": 583
+    },
+    "red": {
+      "threshold_pct": -18.8,
+      "touched": false,
+      "days_below": 0,
+      "first_day_index": null
+    }
+  },
+  "bootstrap_probability_of_touching_pct": {
+    "healthy": {
+      "3_years": {
+        "yellow": 75.5,
+        "orange": 32.3,
+        "red": 10.8,
+        "trailing_12m_return_below_minus_1_vol": 43.8
+      },
+      "6_years": {
+        "yellow": 94.3,
+        "orange": 58.4,
+        "red": 25.8,
+        "trailing_12m_return_below_minus_1_vol": 70.2,
+        "underwater_more_than_1008_days": 12.8
+      }
+    },
+    "dead": {
+      "3_years": {
+        "yellow": 92.6,
+        "orange": 63.3,
+        "red": 34.5,
+        "trailing_12m_return_below_minus_1_vol": 73.5
+      },
+      "6_years": {
+        "yellow": 99.6,
+        "orange": 90.1,
+        "red": 68.5,
+        "trailing_12m_return_below_minus_1_vol": 94.6,
+        "underwater_more_than_1008_days": 46.9
+      }
+    }
+  },
+  "dead_strategy_detection_by_red_line": {
+    "p_red_within_6_years_pct": 67.6,
+    "median_day_of_first_red_among_those_that_fire": 725,
+    "median_years_of_first_red_among_those_that_fire": 2.9
+  },
+  "insurance_cost_sweep": {
+    "rule": "flat for 63 days after a kill, then restart with a fresh peak",
+    "never_kill": {
+      "sharpe": 0.54,
+      "cagr_pct": 4.8,
+      "vol_pct": 9.4,
+      "max_dd_pct": -16.0,
+      "longest_underwater_days": 724,
+      "final_wealth": 1.749
+    },
+    "rows": [
+      {
+        "kill_at_drawdown_pct": -6,
+        "kills": 12,
+        "sharpe": 0.44,
+        "cagr_pct": 3.2,
+        "max_dd_pct": -20.2,
+        "days_flat": 756
+      },
+      {
+        "kill_at_drawdown_pct": -8,
+        "kills": 5,
+        "sharpe": 0.52,
+        "cagr_pct": 4.3,
+        "max_dd_pct": -14.8,
+        "days_flat": 315
+      },
+      {
+        "kill_at_drawdown_pct": -10,
+        "kills": 4,
+        "sharpe": 0.45,
+        "cagr_pct": 3.7,
+        "max_dd_pct": -16.9,
+        "days_flat": 252
+      },
+      {
+        "kill_at_drawdown_pct": -12,
+        "kills": 4,
+        "sharpe": 0.32,
+        "cagr_pct": 2.5,
+        "max_dd_pct": -18.5,
+        "days_flat": 252
+      },
+      {
+        "kill_at_drawdown_pct": -14,
+        "kills": 1,
+        "sharpe": 0.51,
+        "cagr_pct": 4.5,
+        "max_dd_pct": -18.9,
+        "days_flat": 63
+      },
+      {
+        "kill_at_drawdown_pct": -16,
+        "kills": 1,
+        "sharpe": 0.43,
+        "cagr_pct": 3.6,
+        "max_dd_pct": -19.1,
+        "days_flat": 63
+      },
+      {
+        "kill_at_drawdown_pct": -18,
+        "kills": 0,
+        "sharpe": 0.54,
+        "cagr_pct": 4.8,
+        "max_dd_pct": -16.0,
+        "days_flat": 0
+      },
+      {
+        "kill_at_drawdown_pct": -20,
+        "kills": 0,
+        "sharpe": 0.54,
+        "cagr_pct": 4.8,
+        "max_dd_pct": -16.0,
+        "days_flat": 0
+      }
+    ],
+    "best_sharpe_row": {
+      "kill_at_drawdown_pct": -18,
+      "sharpe": 0.54
+    }
+  },
+  "cost_slippage_reference": {
+    "momentum_net_sharpe_at_1x_costs": 0.54,
+    "momentum_net_sharpe_at_2x_costs": -0.23,
+    "source": "outputs/L1/cost_sensitivity.json"
+  },
+  "settings": {
+    "paths": 20000,
+    "block_days": 21,
+    "seed": 8
+  }
+}

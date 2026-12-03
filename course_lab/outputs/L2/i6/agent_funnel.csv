@@ -1,0 +1,7 @@
+stage,shipped,momentum_like,reversal_like,not_planted
+"10,000 formulas proposed",10000,201,64,9735
+no gate: ship everything with in-sample |t| > 3,55,23,0,32
+"+ hidden holdout, same sign, t >= 2 (opened once)",24,22,0,2
++ net Sharpe > 0 at 1x costs,10,9,0,1
+"+ DSR >= 0.95 at N = 10,000 (the SHIP line)",0,0,0,0
+"HOLD: referred to one pre-registered confirmation, then confirmed on 10 new markets",8,7,0,1

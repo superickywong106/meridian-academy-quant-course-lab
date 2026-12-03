@@ -1,0 +1,13 @@
+aum_musd,condition,share_within_1d,share_within_5d,share_within_20d,days_to_50pct,days_to_90pct,days_to_100pct,median_name_days,names
+5,"calm Tuesday: 20% of volume, normal volume",0.979,0.99,0.99,0.1,0.3,20.5,0.06,96
+5,"cautious: 10% of volume, normal volume",0.927,0.99,0.99,0.1,0.7,41,0.12,96
+5,"stressed: 10% of volume, volume halved",0.885,0.979,0.99,0.2,1.3,81.9,0.24,96
+50,"calm Tuesday: 20% of volume, normal volume",0.667,0.927,0.99,0.6,3.4,204.8,0.59,96
+50,"cautious: 10% of volume, normal volume",0.448,0.885,0.979,1.1,6.7,409.7,1.18,96
+50,"stressed: 10% of volume, volume halved",0.292,0.781,0.927,2.3,13.5,819.3,2.37,96
+250,"calm Tuesday: 20% of volume, normal volume",0.229,0.667,0.906,2.9,16.9,1024.2,2.96,96
+250,"cautious: 10% of volume, normal volume",0.104,0.448,0.885,5.7,33.7,2048.4,5.92,96
+250,"stressed: 10% of volume, volume halved",0.062,0.292,0.667,11.4,67.4,4096.7,11.84,96
+1000,"calm Tuesday: 20% of volume, normal volume",0.062,0.292,0.667,11.4,67.4,4096.7,11.84,96
+1000,"cautious: 10% of volume, normal volume",0.031,0.156,0.448,22.9,134.9,8193.5,23.67,96
+1000,"stressed: 10% of volume, volume halved",0.01,0.083,0.292,45.7,269.8,16386.9,47.35,96

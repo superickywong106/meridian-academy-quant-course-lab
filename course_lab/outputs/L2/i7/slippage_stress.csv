@@ -1,0 +1,5 @@
+book,net_1x,net_2x_costs,net_delay_1d,net_fill_70pct,net_all_three,net_all_three_with_5bps_markout
+momentum_weekly_5d,0.542815,-0.228321,0.607116,0.564662,-0.198566,-0.406125
+momentum_21d,0.97693,0.585096,1.00385,0.983213,0.582974,0.478624
+strategy_zero,0.0128536,-0.430938,0.0175703,0.0713007,-0.31283,-0.417311
+i7_5_pick_21d_buffer1.0,1.23123,1.06876,1.2404,1.23645,1.06312,1.01916

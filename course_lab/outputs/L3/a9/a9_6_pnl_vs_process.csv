@@ -1,0 +1,9 @@
+path,operator,month_return_pct,worst_dd_pct,min_size,max_size
+A  A3.6 ensemble (hedged),no rules (hold),0.695681,5.98431,,
+A  A3.6 ensemble (hedged),process,0.318394,5.8857,0.75,1
+A  A3.6 ensemble (hedged),hero,2.17258,6.37863,1,2
+A  A3.6 ensemble (hedged),panic,0.695681,5.98431,1,1
+B  three-sleeve cousin (A2.3 -8.1%),no rules (hold),-8.1,15.5788,,
+B  three-sleeve cousin (A2.3 -8.1%),process,-4.27175,12.0621,0,1
+B  three-sleeve cousin (A2.3 -8.1%),hero,-14.5831,21.5343,1,2
+B  three-sleeve cousin (A2.3 -8.1%),panic,-1.72025,9.71827,0,1

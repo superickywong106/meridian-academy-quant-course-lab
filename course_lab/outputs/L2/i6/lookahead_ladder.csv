@@ -1,0 +1,9 @@
+model,world,sharpe_before,se_before,sharpe_after,se_after,years_before,years_after,gap,net_before,net_after,ic_before,ic_after,ic_se,note
+"unmasked, fixed cutoff",Course 1 stylised model,1.4300,0.5000,0.3800,0.5200,8.0000,4.0000,1.0500,,,,,,Course 1: noise + memorised outcome before the cutoff
+entity-masked,Course 1 stylised model,0.2600,0.3600,0.3800,0.5200,8.0000,4.0000,-0.1200,,,,,,names hidden: 25% of the memory still leaks [assumption]
+rolling cutoff (retrained yearly),Course 1 stylised model,-0.1200,0.3500,0.3800,0.5200,8.0000,4.0000,-0.5000,,,,,,no memory of the year being scored; by construction
+"hosted model, names visible",headline corpus,4.8600,1.2700,0.4100,0.5200,8.0000,4.0000,4.4500,4.1300,-0.4400,0.1694,0.0272,0.0099,memory of every headline before the cutoff
+"hosted model, entity-masked",headline corpus,2.3600,0.6900,0.3900,0.5200,8.0000,4.0000,1.9700,1.6200,-0.4800,0.0778,0.0272,0.0099,names hidden; part of the memory still leaks
+time-restricted model (rolling cutoff),headline corpus,1.5000,0.5200,0.3900,0.5200,8.0000,4.0000,1.1100,0.7700,-0.4800,0.0466,0.0272,0.0099,"same reading skill, no memory (equal skill is an assumption)"
+"distracted model, names visible (no memory)",headline corpus,1.6100,0.5400,-0.0000,0.5000,8.0000,4.0000,1.6100,1.0000,-0.7600,0.0406,0.0132,0.0099,pulled by what it 'knows' about the firm; no memory
+"distracted model, entity-masked (no memory)",headline corpus,1.5000,0.5200,0.3900,0.5200,8.0000,4.0000,1.1100,0.7700,-0.4800,0.0466,0.0272,0.0099,masking removes the distraction: the masked version does better

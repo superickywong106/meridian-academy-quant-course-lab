@@ -1,0 +1,7 @@
+book,overlay,observed_net_sharpe,flat_exposure_net_sharpe,shifted_sharpe_p05,shifted_sharpe_p50,shifted_sharpe_p95,share_shifted_with_sharpe_at_least_observed_pct,observed_max_dd_pct,flat_exposure_max_dd_pct,shifted_max_dd_p05,shifted_max_dd_p50,shifted_max_dd_p95,share_shifted_with_max_dd_at_least_as_good_pct
+A equal-capital five,O1 volatility scaling,0.4999,0.4278,0.3116,0.3808,0.4715,1.3000,-22.5000,-26.8000,-29.4000,-27.6000,-24.4000,0.0000
+A equal-capital five,O4 panic rule (I4.1),0.4255,0.4278,0.3155,0.3924,0.4942,27.4000,-26.3000,-28.0000,-30.9000,-29.6000,-24.3950,12.2000
+A equal-capital five,O2 drawdown-state de-gross,0.2951,0.4278,0.1991,0.3650,0.5900,78.3000,-19.4000,-19.8000,-27.7050,-21.4000,-15.8000,33.4000
+B winners-only,O1 volatility scaling,1.3307,1.4595,1.3287,1.3851,1.4546,94.3000,-4.3000,-4.8000,-5.2000,-5.2000,-4.4000,4.3000
+B winners-only,O4 panic rule (I4.1),1.3857,1.4595,1.3310,1.3937,1.4634,58.9000,-5.2000,-4.9000,-5.7000,-5.2000,-4.5000,89.7000
+B winners-only,O2 drawdown-state de-gross,1.4595,1.4595,1.4595,1.4595,1.4595,100.0000,-5.2000,-5.2000,-5.2000,-5.2000,-5.2000,100.0000

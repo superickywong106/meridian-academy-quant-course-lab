@@ -1,0 +1,217 @@
+{
+  "desk_net_sharpe": 1.0638542004557119,
+  "desk_vol_pct": 9.500428278612604,
+  "paths_A": 2000,
+  "paths_B": 1000,
+  "years": 10,
+  "seed": 5,
+  "ladder_ILLUSTRATIVE": {
+    "reduce": [
+      0.05,
+      0.75
+    ],
+    "halve": [
+      0.08,
+      0.5
+    ],
+    "stop": [
+      0.12,
+      0.0
+    ],
+    "review_days": 21,
+    "restart": 0.5,
+    "restop": 0.15,
+    "hysteresis": 0.02
+  },
+  "partA": [
+    {
+      "method": "normal MC (E4.4 method)",
+      "paths": 2000,
+      "median_max_dd_pct": -14.749543631790473,
+      "bad_luck_p90_dd_pct": -21.032706160969987,
+      "prob_dd_10": 95.1,
+      "prob_dd_15": 47.699999999999996,
+      "prob_dd_20": 14.249999999999998,
+      "median_longest_underwater_days": 432.0,
+      "p90_longest_underwater_days": 859.0
+    },
+    {
+      "method": "block bootstrap of the desk's daily returns (21-day blocks)",
+      "paths": 2000,
+      "median_max_dd_pct": -14.748469042806144,
+      "bad_luck_p90_dd_pct": -20.768860369465152,
+      "prob_dd_10": 94.6,
+      "prob_dd_15": 47.75,
+      "prob_dd_20": 12.7,
+      "median_longest_underwater_days": 436.5,
+      "p90_longest_underwater_days": 827.0
+    },
+    {
+      "method": "the one actual desk path (12 years)",
+      "paths": 1,
+      "median_max_dd_pct": -14.615397681561326,
+      "bad_luck_p90_dd_pct": NaN,
+      "prob_dd_10": NaN,
+      "prob_dd_15": NaN,
+      "prob_dd_20": NaN,
+      "median_longest_underwater_days": 469.0,
+      "p90_longest_underwater_days": NaN
+    }
+  ],
+  "sample_path_max_dd_pct": -21.020382645102377,
+  "arms_at_desk_sharpe": {
+    "hold": {
+      "true_sharpe": 1.0638542005,
+      "median_final_x": 2.6142962999,
+      "p10_final_x": 1.7630347709,
+      "p90_worst_dd_pct": -21.020899628,
+      "median_max_dd_pct": -14.7676601933,
+      "prob_dd_20_pct": 14.7,
+      "prob_dd_50_pct": 0.0,
+      "share_below_hold_pct": 0.0
+    },
+    "ladder (pre-committed)": {
+      "true_sharpe": 1.0638542005,
+      "median_final_x": 2.1941725349,
+      "p10_final_x": 1.4281329411,
+      "p90_worst_dd_pct": -14.5585813818,
+      "median_max_dd_pct": -11.4668404906,
+      "prob_dd_20_pct": 0.0,
+      "prob_dd_50_pct": 0.0,
+      "share_below_hold_pct": 99.9
+    },
+    "quit at 5%, return at new high": {
+      "true_sharpe": 1.0638542005,
+      "median_final_x": 1.6206598318,
+      "p10_final_x": 1.1377115117,
+      "p90_worst_dd_pct": -17.981988621,
+      "median_max_dd_pct": -11.968114948,
+      "prob_dd_20_pct": 4.7,
+      "prob_dd_50_pct": 0.0,
+      "share_below_hold_pct": 99.9
+    },
+    "quit at 5%, never return": {
+      "true_sharpe": 1.0638542005,
+      "median_final_x": 1.019565726,
+      "p10_final_x": 0.9526159602,
+      "p90_worst_dd_pct": -5.7222132187,
+      "median_max_dd_pct": -5.2362978694,
+      "prob_dd_20_pct": 0.0,
+      "prob_dd_50_pct": 0.0,
+      "share_below_hold_pct": 99.9
+    },
+    "quit at 10%, return at new high": {
+      "true_sharpe": 1.0638542005,
+      "median_final_x": 2.1142696486,
+      "p10_final_x": 1.3271318315,
+      "p90_worst_dd_pct": -19.6601080023,
+      "median_max_dd_pct": -13.6005152447,
+      "prob_dd_20_pct": 9.0,
+      "prob_dd_50_pct": 0.0,
+      "share_below_hold_pct": 93.3
+    },
+    "quit at 10%, never return": {
+      "true_sharpe": 1.0638542005,
+      "median_final_x": 1.224700027,
+      "p10_final_x": 0.9270383118,
+      "p90_worst_dd_pct": -10.6635977495,
+      "median_max_dd_pct": -10.2094246711,
+      "prob_dd_20_pct": 0.0,
+      "prob_dd_50_pct": 0.0,
+      "share_below_hold_pct": 93.4
+    },
+    "quit at 15%, return at new high": {
+      "true_sharpe": 1.0638542005,
+      "median_final_x": 2.4327545469,
+      "p10_final_x": 1.5004169089,
+      "p90_worst_dd_pct": -19.7252266096,
+      "median_max_dd_pct": -14.7676601933,
+      "prob_dd_20_pct": 9.1,
+      "prob_dd_50_pct": 0.0,
+      "share_below_hold_pct": 46.6
+    },
+    "quit at 15%, never return": {
+      "true_sharpe": 1.0638542005,
+      "median_final_x": 2.1906922648,
+      "p10_final_x": 0.9799411258,
+      "p90_worst_dd_pct": -15.4319443909,
+      "median_max_dd_pct": -14.7676601933,
+      "prob_dd_20_pct": 0.0,
+      "prob_dd_50_pct": 0.0,
+      "share_below_hold_pct": 46.6
+    },
+    "quit at 20%, return at new high": {
+      "true_sharpe": 1.0638542005,
+      "median_final_x": 2.5894399949,
+      "p10_final_x": 1.6497728169,
+      "p90_worst_dd_pct": -20.4108602953,
+      "median_max_dd_pct": -14.7676601933,
+      "prob_dd_20_pct": 14.7,
+      "prob_dd_50_pct": 0.0,
+      "share_below_hold_pct": 14.3
+    },
+    "quit at 20%, never return": {
+      "true_sharpe": 1.0638542005,
+      "median_final_x": 2.5747107066,
+      "p10_final_x": 1.4435241865,
+      "p90_worst_dd_pct": -20.1008950858,
+      "median_max_dd_pct": -14.7676601933,
+      "prob_dd_20_pct": 14.7,
+      "prob_dd_50_pct": 0.0,
+      "share_below_hold_pct": 14.3
+    },
+    "double down at 10% ('get back to flat')": {
+      "true_sharpe": 1.0638542005,
+      "median_final_x": 2.734950274,
+      "p10_final_x": 1.8852039558,
+      "p90_worst_dd_pct": -27.9134011645,
+      "median_max_dd_pct": -16.5978680498,
+      "prob_dd_20_pct": 30.3,
+      "prob_dd_50_pct": 0.0,
+      "share_below_hold_pct": 1.9
+    }
+  },
+  "quit_stats": [
+    {
+      "quit_at_pct": 5,
+      "paths_that_quit_pct": 100.0,
+      "median_loss_locked_in_pct": -5.2362978694,
+      "quitters_whose_strategy_made_a_new_high_pct": 100.0,
+      "median_days_from_quit_to_new_high": 86.0,
+      "median_final_hold_x": 2.6142962999,
+      "median_final_quit_return_x": 1.6206598318,
+      "median_final_quit_forever_x": 1.019565726
+    },
+    {
+      "quit_at_pct": 10,
+      "paths_that_quit_pct": 94.4,
+      "median_loss_locked_in_pct": -10.2275987368,
+      "quitters_whose_strategy_made_a_new_high_pct": 97.1398305085,
+      "median_days_from_quit_to_new_high": 206.0,
+      "median_final_hold_x": 2.572237233,
+      "median_final_quit_return_x": 2.056973757,
+      "median_final_quit_forever_x": 1.1965711931
+    },
+    {
+      "quit_at_pct": 15,
+      "paths_that_quit_pct": 47.8,
+      "median_loss_locked_in_pct": -15.2258042144,
+      "quitters_whose_strategy_made_a_new_high_pct": 86.6108786611,
+      "median_days_from_quit_to_new_high": 333.0,
+      "median_final_hold_x": 2.2390669031,
+      "median_final_quit_return_x": 1.888063335,
+      "median_final_quit_forever_x": 1.3091662951
+    },
+    {
+      "quit_at_pct": 20,
+      "paths_that_quit_pct": 14.7,
+      "median_loss_locked_in_pct": -20.1864842844,
+      "quitters_whose_strategy_made_a_new_high_pct": 74.8299319728,
+      "median_days_from_quit_to_new_high": 410.5,
+      "median_final_hold_x": 1.9838099957,
+      "median_final_quit_return_x": 1.6076872375,
+      "median_final_quit_forever_x": 1.2554648445
+    }
+  ],
+  "label": "SIMULATED; ILLUSTRATIVE ladder; not investment advice"
+}

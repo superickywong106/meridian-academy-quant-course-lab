@@ -1,0 +1,160 @@
+{
+  "crowd": [
+    {
+      "loss": 0.005687818227762908,
+      "loss_over_pred_vol": 0.9685381181435003,
+      "loss_over_var99": 0.4156815957697426,
+      "pred_daily_vol": 0.005943645537147709,
+      "q_crowd_pct_adv": 5.0
+    },
+    {
+      "loss": 0.008043789678015206,
+      "loss_over_pred_vol": 1.3697197423538532,
+      "loss_over_var99": 0.5878625503664606,
+      "pred_daily_vol": 0.005943645537147709,
+      "q_crowd_pct_adv": 10.0
+    },
+    {
+      "loss": 0.011375636455525816,
+      "loss_over_pred_vol": 1.9370762362870007,
+      "loss_over_var99": 0.8313631915394852,
+      "pred_daily_vol": 0.005943645537147709,
+      "q_crowd_pct_adv": 20.0
+    },
+    {
+      "loss": 0.01608757935603041,
+      "loss_over_pred_vol": 2.7394394847077064,
+      "loss_over_var99": 1.1757251007329212,
+      "pred_daily_vol": 0.005943645537147709,
+      "q_crowd_pct_adv": 40.0
+    }
+  ],
+  "fixed_clock": "2026-11-04T00:00:00Z",
+  "meanvar": [
+    {
+      "equal_weight_true_sharpe": 1.6431676725154982,
+      "mean_shrinkage": 0.0,
+      "months": 60,
+      "reported_sharpe": 4.216127084185256,
+      "true_sharpe_of_holdings": 0.6463487121644033
+    },
+    {
+      "equal_weight_true_sharpe": 1.6431676725154982,
+      "mean_shrinkage": 0.5,
+      "months": 60,
+      "reported_sharpe": 4.019151417941721,
+      "true_sharpe_of_holdings": 0.9204692849237679
+    },
+    {
+      "equal_weight_true_sharpe": 1.6431676725154982,
+      "mean_shrinkage": 1.0,
+      "months": 60,
+      "reported_sharpe": 2.343286869315934,
+      "true_sharpe_of_holdings": 1.179528140667183
+    },
+    {
+      "equal_weight_true_sharpe": 1.6431676725154982,
+      "mean_shrinkage": 0.0,
+      "months": 120,
+      "reported_sharpe": 2.750965833509056,
+      "true_sharpe_of_holdings": 0.9889062000047917
+    },
+    {
+      "equal_weight_true_sharpe": 1.6431676725154982,
+      "mean_shrinkage": 0.5,
+      "months": 120,
+      "reported_sharpe": 2.618651820913609,
+      "true_sharpe_of_holdings": 1.2517697434470016
+    },
+    {
+      "equal_weight_true_sharpe": 1.6431676725154982,
+      "mean_shrinkage": 1.0,
+      "months": 120,
+      "reported_sharpe": 1.9012826154112057,
+      "true_sharpe_of_holdings": 1.4284557088906693
+    }
+  ],
+  "minvar": [
+    {
+      "assets": 30,
+      "n_over_t": 0.5,
+      "observations": 60,
+      "realised_over_predicted_vol": 2.0399808504607932
+    },
+    {
+      "assets": 30,
+      "n_over_t": 0.25,
+      "observations": 120,
+      "realised_over_predicted_vol": 1.3397288944013601
+    },
+    {
+      "assets": 30,
+      "n_over_t": 0.12,
+      "observations": 250,
+      "realised_over_predicted_vol": 1.1305531250461185
+    },
+    {
+      "assets": 30,
+      "n_over_t": 0.06,
+      "observations": 500,
+      "realised_over_predicted_vol": 1.0628805732909472
+    },
+    {
+      "assets": 100,
+      "n_over_t": 0.8333333333333334,
+      "observations": 120,
+      "realised_over_predicted_vol": 6.211856733388146
+    },
+    {
+      "assets": 100,
+      "n_over_t": 0.4,
+      "observations": 250,
+      "realised_over_predicted_vol": 1.667321791530494
+    },
+    {
+      "assets": 100,
+      "n_over_t": 0.2,
+      "observations": 500,
+      "realised_over_predicted_vol": 1.2452999387771468
+    }
+  ],
+  "risk_summary": [
+    {
+      "annualised_pred_vol_pct": 8.806012152199722,
+      "annualised_realised_vol_pct": 8.615749866916598,
+      "bias_stat_max": 1.5204365690453545,
+      "bias_stat_mean": 0.9722235266509099,
+      "book": "live candidate",
+      "market_exposure_abs_mean": 0.13923876817787723,
+      "max_sector_exposure_mean": 0.22909499879817882,
+      "months": 143,
+      "pred_daily_vol_mean": 0.005547266237365032,
+      "ratio_max": 2.024783105815401,
+      "ratio_mean": 0.9915506085826834,
+      "ratio_median": 0.9630849722195061,
+      "ratio_min": 0.4276310375304771,
+      "share_months_ratio_gt_1_25": 0.15384615384615385,
+      "specific_share_of_var": 0.7046607907511743,
+      "worst_z_21d": -2.463972009481682
+    },
+    {
+      "annualised_pred_vol_pct": 9.435244783447052,
+      "annualised_realised_vol_pct": 9.733840933076753,
+      "bias_stat_max": 1.6322070209911022,
+      "bias_stat_mean": 1.0104967072928148,
+      "book": "sector-neutral",
+      "market_exposure_abs_mean": 0.15628681592482216,
+      "max_sector_exposure_mean": 0.04351837624761504,
+      "months": 143,
+      "pred_daily_vol_mean": 0.005943645537147709,
+      "ratio_max": 2.461178261351271,
+      "ratio_mean": 1.043523680746128,
+      "ratio_median": 1.0291769638359964,
+      "ratio_min": 0.4072052214934665,
+      "share_months_ratio_gt_1_25": 0.20279720279720279,
+      "specific_share_of_var": 0.8820530076248916,
+      "worst_z_21d": -2.8776218717817663
+    }
+  ],
+  "seed": 3
+}

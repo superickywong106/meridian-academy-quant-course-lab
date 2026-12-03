@@ -1,0 +1,5 @@
+premium_multiple_of_break_even,premium_pct_of_book_per_year,net_sharpe,max_dd_pct,crash_window_return_pct,cagr_pct,longest_underwater_days,break_even_premium_pct_of_book_per_year,months_with_payoff,months,largest_monthly_payoff_pct,market_worst_21d_block_pct
+0.5000,1.0672,0.5101,-22.8000,-2.2993,5.2000,763,2.1345,15,132,5.1792,-13.6320
+1.0000,2.1345,0.4142,-24.7000,-2.4736,4.1000,779,2.1345,15,132,5.1792,-13.6320
+1.5000,3.2017,0.3185,-26.5000,-2.6477,3.0000,1043,2.1345,15,132,5.1792,-13.6320
+2.0000,4.2689,0.2232,-28.9000,-2.8217,1.9000,2367,2.1345,15,132,5.1792,-13.6320

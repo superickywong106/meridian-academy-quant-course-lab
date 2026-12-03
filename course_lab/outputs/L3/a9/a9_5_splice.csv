@@ -1,0 +1,5 @@
+backtest_months,paper_months,spliced_cagr_pct,spliced_sharpe,spliced_max_dd_pct
+12,132,10.1814,1.09341,-13.5371
+36,108,10.177,1.09111,-13.3506
+72,72,10.6544,1.13661,-12.5394
+108,36,10.7459,1.14544,-12.5394

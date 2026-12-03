@@ -1,0 +1,15 @@
+{
+  "charter_sha256_12": "f2f5b774764d",
+  "git_tag": "desk-v1.0",
+  "known_blind_spots": [
+    "S8 event-feed timestamps (needs a reader)",
+    "S9 an unsupported sentence (needs a reader)",
+    "a friend who signs without reading (people, not code)"
+  ],
+  "patches": [
+    "check 9 now resolves signers to roster ids and refuses the author as the only signer (S10)",
+    "every report prints the registry anchor (N and head) outside the log (S12, A6.4)"
+  ],
+  "refrozen_on": "2026-11-05",
+  "version": "v1.0"
+}

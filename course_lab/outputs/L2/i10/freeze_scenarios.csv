@@ -1,0 +1,14 @@
+scenario,kind,value
+"capacity base, participation Y=0.5",capital,break-even US$42.184m
+"capacity costs_x2, participation Y=0.5",capital,break-even US$1.305m
+"capacity participation_x2, participation Y=0.5",capital,break-even US$21.092m
+"capacity both_x2, participation Y=0.5",capital,break-even US$0.652m
+"capacity base, participation Y=1.0",capital,break-even US$10.546m
+"capacity costs_x2, participation Y=1.0",capital,break-even US$0.326m
+"capacity participation_x2, participation Y=1.0",capital,break-even US$5.273m
+"capacity both_x2, participation Y=1.0",capital,break-even US$0.163m
+net Sharpe at 1x costs,cost,1.63
+net Sharpe at 2x costs,cost,0.57
+"momentum sleeve, delisting return -50% (as simulated)",delisting,0.54
+"momentum sleeve, delisting return -30%",delisting,0.25
+"momentum sleeve, delisting return 0%",delisting,-0.23

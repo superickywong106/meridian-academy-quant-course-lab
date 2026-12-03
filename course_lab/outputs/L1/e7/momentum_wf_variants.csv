@@ -1,0 +1,25 @@
+run_id,family,param_1,param_2,gross_sharpe,net_sharpe_1x,net_sharpe_2x,net_cagr_pct_1x,net_max_dd_pct_1x,annual_turnover_x,gate_A_survives_2x,gate_B_beats_market,verdict,reason,net_sharpe_1x_y04_y12
+ff679f95,momentum,20,1,0.96,-0.94,-2.6,-8.9,-68.0,92.8,False,False,KILL,fails 2x costs; does not beat buy-and-hold,-1.17
+b8437d02,momentum,20,5,0.75,-1.18,-2.86,-10.8,-75.8,93.5,False,False,KILL,fails 2x costs; does not beat buy-and-hold,-1.46
+066866b1,momentum,20,10,0.31,-1.64,-3.32,-14.3,-85.3,93.5,False,False,KILL,fails 2x costs; does not beat buy-and-hold,-1.83
+841613f9,momentum,20,21,0.43,-1.56,-3.24,-13.4,-83.6,92.9,False,False,KILL,fails 2x costs; does not beat buy-and-hold,-1.75
+7f173c1b,momentum,40,1,0.87,-0.5,-1.8,-4.9,-60.5,66.2,False,False,KILL,fails 2x costs; does not beat buy-and-hold,-0.83
+57d8ad49,momentum,40,5,0.81,-0.57,-1.86,-5.5,-59.2,66.8,False,False,KILL,fails 2x costs; does not beat buy-and-hold,-0.81
+e77d0183,momentum,40,10,0.72,-0.71,-2.03,-6.5,-65.8,66.8,False,False,KILL,fails 2x costs; does not beat buy-and-hold,-1.02
+a6709b21,momentum,40,21,0.28,-1.15,-2.47,-10.0,-73.7,66.0,False,False,KILL,fails 2x costs; does not beat buy-and-hold,-1.38
+814f5600,momentum,60,1,0.94,-0.18,-1.26,-2.1,-39.4,54.6,False,False,KILL,fails 2x costs; does not beat buy-and-hold,-0.39
+c2e93a84,momentum,60,5,1.03,-0.11,-1.2,-1.4,-38.3,55.1,False,False,KILL,fails 2x costs; does not beat buy-and-hold,-0.2
+25677e9b,momentum,60,10,0.93,-0.22,-1.32,-2.4,-43.9,55.0,False,False,KILL,fails 2x costs; does not beat buy-and-hold,-0.48
+818dbc62,momentum,60,21,0.36,-0.8,-1.91,-7.2,-60.1,54.5,False,False,KILL,fails 2x costs; does not beat buy-and-hold,-0.93
+cea167c2,momentum,90,1,1.25,0.32,-0.59,2.6,-25.3,44.7,False,False,KILL,fails 2x costs; does not beat buy-and-hold,0.17
+bd4bab75,momentum,90,5,1.26,0.32,-0.59,2.6,-23.4,45.1,False,False,KILL,fails 2x costs; does not beat buy-and-hold,0.06
+6d375e01,momentum,90,10,1.19,0.24,-0.69,1.8,-23.0,45.1,False,False,KILL,fails 2x costs; does not beat buy-and-hold,-0.02
+a89f1ea6,momentum,90,21,0.91,-0.07,-1.02,-1.0,-26.8,44.6,False,False,KILL,fails 2x costs; does not beat buy-and-hold,-0.12
+fb729979,momentum,120,1,1.43,0.65,-0.12,5.8,-17.0,38.6,False,True,KILL,fails 2x costs,0.52
+c70bdf38,momentum,120,5,1.32,0.54,-0.23,4.8,-16.0,38.7,False,True,KILL,fails 2x costs,0.49
+49c5c6ab,momentum,120,10,1.37,0.57,-0.24,4.8,-22.9,38.7,False,True,KILL,fails 2x costs,0.57
+296c2031,momentum,120,21,1.06,0.25,-0.55,1.9,-27.1,38.7,False,False,KILL,fails 2x costs; does not beat buy-and-hold,0.47
+1c55865e,momentum,180,1,1.21,0.54,-0.11,4.8,-17.8,32.4,False,True,KILL,fails 2x costs,0.71
+0ac15114,momentum,180,5,1.14,0.48,-0.18,4.1,-24.0,32.2,False,False,KILL,fails 2x costs; does not beat buy-and-hold,0.67
+672e0bfd,momentum,180,10,1.34,0.67,0.01,6.0,-24.9,32.3,True,True,KEEP-ON-WATCH,passes A and B (still needs W),0.86
+8fc54ba1,momentum,180,21,1.0,0.31,-0.37,2.5,-25.3,32.5,False,False,KILL,fails 2x costs; does not beat buy-and-hold,0.51

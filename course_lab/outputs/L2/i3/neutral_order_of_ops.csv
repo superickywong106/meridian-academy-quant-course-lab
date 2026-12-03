@@ -1,0 +1,8 @@
+pipeline,gross_sharpe,net_sharpe,turnover_x_per_year,cost_drag_pct_per_year,gross_exposure,avg_largest_net_sector_bet_pct,max_largest_net_sector_bet_pct,names_held_avg
+V0 naive: global decile on the raw score,1.32000,0.54000,38.70000,7.27000,2.00000,22.80000,54.20000,96.90000
+"V1 neutralise first: demean the score by sector, then global decile",1.27000,0.41000,39.00000,7.37000,2.00000,7.10000,16.70000,96.90000
+"V2 group rank: rank within sector, then the extremes",1.40000,0.43000,42.70000,8.05000,2.00000,1.10000,2.10000,96.90000
+V3 neutralise AFTER sizing: demean the naive weights by sector,1.30000,0.02000,43.00000,8.11000,2.00000,0.00000,0.00000,460.20000
+V4 neutralise AFTER ranking: demean the global ranks by sector,1.02000,0.14000,40.40000,7.62000,2.00000,14.10000,26.50000,96.90000
+"V5 neutral book, then drop names under $0.5bn AFTER the weights",1.28000,0.54000,38.00000,5.93000,1.71000,4.80000,10.20000,83.00000
+"V6 same filter BEFORE ranking: universe = cap >= $0.5bn, then group rank",1.01000,0.22000,45.20000,6.94000,1.99000,1.60000,2.80000,82.80000

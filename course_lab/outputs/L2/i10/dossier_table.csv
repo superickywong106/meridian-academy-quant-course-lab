@@ -1,0 +1,35 @@
+candidate,verdict,kind,line,threshold,value,status
+I8.6 book,HOLD,kill,headline net Sharpe >= 0.50,0.5,1.63,pass
+I8.6 book,HOLD,kill,CPCV 5th-percentile path > 0; lag retention >= 0.75,,,OPEN: not run for a book (no search family to cross-validate)
+I8.6 book,HOLD,promote,CPCV median path >= 0.50; PBO <= 0.20,,,OPEN: not defined for a book; sizing x was chosen on the same tape
+I8.6 book,HOLD,promote,DSR >= 0.95 (N = 314),0.95,0.99 | 0.66,OPEN: depends on the spread assumed; policy-v1 has no book rule
+I8.6 book,HOLD,promote,95% interval lower bound > 0,0.0,1.06,pass
+I8.6 book,HOLD,promote,net Sharpe at 2x costs > 0,0.0,0.57,pass
+I8.6 book,HOLD,promote,t-statistic >= 3.0,3.0,5.64,pass
+I8.6 book,HOLD,promote,pre-registered confirmation on 10 fresh markets,1.0,,OPEN: not run for the book
+I8.6 book,HOLD,promote,tail ratio <= 150 days (v1.1),150.0,56.2,pass
+I8.6 book,HOLD,kill,cutoff gate: IC gap <= 3 standard errors (v1.1),3.0,,n/a: lineage scan found no language-model component
+momentum 120/5 sleeve,HOLD,kill,headline net Sharpe >= baseline,0.5,0.5428,pass
+momentum 120/5 sleeve,HOLD,kill,CPCV 5th-percentile path Sharpe > 0,0.0,0.5957,pass
+momentum 120/5 sleeve,HOLD,kill,lag retention (+1 day) >= 0.75,0.75,1.1185,pass
+momentum 120/5 sleeve,HOLD,promote,CPCV median path Sharpe >= baseline,0.5,0.849,pass
+momentum 120/5 sleeve,HOLD,promote,DSR >= 0.95 (N from registry),0.95,0.0007,FAIL
+momentum 120/5 sleeve,HOLD,promote,PBO <= 0.20,0.2,0.0637,pass
+momentum 120/5 sleeve,HOLD,promote,95% CI lower bound > 0,0.0,-0.016,FAIL
+momentum 120/5 sleeve,HOLD,promote,net Sharpe at 2x costs > 0,0.0,-0.2283,FAIL
+momentum 120/5 sleeve,HOLD,promote,t-statistic >= 3.0,3.0,1.8804,FAIL
+momentum 120/5 sleeve,HOLD,promote,pre-registered confirmation passed,1.0,1.0,pass
+momentum 120/5 sleeve,HOLD,promote,tail ratio <= 150 days (v1.1),150.0,134.3,pass
+momentum 120/5 sleeve,HOLD,kill,cutoff gate: IC gap <= 3 standard errors (v1.1),3.0,,n/a: lineage scan found no language-model component
+event drift sleeve,HOLD,kill,headline net Sharpe >= baseline,0.5,1.5328,pass
+event drift sleeve,HOLD,kill,CPCV 5th-percentile path Sharpe > 0,0.0,1.1641,pass
+event drift sleeve,HOLD,kill,lag retention (+1 day) >= 0.75,0.75,0.9603,pass
+event drift sleeve,HOLD,promote,CPCV median path Sharpe >= baseline,0.5,1.2906,pass
+event drift sleeve,HOLD,promote,DSR >= 0.95 (N from registry),0.95,0.9813,pass
+event drift sleeve,HOLD,promote,PBO <= 0.20,0.2,0.229,FAIL
+event drift sleeve,HOLD,promote,95% CI lower bound > 0,0.0,0.9835,pass
+event drift sleeve,HOLD,promote,net Sharpe at 2x costs > 0,0.0,0.8435,pass
+event drift sleeve,HOLD,promote,t-statistic >= 3.0,3.0,5.3097,pass
+event drift sleeve,HOLD,promote,pre-registered confirmation passed,1.0,1.0,pass
+event drift sleeve,HOLD,promote,tail ratio <= 150 days (v1.1),150.0,55.5,pass
+event drift sleeve,HOLD,kill,cutoff gate: IC gap <= 3 standard errors (v1.1),3.0,,n/a: lineage scan found no language-model component

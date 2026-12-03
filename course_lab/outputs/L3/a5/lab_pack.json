@@ -1,0 +1,14 @@
+{
+  "aum_at_decision_musd": 12.49403088724434,
+  "decision_day": 2772,
+  "fixed_clock": "2026-11-04T00:00:00Z",
+  "label": "SIMULATED EXTENSION (A5.1 decay) + simulated fills (A5.3); one path per scenario; synthetic dollars",
+  "refit_Y": 0.6482448351860307,
+  "refit_delta": 0.5403185032399548,
+  "tell_number_musd": 2.90579,
+  "verdicts": {
+    "dies": "RESIZE",
+    "halve": "RESIZE",
+    "null": "RESIZE"
+  }
+}

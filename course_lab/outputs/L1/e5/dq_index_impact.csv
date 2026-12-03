@@ -1,0 +1,16 @@
+,cagr_pct,vol_pct,worst_day_pct,best_day_pct,sharpe,max_dd_pct,finite
+clean file,7.9,18,-11.03,7.88,0.51,-40.8,True
+gap_single_day,7.9,18,-11.03,7.88,0.51,-40.8,True
+gap_block_5_days,7.9,18,-11.03,7.88,0.51,-40.8,True
+gap_whole_market_day,8,18,-11.03,7.88,0.52,-40.8,True
+off_calendar_date,7.9,18,-11.03,7.88,0.51,-40.8,True
+null_price,7.9,18,-11.03,7.88,0.51,-40.8,True
+zero_or_negative_price,inf,,-11.03,inf,,,False
+stale_run_6_days,7.9,18,-11.03,7.88,0.51,-40.8,True
+duplicate_exact,7.9,18,-11.03,7.88,0.51,-40.8,True
+duplicate_conflicting,7.9,18,-11.03,7.88,0.51,-40.8,True
+files_in_wrong_order,7.9,18,-11.03,7.88,0.51,-40.8,True
+bad_print_down_99.97,161,1678,-11.03,3372,0.51,-40.8,True
+bad_print_up_x10,10,18.6,-11.03,10.55,0.61,-37.4,True
+"all faults, no gates",inf,,-11.03,inf,,,False
+cleaned file,7.9,18,-11.03,7.88,0.51,-40.8,True

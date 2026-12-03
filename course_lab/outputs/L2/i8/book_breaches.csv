@@ -1,0 +1,7 @@
+limit,bound,momentum_alone_days_broken_pct,event_alone_days_broken_pct,combined_naive_days_broken_pct
+gross,2.000,0.000,0.000,0.000
+net,0.020,5.886,91.601,91.601
+beta,0.050,84.226,76.786,72.884
+sector,0.030,100.000,99.570,100.000
+name,0.015,100.000,100.000,100.000
+turnover (per day),0.230,20.007,1.620,11.343

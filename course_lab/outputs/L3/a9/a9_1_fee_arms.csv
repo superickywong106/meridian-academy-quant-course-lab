@@ -1,0 +1,13 @@
+book,rule,end_nav_x,cagr_pct,expenses_usd,mgmt_fee_usd,perf_fee_usd,gross_profit_usd,investor_profit_usd,cents_kept_per_dollar_earned,no_fee_profit_usd
+desk (A3.6),"1 no fees, no expenses",3.18516,10.1356,0,0,0,1.09258e+07,1.09258e+07,100,1.09258e+07
+desk (A3.6),2 + fund expenses,2.80282,8.96814,900000,0,0,9.91408e+06,9.01408e+06,82.5027,1.09258e+07
+desk (A3.6),3 + management fee,2.47031,7.82745,900000,848834,0,9.1004e+06,7.35157e+06,67.2863,1.09258e+07
+desk (A3.6),"4 + performance fee, NO high-water mark",2.00229,5.95641,900000,777436,1.50212e+06,8.191e+06,5.01145e+06,45.868,1.09258e+07
+desk (A3.6),"5 + performance fee, high-water mark",2.06855,6.24426,900000,790444,1.33569e+06,8.36888e+06,5.34275e+06,48.9003,1.09258e+07
+desk (A3.6),6 + high-water mark and 3% hurdle,2.16188,6.63571,900000,808161,1.06208e+06,8.57966e+06,5.80941e+06,53.1715,1.09258e+07
+I8.6 book,"1 no fees, no expenses",1.8667,5.33909,0,0,0,4.3335e+06,4.3335e+06,100,4.3335e+06
+I8.6 book,2 + fund expenses,1.60993,4.04804,900000,0,0,3.94965e+06,3.04965e+06,70.3738,4.3335e+06
+I8.6 book,3 + management fee,1.4158,2.93985,900000,694465,0,3.67347e+06,2.079e+06,47.9752,4.3335e+06
+I8.6 book,"4 + performance fee, NO high-water mark",1.31283,2.29412,900000,673765,418576,3.55648e+06,1.56414e+06,36.0941,4.3335e+06
+I8.6 book,"5 + performance fee, high-water mark",1.31828,2.32947,900000,675007,397854,3.56428e+06,1.59142e+06,36.7236,4.3335e+06
+I8.6 book,6 + high-water mark and 3% hurdle,1.38452,2.74839,900000,688529,129746,3.64089e+06,1.92262e+06,44.3664,4.3335e+06

@@ -1,0 +1,8 @@
+rung,in_sample_ic,oos_ic,oos_ic_t,oos_weeks,net_sharpe_1x,net_sharpe_2x,turnover_x,trial,truth_alignment_21d,r2_named_4_features,parameters,compute_Mmacs_per_refit
+raw36_ridge,0.0383,0.0125,5.33,499,0.05,-0.51,26.5,1,0.109,0.306,37,77.8
+pca6_ridge,0.028,0.0162,5.76,499,0.55,0.27,13.8,2,0.188,0.701,223,51.8
+group_pca6_ridge,0.0258,0.0134,4.5,499,0.43,0.04,19.2,3,0.186,0.662,223,32.4
+kernel_pca6_ridge,0.0304,0.0172,7.17,499,0.65,0.16,21.2,4,0.166,0.334,18007,38664
+autoencoder6_ridge,0.0283,0.0165,5.89,499,0.52,0.25,13.6,5,0.189,0.703,1389,4838.4
+deep_mlp_end_to_end,0.0307,0.0079,3.13,499,-0.28,-0.8,25.5,6,0.084,0.12,1729,3024
+momentum_rule_nothing_fitted,,0.0101,3.42,499,0.8,0.55,11.6,7,0.337,,0,0

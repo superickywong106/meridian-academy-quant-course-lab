@@ -1,0 +1,20 @@
+{
+  "v1": {
+    "exceeded_true_intent": 445,
+    "sequences": 2000,
+    "true_intent": 5000,
+    "worst_shares_at_broker": 10000
+  },
+  "v2": {
+    "exceeded_true_intent": 0,
+    "sequences": 2000,
+    "true_intent": 5000,
+    "worst_shares_at_broker": 5000
+  },
+  "v2_ceiling_only": {
+    "exceeded_true_intent": 179,
+    "sequences": 2000,
+    "true_intent": 5000,
+    "worst_shares_at_broker": 10000
+  }
+}

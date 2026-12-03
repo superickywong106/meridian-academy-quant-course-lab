@@ -1,0 +1,92 @@
+{
+  "anchor": [
+    5,
+    "d4d096f53830"
+  ],
+  "committee_outcomes": {
+    "B0": "HOLD",
+    "B1": "HOLD",
+    "B2": "HOLD",
+    "B3": "KILL",
+    "B4": "KILL"
+  },
+  "confirmation": {
+    "candidate": "B1",
+    "markets": [
+      101,
+      102,
+      103,
+      104,
+      105
+    ],
+    "median": 0.32,
+    "net_sharpes": [
+      -0.25,
+      0.32,
+      0.77,
+      -0.38,
+      0.54
+    ],
+    "passes_preregistered_rule": false,
+    "share_positive": 0.6
+  },
+  "dissent_entries": 11,
+  "dissent_head": "e410108fba3a",
+  "faults_needing_manual_action": 3,
+  "freeze": {
+    "code_version": "src-c66824382097",
+    "data_sha256_12": "670aa61fd553",
+    "frozen_on": "2026-11-04",
+    "lineage_n_before_sprint": 314,
+    "policy_sha256_12": "5b5be545b1ff",
+    "prereg_sha256_12": "9a79b1bff270"
+  },
+  "held": 3,
+  "ideas_registered": 5,
+  "killed": 2,
+  "label": "SIMULATED sprint on the Ground-Truth Market, seed 3; lineage N from the I10 freeze",
+  "n_lineage": 319,
+  "n_logged_sprint": 5,
+  "one_change_violations": 0,
+  "prereg_sha256_12": "9a79b1bff270",
+  "promote_candidates_before_committee": 0,
+  "promoted": 0,
+  "registry": "5 rows, chain intact",
+  "roadmap": [
+    {
+      "bet": "B0",
+      "cost_days": 0.5,
+      "info_gain_0_3": 1,
+      "name": "momentum_120_5 baseline",
+      "priority": 2.0
+    },
+    {
+      "bet": "B1",
+      "cost_days": 0.5,
+      "info_gain_0_3": 2,
+      "name": "skip 5 -> 10",
+      "priority": 4.0
+    },
+    {
+      "bet": "B2",
+      "cost_days": 0.5,
+      "info_gain_0_3": 2,
+      "name": "window 120 -> 160",
+      "priority": 4.0
+    },
+    {
+      "bet": "B3",
+      "cost_days": 1.0,
+      "info_gain_0_3": 2,
+      "name": "reversal 5d (new idea)",
+      "priority": 2.0
+    },
+    {
+      "bet": "B4",
+      "cost_days": 0.5,
+      "info_gain_0_3": 3,
+      "name": "momentum 120/5 filled same bar",
+      "priority": 6.0
+    }
+  ]
+}

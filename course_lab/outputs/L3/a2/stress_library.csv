@@ -1,0 +1,13 @@
+scenario,kind,source,market_shock,momentum_factor_shock,window,spread_x,volume_x,margin_x,crowd_usd,crowd_sells
+"Y05 crash window, 45 days (Course 1 E8.3)",replay,course: E8.3 named stress,0,0,1335-1380,1,1,1,0,0
+Worst 10 days of the sample (Course 1 E8.3),replay,course: E8.3 named stress,0,0,1337-1347,1,1,1,0,0
+Worst day of the sample (Course 1 E8.3),replay,course: E8.3 named stress,0,0,514-515,1,1,1,0,0
+"Market gap -10%, correlations to one",hypothetical,hypothetical,-0.1,0,,1,1,1,0,0
+"Volatility x2 for 10 days, adverse 1.65 sigma (Course 1 E8.3)",hypothetical,course: E8.3 arithmetic,-0.119,0,,2,1,1,0,0
+"Momentum snap-back, no news: -4 sigma factor move over 5 days",hypothetical,template: Mar-May 2009 shape [F050 FACT-TBC],0,-0.0127,,1,1,1,0,0
+Your biggest sector (sector 6) -10%,hypothetical,hypothetical,0,0,,1,1,1,0,0
+"Vol spike with thin markets: market -5%, spreads x3, volume x0.5",hypothetical,"template: Feb 2018 shape [F024, F026]",-0.05,0,,3,0.5,1,0,0
+"Gap with a margin call: market -6%, margin x1.5, spreads x2",hypothetical,template: Aug 2024 shape [F041; BIS Bulletin 90 FACT-TBC],-0.06,0,,2,1,1.5,0,0
+"Crowd unwind: holders of the same trade sell 10% of US$0.5bn gross, no news",crowd,template: Aug 2007 shape [F047 FACT-TBC],0,0,,1,1,1,5e+08,0.1
+"Crowd unwind, big: holders sell 10% of US$10bn gross, no news",crowd,template: Aug 2007 shape [F047 FACT-TBC],0,0,,1,1,1.5,1e+10,0.1
+"Costs x2 and participation x2, no price move (Course 2 I7.6)",hypothetical,course: I7.6 stress,0,0,,2,0.5,1,0,0

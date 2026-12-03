@@ -1,0 +1,22 @@
+{
+  "setup": "Score = noise + (memorized) next-day return before the model's training cutoff; pure noise after.",
+  "memorization_strength_rho": 0.006,
+  "cutoff": "start of Y09 (evaluation years)",
+  "before_cutoff": {
+    "sharpe": 1.43,
+    "cagr_pct": 10.6,
+    "vol_pct": 7.2,
+    "max_dd_pct": -9.6,
+    "longest_underwater_days": 520,
+    "final_wealth": 2.232
+  },
+  "after_cutoff": {
+    "sharpe": 0.38,
+    "cagr_pct": 2.2,
+    "vol_pct": 6.1,
+    "max_dd_pct": -7.8,
+    "longest_underwater_days": 152,
+    "final_wealth": 1.09
+  },
+  "anchor_literature": "Look-ahead bias in pretrained language models (see research/quant/R2 for citations)"
+}

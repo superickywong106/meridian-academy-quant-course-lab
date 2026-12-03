@@ -1,0 +1,29 @@
+{
+  "slot": 4,
+  "stock_id": 4,
+  "life_days": 3276,
+  "day": 400,
+  "log_price_on_day": 0.2547,
+  "log_price_last_day": 3.3682,
+  "expanding": {
+    "mean_used": 0.1182,
+    "std_used": 0.1565,
+    "z_on_day": 0.872,
+    "days_of_data_used": 401,
+    "last_day_seen": 400
+  },
+  "rolling": {
+    "mean_used": 0.1816,
+    "std_used": 0.1587,
+    "z_on_day": 0.461,
+    "days_of_data_used": 252,
+    "last_day_seen": 400
+  },
+  "full": {
+    "mean_used": 1.079,
+    "std_used": 1.0797,
+    "z_on_day": -0.763,
+    "days_of_data_used": 3276,
+    "last_day_seen": 3275
+  }
+}

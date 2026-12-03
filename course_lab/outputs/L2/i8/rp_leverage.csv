@@ -1,0 +1,8 @@
+recipe,oos_vol_pct,leverage_to_reach_10pct_vol,net_sharpe
+1/N,7.300,1.370,0.999
+inverse volatility,4.400,2.273,1.528
+ERC,3.800,2.632,1.759
+HRP,3.400,2.941,1.865
+min-variance long-only,3.400,2.941,1.757
+min-variance shorts allowed,3.400,2.941,1.756
+max-Sharpe long-only,5.000,2.000,1.556

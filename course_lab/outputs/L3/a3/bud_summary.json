@@ -1,0 +1,181 @@
+{
+  "cost_bps_per_unit_moved": {
+    "mom": 37.690828760897325,
+    "trend": 18.917239157210346,
+    "mkt": 18.917239157210346
+  },
+  "equal_vs_budget": [
+    {
+      "split": "equal capital 1/3 each",
+      "capital_or_scale": "33 / 33 / 33",
+      "risk_share_mom": 0.0735,
+      "risk_share_trend": 0.4667,
+      "risk_share_mkt": 0.4598,
+      "risk_share_beta_pair": 0.9265,
+      "net_sharpe": 0.5778,
+      "vol_pct": 12.618,
+      "max_dd_pct": -32.0153
+    },
+    {
+      "split": "volatility budget 6 / 3 / 3",
+      "capital_or_scale": "0.72x / 0.20x / 0.20x",
+      "risk_share_mom": 0.4497,
+      "risk_share_trend": 0.2825,
+      "risk_share_mkt": 0.2678,
+      "risk_share_beta_pair": 0.5503,
+      "net_sharpe": 1.0348,
+      "vol_pct": 9.5008,
+      "max_dd_pct": -14.8038
+    }
+  ],
+  "cadence": [
+    {
+      "rebalance_every_days": 1,
+      "mean_abs_dev_alpha_share_pts": 0.6087,
+      "p05_alpha_share": 48.7911,
+      "p95_alpha_share": 51.5782,
+      "max_abs_dev_alpha_share_pts": 17.9129,
+      "days_alpha_share_outside_40_60_pct": 0.1323,
+      "realised_over_design_vol_mean": 1.0874,
+      "realised_over_design_vol_worst": 1.8219,
+      "realloc_cost_bps_per_year": 108.4965,
+      "net_sharpe": 1.0109,
+      "max_dd_pct": -14.9386
+    },
+    {
+      "rebalance_every_days": 5,
+      "mean_abs_dev_alpha_share_pts": 1.2361,
+      "p05_alpha_share": 47.1884,
+      "p95_alpha_share": 53.2842,
+      "max_abs_dev_alpha_share_pts": 15.0014,
+      "days_alpha_share_outside_40_60_pct": 0.7608,
+      "realised_over_design_vol_mean": 1.088,
+      "realised_over_design_vol_worst": 1.8581,
+      "realloc_cost_bps_per_year": 66.1508,
+      "net_sharpe": 1.0536,
+      "max_dd_pct": -14.8742
+    },
+    {
+      "rebalance_every_days": 21,
+      "mean_abs_dev_alpha_share_pts": 3.1562,
+      "p05_alpha_share": 42.803,
+      "p95_alpha_share": 56.9487,
+      "max_abs_dev_alpha_share_pts": 52.3901,
+      "days_alpha_share_outside_40_60_pct": 4.995,
+      "realised_over_design_vol_mean": 1.0928,
+      "realised_over_design_vol_worst": 2.0451,
+      "realloc_cost_bps_per_year": 39.8961,
+      "net_sharpe": 1.0348,
+      "max_dd_pct": -14.8038
+    },
+    {
+      "rebalance_every_days": 63,
+      "mean_abs_dev_alpha_share_pts": 7.0129,
+      "p05_alpha_share": 31.8138,
+      "p95_alpha_share": 66.4726,
+      "max_abs_dev_alpha_share_pts": 52.3901,
+      "days_alpha_share_outside_40_60_pct": 23.1889,
+      "realised_over_design_vol_mean": 1.1156,
+      "realised_over_design_vol_worst": 2.6548,
+      "realloc_cost_bps_per_year": 31.9581,
+      "net_sharpe": 1.001,
+      "max_dd_pct": -17.1579
+    },
+    {
+      "rebalance_every_days": 252,
+      "mean_abs_dev_alpha_share_pts": 10.1325,
+      "p05_alpha_share": 27.0535,
+      "p95_alpha_share": 66.0841,
+      "max_abs_dev_alpha_share_pts": 49.9873,
+      "days_alpha_share_outside_40_60_pct": 41.6474,
+      "realised_over_design_vol_mean": 1.1472,
+      "realised_over_design_vol_worst": 2.736,
+      "realloc_cost_bps_per_year": 15.2568,
+      "net_sharpe": 0.8189,
+      "max_dd_pct": -24.5472
+    }
+  ],
+  "triggers": [
+    {
+      "trigger": "none",
+      "cut_events": 0,
+      "sleeve_days_at_half": 0,
+      "pnl_of_the_cut_halves_pct_of_nav": 0.0,
+      "cuts_that_avoided_a_loss": 0,
+      "net_sharpe": 1.0348,
+      "max_dd_pct": -14.8038,
+      "return_in_crash_window_pct": 1.1622
+    },
+    {
+      "trigger": "1.0 x vol budget",
+      "cut_events": 13,
+      "sleeve_days_at_half": 819,
+      "pnl_of_the_cut_halves_pct_of_nav": 3.1983,
+      "cuts_that_avoided_a_loss": 6,
+      "net_sharpe": 1.0272,
+      "max_dd_pct": -16.0305,
+      "return_in_crash_window_pct": 2.1255
+    },
+    {
+      "trigger": "1.5 x vol budget",
+      "cut_events": 6,
+      "sleeve_days_at_half": 378,
+      "pnl_of_the_cut_halves_pct_of_nav": -2.8764,
+      "cuts_that_avoided_a_loss": 4,
+      "net_sharpe": 1.0633,
+      "max_dd_pct": -13.4782,
+      "return_in_crash_window_pct": 1.1622
+    },
+    {
+      "trigger": "2.0 x vol budget",
+      "cut_events": 5,
+      "sleeve_days_at_half": 315,
+      "pnl_of_the_cut_halves_pct_of_nav": 0.9098,
+      "cuts_that_avoided_a_loss": 2,
+      "net_sharpe": 1.0292,
+      "max_dd_pct": -14.7738,
+      "return_in_crash_window_pct": 1.1622
+    }
+  ],
+  "denominators": [
+    {
+      "denominator": "peak equity (running high-water mark)",
+      "days_beyond_minus_5pct": 1014,
+      "first_day": 93,
+      "worst_pct": -14.804
+    },
+    {
+      "denominator": "start-of-year equity",
+      "days_beyond_minus_5pct": 85,
+      "first_day": 925,
+      "worst_pct": -10.283
+    },
+    {
+      "denominator": "initial capital",
+      "days_beyond_minus_5pct": 0,
+      "first_day": -1,
+      "worst_pct": -0.504
+    }
+  ],
+  "book_trough_day": 986,
+  "book_peak_day": 748,
+  "book_max_dd_pct": -14.803769561755175,
+  "book_contrib_pts_peak_to_trough": {
+    "mom": -1.5714371197841386,
+    "trend": -7.2155744959632475,
+    "mkt": -6.539677814684428
+  },
+  "sleeve_own_max_dd_pct_unit_book": {
+    "mom": -7.948594830015754,
+    "trend": -11.391136739770168,
+    "mkt": -9.648227913124597
+  },
+  "registry": {
+    "rows": 11,
+    "verify": "11 rows, chain intact",
+    "anchor": [
+      11,
+      "c4492435abbc"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+model,positions,gross_sharpe,net_sharpe,net_sharpe_2x_costs,net_cagr_pct,net_max_dd_pct,turnover_x_per_year,edge_bps_per_unit_traded,cost_bps_per_unit_traded,break_even_cost_multiple
+rule_momentum,top/bottom decile,1.32000,0.51000,-0.29000,4.40000,-13.80000,39.20000,30.70000,18.80000,1.64000
+rule_momentum,"rank-weighted, all names",1.02000,-0.01000,-1.00000,-0.20000,-16.30000,26.60000,18.90000,19.00000,0.99000
+rule_momentum,decile with a no-trade band (exit at 20%),1.26000,0.95000,0.64000,8.40000,-17.80000,14.60000,76.50000,18.90000,4.04000
+ridge,top/bottom decile,0.97000,-1.29000,-3.14000,-11.10000,-69.70000,102.30000,7.90000,19.00000,0.42000
+ridge,"rank-weighted, all names",0.79000,-1.85000,-3.84000,-8.60000,-59.50000,67.50000,5.20000,18.40000,0.29000
+ridge,decile with a no-trade band (exit at 20%),0.87000,-0.26000,-1.32000,-2.60000,-39.40000,51.70000,14.50000,18.90000,0.77000
+ridge_neutral,top/bottom decile,1.23000,-2.09000,-4.32000,-16.20000,-83.10000,137.80000,6.70000,19.30000,0.35000
+ridge_neutral,"rank-weighted, all names",0.97000,-2.99000,-5.18000,-12.90000,-74.90000,94.20000,4.10000,18.60000,0.22000
+ridge_neutral,decile with a no-trade band (exit at 20%),1.08000,-1.19000,-3.02000,-9.50000,-67.30000,93.70000,8.80000,19.10000,0.46000
+ridge_slow_features,top/bottom decile,0.91000,-0.03000,-0.94000,-0.70000,-21.90000,43.40000,18.50000,19.20000,0.97000
+ridge_slow_features,"rank-weighted, all names",0.90000,-0.21000,-1.27000,-1.10000,-18.80000,28.10000,15.00000,18.50000,0.81000
+ridge_slow_features,decile with a no-trade band (exit at 20%),1.12000,0.77000,0.43000,6.70000,-14.50000,15.90000,62.40000,19.10000,3.26000
+logistic,top/bottom decile,0.87000,-0.99000,-2.60000,-8.80000,-62.90000,89.50000,8.40000,18.20000,0.46000
+logistic,"rank-weighted, all names",0.72000,-1.57000,-3.40000,-7.40000,-53.80000,59.00000,5.60000,18.40000,0.30000
+logistic,decile with a no-trade band (exit at 20%),0.54000,-0.35000,-1.20000,-3.40000,-46.10000,43.80000,10.80000,17.80000,0.61000

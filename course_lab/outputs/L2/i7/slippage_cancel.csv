@@ -1,0 +1,4 @@
+fill_rate,net_sharpe,gross_sharpe,net_mean_pct,turnover_x,gross_exposure_held,tracking_gap_vs_paper_book
+1,0.535986,1.31534,5.03833,38.706,2,0.00068546
+0.7,0.701515,1.36756,6.25397,31.4173,1.99638,0.133399
+0.4,0.862222,1.38053,7.19611,22.9167,1.99131,0.339335

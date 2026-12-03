@@ -1,0 +1,5 @@
+book,net_dollar_exposure_pct,net_dollar_exposure_min_pct,net_dollar_exposure_max_pct,beta_min,beta_max,gross_exposure,beta,largest_net_sector_bet_pct,exposure_size,exposure_volatility,exposure_momentum,exposure_reversal
+B1 long-only top decile (the 'winner'),100.00000,100.00000,100.00000,0.75000,1.33000,1.00000,1.05100,23.10000,0.27400,0.43700,1.91600,0.00100
+B2 naive long-short momentum,0.00000,-0.00000,0.00000,-0.49000,0.51000,2.00000,0.08400,22.80000,0.53100,-0.01700,3.45400,-0.01400
+B3 sector-neutral long-short (group rank),-0.00000,-0.00000,0.00000,-0.49000,0.50000,2.00000,0.07700,1.10000,0.51600,-0.00700,3.20300,-0.00900
+B4 time-series-z direction book,-3.40000,-89.40000,78.80000,-0.96000,0.82000,1.00000,-0.02600,7.50000,-0.00600,-0.02400,0.59800,-0.00200

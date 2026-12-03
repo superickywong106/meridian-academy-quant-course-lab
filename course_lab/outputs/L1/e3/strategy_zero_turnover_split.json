@@ -1,0 +1,25 @@
+{
+  "note": "engine accounting: traded = |new weight - previous weight|; Strategy Zero row: full universe incl. delisted stocks (see E5.2)",
+  "total_turnover_x": 43.1,
+  "total_cost_drag_pct": 8.04,
+  "entries": {
+    "turnover_x": 14.3,
+    "share_of_turnover_pct": 33.2,
+    "cost_drag_pct": 2.67
+  },
+  "exits": {
+    "turnover_x": 14.0,
+    "share_of_turnover_pct": 32.4,
+    "cost_drag_pct": 2.62
+  },
+  "re_slicing": {
+    "turnover_x": 14.8,
+    "share_of_turnover_pct": 34.4,
+    "cost_drag_pct": 2.76
+  },
+  "names_held_per_day": {
+    "mean": 226.4,
+    "min": 11,
+    "max": 459
+  }
+}

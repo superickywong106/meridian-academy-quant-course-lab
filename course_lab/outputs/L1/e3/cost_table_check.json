@@ -1,0 +1,81 @@
+{
+  "reproduces_cost_sensitivity_json": true,
+  "universe_note": "Strategy Zero row: full universe incl. delisted stocks (see E5.2)",
+  "rows": {
+    "strategy_zero_breakout": {
+      "0x": {
+        "sharpe": 0.46,
+        "cagr_pct": 6.9,
+        "cost_drag_pct_per_year": 0.0
+      },
+      "1x": {
+        "sharpe": 0.01,
+        "cagr_pct": -1.4,
+        "cost_drag_pct_per_year": 8.04
+      },
+      "2x": {
+        "sharpe": -0.43,
+        "cagr_pct": -9.0,
+        "cost_drag_pct_per_year": 16.09
+      },
+      "3x": {
+        "sharpe": -0.87,
+        "cagr_pct": -16.1,
+        "cost_drag_pct_per_year": 24.13
+      },
+      "annual_turnover_x": 43.1
+    },
+    "momentum_120_5_weekly": {
+      "0x": {
+        "sharpe": 1.32,
+        "cagr_pct": 12.7,
+        "cost_drag_pct_per_year": 0.0
+      },
+      "1x": {
+        "sharpe": 0.54,
+        "cagr_pct": 4.8,
+        "cost_drag_pct_per_year": 7.27
+      },
+      "2x": {
+        "sharpe": -0.23,
+        "cagr_pct": -2.6,
+        "cost_drag_pct_per_year": 14.55
+      },
+      "3x": {
+        "sharpe": -0.97,
+        "cagr_pct": -9.4,
+        "cost_drag_pct_per_year": 21.82
+      },
+      "annual_turnover_x": 38.7
+    },
+    "reversal_5d_daily": {
+      "0x": {
+        "sharpe": 0.66,
+        "cagr_pct": 5.5,
+        "cost_drag_pct_per_year": 0.0
+      },
+      "1x": {
+        "sharpe": -8.37,
+        "cagr_pct": -51.9,
+        "cost_drag_pct_per_year": 78.49
+      },
+      "2x": {
+        "sharpe": -17.21,
+        "cagr_pct": -78.2,
+        "cost_drag_pct_per_year": 156.97
+      },
+      "3x": {
+        "sharpe": -25.7,
+        "cagr_pct": -90.1,
+        "cost_drag_pct_per_year": 235.46
+      },
+      "annual_turnover_x": 410.8
+    }
+  },
+  "cost_to_gross_return_ratio_at_1x": {
+    "strategy_zero_breakout": 0.97,
+    "momentum_120_5_weekly": 0.59,
+    "reversal_5d_daily": 13.75
+  },
+  "cost_to_gross_source": "edge_per_trade.json: cost_pct_per_year_at_1x / gross_mean_return_pct_per_year"
+}

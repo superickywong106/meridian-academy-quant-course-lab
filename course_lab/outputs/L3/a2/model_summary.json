@@ -1,0 +1,83 @@
+{
+  "change_control": {
+    "blocking_findings_after_change": [
+      "NEVER_VALIDATED"
+    ],
+    "exit_code_after_change_before_revalidation": 1,
+    "exit_code_after_independent_signoff": 0,
+    "exit_code_before_change": 0,
+    "refused_requests": [
+      "no ticket: a change without one is the Two Sigma finding",
+      "a change needs a second, different named person",
+      "no ticket: a change without one is the Two Sigma finding"
+    ],
+    "retired_status": "retired",
+    "strategy_halted": {
+      "M01": "halt"
+    }
+  },
+  "findings": {
+    "by_code": {
+      "HASH_MISMATCH": 1,
+      "NEVER_VALIDATED": 1,
+      "NO_KILL_SWITCH": 1,
+      "SELF_VALIDATED": 1,
+      "UNKNOWN_RUNNING": 1,
+      "VALIDATION_OVERDUE": 1
+    },
+    "hard": 3,
+    "pre_open_exit_code": 1,
+    "soft": 3,
+    "total": 6
+  },
+  "label": "ILLUSTRATIVE inventory (entries and dates are teaching inputs); Part 2 numbers are SIMULATED on the Ground-Truth Market",
+  "oneliners": [
+    "M01 \u00b7 Alex \u00b7 tier 1 \u00b7 validated 2026-09-14 \u00b7 kill: strategy halt: mom",
+    "M02 \u00b7 Alex \u00b7 tier 1 \u00b7 validated 2026-10-05 \u00b7 kill: book kill switch",
+    "M03 \u00b7 Alex \u00b7 tier 2 \u00b7 validated 2026-02-20 \u00b7 kill: strategy halt: mom",
+    "M04 \u00b7 Alex \u00b7 tier 1 \u00b7 validated 2026-10-26 \u00b7 kill: revert to ridge baseline",
+    "M05 \u00b7 Alex \u00b7 tier 2 \u00b7 validated never \u00b7 kill: NONE",
+    "M06 \u00b7 Alex \u00b7 tier 2 \u00b7 validated 2026-08-30 \u00b7 kill: fallback source",
+    "T01 \u00b7 Alex \u00b7 tier 3 \u00b7 validated 2026-06-01 \u00b7 kill: hooks + permissions"
+  ],
+  "reused_from_course_1": "E8.4: a healthy strategy trips its red line 1 time in 9 within 3 years and a dead one 1 time in 3 (kill_calibration.json); sharpe_math: years for t=2 at Sharpe 0.5 = 16.0",
+  "silent_change": {
+    "'faster' rebalance every 21 -> 5 days": {
+      "cost_drag_pct_per_year": 1.66,
+      "max_dd_pct": -15.3,
+      "net_sharpe": 1.08,
+      "turnover_x_per_year": 8.9
+    },
+    "'more risk' gross 2.0 -> 3.0": {
+      "cost_drag_pct_per_year": 2.13,
+      "max_dd_pct": -18.3,
+      "net_sharpe": 1.23,
+      "turnover_x_per_year": 11.3
+    },
+    "'simplify' exit buffer 1.0 -> 0 (plain deciles)": {
+      "cost_drag_pct_per_year": 3.56,
+      "max_dd_pct": -15.7,
+      "net_sharpe": 0.98,
+      "turnover_x_per_year": 18.8
+    },
+    "'tidy' lookback 120 -> 60": {
+      "cost_drag_pct_per_year": 2.53,
+      "max_dd_pct": -21.2,
+      "net_sharpe": 0.55,
+      "turnover_x_per_year": 13.3
+    },
+    "'tidy' skip 5 -> 0": {
+      "cost_drag_pct_per_year": 1.44,
+      "max_dd_pct": -12.9,
+      "net_sharpe": 1.17,
+      "turnover_x_per_year": 7.6
+    },
+    "approved: lookback 120, skip 5, every 21, buffer 1.0": {
+      "cost_drag_pct_per_year": 1.42,
+      "max_dd_pct": -12.5,
+      "net_sharpe": 1.23,
+      "turnover_x_per_year": 7.5
+    }
+  },
+  "today": "2026-10-27"
+}

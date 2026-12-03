@@ -1,0 +1,13 @@
+feature,live_implementation,bit_identical,mismatch_cells,mismatch_share_pct,max_abs_diff,weights_identical_rows_pct,book_overlap_pct,gross_sharpe,net_sharpe,first_mismatch,nan_pattern_mismatch
+momentum,research (the reference),True,0,0,0,100,100,1.32,0.54,,
+momentum,L0 same arithmetic as research (log-sum index),True,0,0,0,100,100,1.32,0.54,,0
+momentum,L1 idiomatic live code (idx = idx * (1 + r)),False,0,0,1.31006e-14,100,100,1.32,0.54,,0
+momentum,L2 one-bar timing bug (reads history before pushing today),False,1537445,100,0.728856,4,91.5,1.32,0.54,"(130, 0)",0
+momentum,"L3 restart on day 2000, empty history",False,61447,9.84,1.17684e-14,90.2,90.2,,,"(2000, 0)",61447
+momentum,"L3b restart on day 2000, 130-day warm-up first",False,0,0,1.22125e-14,100,100,,,,0
+reversal,research (the reference),True,0,0,0,100,100,0.66,-8.37,,
+reversal,L0 same arithmetic as research (log-sum index),True,0,0,0,100,100,0.66,-8.37,,0
+reversal,L1 idiomatic live code (idx = idx * (1 + r)),False,0,0,1.9984e-15,100,100,0.66,-8.37,,0
+reversal,L2 one-bar timing bug (reads history before pushing today),False,1633302,100,0.982691,0.2,59.3,0.52,-8.44,"(6, 0)",0
+reversal,"L3 restart on day 2000, empty history",False,2493,0.39,1.9984e-15,99.6,99.6,,,"(2000, 0)",2493
+reversal,"L3b restart on day 2000, 130-day warm-up first",False,0,0,2.22045e-15,100,100,,,,0

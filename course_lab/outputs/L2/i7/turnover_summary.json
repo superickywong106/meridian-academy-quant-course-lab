@@ -1,0 +1,169 @@
+{
+  "baseline": {
+    "break_even_multiple": 1.7,
+    "buffer_std": 0.0,
+    "cost_drag_pct": 7.27,
+    "cost_to_gross": 0.588,
+    "gross_mean_pct": 12.37,
+    "gross_sharpe": 1.32,
+    "lag_t2_open_gross": 1.39,
+    "net_cagr_pct": 4.8,
+    "net_max_dd_pct": -16.0,
+    "net_sharpe_0x": 1.32,
+    "net_sharpe_1x": 0.54,
+    "net_sharpe_2x": -0.23,
+    "net_sharpe_3x": -0.97,
+    "speed": 1.0,
+    "trial": 1.0,
+    "turnover_x": 38.7
+  },
+  "best_net_1x_cell_not_selected": {
+    "break_even_multiple": 8.8,
+    "buffer_std": 1.0,
+    "cost_drag_pct": 1.42,
+    "cost_to_gross": 0.114,
+    "every_days": 21.0,
+    "gross_mean_pct": 12.5,
+    "gross_sharpe": 1.39,
+    "lag_t2_open_gross": 1.4,
+    "net_cagr_pct": 11.3,
+    "net_max_dd_pct": -12.5,
+    "net_sharpe_0x": 1.39,
+    "net_sharpe_1x": 1.23,
+    "net_sharpe_2x": 1.07,
+    "net_sharpe_3x": 0.91,
+    "speed": 1.0,
+    "trial": 17.0,
+    "turnover_x": 7.5
+  },
+  "capacity_musd": {
+    "baseline": {
+      "0.5": {
+        "break_even_aum_musd": 3.0590638288535406,
+        "dollar_max_aum_musd": 1.3595839239349068,
+        "impact_drag_pct_at_1m": 2.915361605116281
+      },
+      "1.0": {
+        "break_even_aum_musd": 0.7647659572133851,
+        "dollar_max_aum_musd": 0.3398959809837267,
+        "impact_drag_pct_at_1m": 5.830723210232562
+      }
+    },
+    "pick": {
+      "0.5": {
+        "break_even_aum_musd": 308.56641653351033,
+        "dollar_max_aum_musd": 137.14062957044902,
+        "impact_drag_pct_at_1m": 0.630627237584395
+      },
+      "1.0": {
+        "break_even_aum_musd": 77.14160413337758,
+        "dollar_max_aum_musd": 34.285157392612255,
+        "impact_drag_pct_at_1m": 1.26125447516879
+      }
+    }
+  },
+  "capacity_ratio_pick_over_baseline": {
+    "0.5": 100.86955807298509,
+    "1.0": 100.86955807298509
+  },
+  "confirmation_fresh_markets": {
+    "base_net_1x_median": 0.47,
+    "base_net_2x_median": -0.225,
+    "base_positive_at_1x": 9,
+    "base_positive_at_2x": 2,
+    "market_sharpe_median": 0.41500000000000004,
+    "mean_paired_gain_1x": 0.536,
+    "mean_paired_gain_2x": 1.149,
+    "pick_beats_base_at_1x": 10,
+    "pick_beats_base_at_2x": 10,
+    "pick_net_1x_median": 1.0150000000000001,
+    "pick_net_2x_median": 0.85,
+    "pick_positive_at_1x": 10,
+    "pick_positive_at_2x": 10,
+    "pick_turnover_median": 7.5,
+    "seeds": "301-310"
+  },
+  "dsr_of_pick": {
+    "grid_only": {
+      "dsr": 0.999265324563626,
+      "n_trials": 18,
+      "sr0_annual": 0.31807790512930867,
+      "sr_annual": 1.2312258687222764,
+      "t_stat": 4.265091520440222
+    },
+    "idea_level_upper_bound": {
+      "dsr": 0.997077069364757,
+      "n_trials": 110,
+      "sr0_annual": 0.43991026600240374,
+      "sr_annual": 1.2312258687222764,
+      "t_stat": 4.265091520440222
+    },
+    "interval_lineage": {
+      "dsr": 0.9991193932300859,
+      "n_trials": 22,
+      "sr0_annual": 0.33325706413838735,
+      "sr_annual": 1.2312258687222764,
+      "t_stat": 4.265091520440222
+    }
+  },
+  "eligible_cells": 17,
+  "grid_cells": 18,
+  "n_accounting": {
+    "grid_cells_registry_rows": 18,
+    "i31_intervals": 7,
+    "i3_lineage": 32,
+    "i41_momentum_rows": 60,
+    "idea_level_upper_bound": 110,
+    "interval_lineage_n": 22,
+    "new_distinct_cells": 15,
+    "note": "upper bound: a re-run of one configuration counts again (I4.6 ledger)",
+    "registry_verify": "18 rows, chain intact"
+  },
+  "net_sharpe_by_aum_y05": {
+    "baseline_5d": {
+      "20": -0.819,
+      "5": -0.149
+    },
+    "pick": {
+      "20": 0.909,
+      "5": 1.07
+    }
+  },
+  "orders_of_pick_at_5m": {
+    "dollar_weighted_median_pct_adv": 1.2400322903786827,
+    "median_days_to_complete_at_pov": 0.05358038495287058,
+    "median_order_pct_adv": 0.5358038495287059,
+    "p95_days_to_complete_at_pov": 0.8603521153912682,
+    "p95_order_pct_adv": 8.603521153912682,
+    "share_dollars_above_10pct_adv": 0.058804287429794266,
+    "share_dollars_inside_validity_window": 0.8831648077021738
+  },
+  "pick": {
+    "break_even_multiple": 8.8,
+    "buffer_std": 1.0,
+    "cost_drag_pct": 1.42,
+    "cost_to_gross": 0.114,
+    "every_days": 21.0,
+    "gross_mean_pct": 12.5,
+    "gross_sharpe": 1.39,
+    "lag_t2_open_gross": 1.4,
+    "net_cagr_pct": 11.3,
+    "net_max_dd_pct": -12.5,
+    "net_sharpe_0x": 1.39,
+    "net_sharpe_1x": 1.23,
+    "net_sharpe_2x": 1.07,
+    "net_sharpe_3x": 0.91,
+    "speed": 1.0,
+    "trial": 17.0,
+    "turnover_x": 7.5
+  },
+  "pick_rule": "lowest turnover among cells with gross Sharpe >= 1.03 (baseline gross 1.32 - 0.29)",
+  "rescue_passes": true,
+  "se_of_one_12y_sharpe": 0.29,
+  "turnover_cut_pct": 80.6,
+  "validated_aum": {
+    "baseline_musd": 4.846246212796724,
+    "pick_musd": 5.8115740178381685,
+    "rule": "AUM at which the 95th-percentile order reaches 10% of ADV (the top of the square-root window)"
+  }
+}

@@ -1,0 +1,11 @@
+true_sharpe,policy,vol,years,ever_halved,out,still_running,mean_pnl_points
+0,platform rule only,0.05,3,0.94875,0.4513,0.5487,-8.9742e-05
+0,PM halves itself at 3%,0.05,3,0.99985,0.27255,0.72745,4.96127e-05
+0.5,platform rule only,0.05,3,0.8442,0.20685,0.79315,0.0526203
+0.5,PM halves itself at 3%,0.05,3,0.99775,0.09115,0.90885,0.0432657
+1,platform rule only,0.05,3,0.67005,0.0749,0.9251,0.119969
+1,PM halves itself at 3%,0.05,3,0.988,0.02315,0.97685,0.0928272
+1.5,platform rule only,0.05,3,0.46595,0.02175,0.97825,0.196886
+1.5,PM halves itself at 3%,0.05,3,0.95805,0.00455,0.99545,0.148463
+2,platform rule only,0.05,3,0.28445,0.0054,0.9946,0.27866
+2,PM halves itself at 3%,0.05,3,0.892,0.00095,0.99905,0.212286

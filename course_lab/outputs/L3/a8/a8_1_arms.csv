@@ -1,0 +1,6 @@
+arm,n_judged,bar_annual_sharpe,null_sprints,claim_rate_in_null_worlds,claim_rate_se,all_claims,false_share_of_claims,power_real_and_correct,real_sprints
+five_knobs_as_practised,10,0.929389,2824,0.0279745,0.00310304,1049,0.0762631,0.82398,1176
+five_knobs_all_logged,50,1.13195,2824,0.00318697,0.00106063,616,0.0146104,0.516156,1176
+one_change_registry,50,1.13195,2824,0.0276204,0.0030839,1061,0.0754006,0.834184,1176
+one_change_no_count,1,0.57735,2824,0.779745,0.00779842,3367,0.666172,0.955782,1176
+five_knobs_naive_t2,1,0.57735,2824,0.445113,0.00935201,2427,0.519159,0.992347,1176

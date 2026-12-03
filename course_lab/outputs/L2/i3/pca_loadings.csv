@@ -1,0 +1,9 @@
+component,explained_variance_share_train_only,explained_variance_share_full_sample,abs_cosine_train_vs_full,dominant_family_global_pc,family_purity_global_pc
+1,0.36700,0.36740,0.99990,distance,0.50100
+2,0.19560,0.19640,0.99860,volatility,0.88300
+3,0.17350,0.17270,0.99860,reversal,0.52400
+4,0.06160,0.06050,0.99940,momentum,0.59000
+5,0.03040,0.03040,0.99800,reversal,0.46300
+6,0.02720,0.02720,0.99870,volatility,0.57400
+7,0.02240,0.02250,0.99800,reversal,0.32800
+8,0.01370,0.01410,0.71070,momentum,0.56300

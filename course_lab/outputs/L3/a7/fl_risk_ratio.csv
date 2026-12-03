@@ -1,0 +1,3 @@
+signal,kappa_ic_mean,kappa_ic_se,vol_ratio_mean,vol_ratio_se,ic1_mean,ir_unc_daily_mean,ir_unc_daily_se
+planted,0.995744,0.00328984,1.15466,0.00682784,0.00191466,1.15636,0.0916252
+tradable,1.36775,0.0139599,1.59487,0.0244142,0.00266317,1.02902,0.0874574

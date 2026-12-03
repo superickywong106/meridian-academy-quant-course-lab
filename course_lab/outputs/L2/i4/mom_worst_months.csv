@@ -1,0 +1,11 @@
+world,rank,block_start_day,year,book_pct,market_pct,panic_label_on_at_block_start
+base,1,2247,Y08,-5.2000,4.1000,True
+base,2,1176,Y04,-5.0000,1.2000,False
+base,3,3255,Y12,-4.1000,1.6000,False
+base,4,2646,Y10,-3.8000,-1.9000,False
+base,5,2163,Y08,-3.8000,4.8000,False
+snapback_0.5,1,1428,Y05,-6.9000,6.5000,True
+snapback_0.5,2,1386,Y05,-5.9000,1.3000,True
+snapback_0.5,3,2247,Y08,-5.2000,4.1000,True
+snapback_0.5,4,1176,Y04,-5.0000,1.2000,False
+snapback_0.5,5,3255,Y12,-4.1000,1.6000,False

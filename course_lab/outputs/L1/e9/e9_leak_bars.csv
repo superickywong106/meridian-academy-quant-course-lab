@@ -1,0 +1,6 @@
+setup,ic
+"Honest: train-only, trailing windows",0.00560
+Full-sample scaler,0.00440
+Centered 5-day window in a feature,0.29300
+Label shares the day-t return,0.17550
+Planted-truth ceiling,0.00890

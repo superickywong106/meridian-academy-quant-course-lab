@@ -1,0 +1,46 @@
+{
+  "n_monkeys": 100,
+  "rule": "every 21 days, 20 random tradable stocks, equal weight, long-only, T+1 open, 1x costs",
+  "cash": "earns nothing; Sharpe undefined",
+  "strategies": {
+    "breakout_20_10": {
+      "net_sharpe": 0.01,
+      "gross_sharpe": 0.46,
+      "market_sharpe": 0.5,
+      "beats_market": false,
+      "monkeys": {
+        "n": 100,
+        "median": 0.17,
+        "p95": 0.35,
+        "max": 0.45,
+        "share_at_or_above_strategy": 0.96
+      }
+    },
+    "momentum_120_5": {
+      "net_sharpe": 0.54,
+      "gross_sharpe": 1.32,
+      "market_sharpe": 0.5,
+      "beats_market": true,
+      "monkeys": {
+        "n": 100,
+        "median": 0.17,
+        "p95": 0.35,
+        "max": 0.45,
+        "share_at_or_above_strategy": 0.0
+      }
+    },
+    "reversal_5": {
+      "net_sharpe": -8.37,
+      "gross_sharpe": 0.66,
+      "market_sharpe": 0.5,
+      "beats_market": false,
+      "monkeys": {
+        "n": 100,
+        "median": 0.17,
+        "p95": 0.35,
+        "max": 0.45,
+        "share_at_or_above_strategy": 1.0
+      }
+    }
+  }
+}

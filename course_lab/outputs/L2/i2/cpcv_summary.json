@@ -1,0 +1,184 @@
+{
+  "design": {
+    "rows": 3024,
+    "label_window_days": 5,
+    "embargo_days": 5,
+    "cells": 28,
+    "selection": "best net Sharpe on training days"
+  },
+  "cpcv_6_2": {
+    "splits": 15,
+    "paths": 5,
+    "path_sharpe_y01_y12": [
+      0.55,
+      0.43,
+      0.32,
+      0.78,
+      0.55
+    ],
+    "min": 0.32,
+    "median": 0.55,
+    "max": 0.78,
+    "path_sharpe_y04_y12": [
+      0.55,
+      0.45,
+      0.24,
+      0.85,
+      0.56
+    ],
+    "median_y04_y12": 0.55,
+    "range_y04_y12": [
+      0.24,
+      0.85
+    ],
+    "purged_rows_per_split": [
+      5,
+      15,
+      15,
+      15,
+      10,
+      10,
+      20,
+      20,
+      15,
+      10,
+      20,
+      15,
+      10,
+      15,
+      5
+    ],
+    "embargoed_rows_per_split": [
+      5,
+      10,
+      10,
+      10,
+      5,
+      5,
+      10,
+      10,
+      5,
+      5,
+      10,
+      5,
+      5,
+      5,
+      0
+    ],
+    "distinct_cells_chosen_in_15_splits": 4,
+    "most_chosen": [
+      [
+        "mom200_skip0",
+        11
+      ],
+      [
+        "mom120_skip10",
+        2
+      ],
+      [
+        "mom120_skip0",
+        1
+      ]
+    ]
+  },
+  "cpcv_10_3": {
+    "splits": 120,
+    "paths": 36,
+    "median": 0.46,
+    "p5": 0.13,
+    "p95": 0.78,
+    "min": 0.11,
+    "max": 0.78,
+    "share_of_paths_below_0": 0.0,
+    "share_of_paths_below_market_0_50": 0.583
+  },
+  "walk_forward_single_path": {
+    "protocol": "E7.5: expanding window, train Y01-Y03 then grow, test one year at a time, stitch Y04-Y12",
+    "stitched_sharpe_y04_y12": 0.5,
+    "folds": [
+      {
+        "test_year": "Y04",
+        "chosen_cell": "mom100_skip0",
+        "train_sharpe": 1.23,
+        "test_sharpe": -0.66
+      },
+      {
+        "test_year": "Y05",
+        "chosen_cell": "mom100_skip5",
+        "train_sharpe": 0.75,
+        "test_sharpe": 1.99
+      },
+      {
+        "test_year": "Y06",
+        "chosen_cell": "mom100_skip5",
+        "train_sharpe": 1.04,
+        "test_sharpe": 0.89
+      },
+      {
+        "test_year": "Y07",
+        "chosen_cell": "mom200_skip0",
+        "train_sharpe": 1.19,
+        "test_sharpe": -0.59
+      },
+      {
+        "test_year": "Y08",
+        "chosen_cell": "mom200_skip0",
+        "train_sharpe": 1.04,
+        "test_sharpe": -0.56
+      },
+      {
+        "test_year": "Y09",
+        "chosen_cell": "mom200_skip0",
+        "train_sharpe": 0.81,
+        "test_sharpe": 1.86
+      },
+      {
+        "test_year": "Y10",
+        "chosen_cell": "mom100_skip5",
+        "train_sharpe": 0.87,
+        "test_sharpe": -0.95
+      },
+      {
+        "test_year": "Y11",
+        "chosen_cell": "mom200_skip0",
+        "train_sharpe": 0.74,
+        "test_sharpe": 0.51
+      },
+      {
+        "test_year": "Y12",
+        "chosen_cell": "mom200_skip0",
+        "train_sharpe": 0.74,
+        "test_sharpe": 1.43
+      }
+    ],
+    "distinct_cells_chosen": 3,
+    "folds_positive": 5
+  },
+  "reference": {
+    "fixed_120_5_net_sharpe_12y": 0.54,
+    "best_cell_in_hindsight": {
+      "cell": "mom200_skip0",
+      "net_sharpe_12y": 0.78
+    },
+    "median_cell_net_sharpe_12y": 0.35,
+    "market_buy_hold_sharpe_12y": 0.5,
+    "course1_40_universes_same_true_sharpe_0_5": {
+      "realised_min": -0.24,
+      "realised_max": 1.06,
+      "sd": 0.3,
+      "source": "outputs/L1/parallel_universes.json"
+    },
+    "course1_e7_5_stitched_walk_forward_24_variants_y04_y12": 0.41
+  },
+  "chosen_cell_train_vs_test_15_splits": {
+    "mean_train_sharpe": 0.83,
+    "mean_test_sharpe": 0.51,
+    "splits_with_negative_test_sharpe": 2,
+    "note": "all paths reuse the SAME 12 years: their spread is selection/path sensitivity, not sampling noise (that is the bootstrap, lesson I2.5)"
+  },
+  "compute": {
+    "model_fits_cpcv_6_2": 15,
+    "model_fits_walk_forward": 9,
+    "model_fits_cpcv_10_3": 120
+  }
+}

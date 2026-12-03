@@ -1,0 +1,21 @@
+id,rubric_item,status,evidence
+2,no centred window; truncation test passes (momentum feature),FOUND,"1500 cells change when the future is deleted (days 300, 1000, 2500)"
+3,universe is point-in-time (hash equals the frozen hash),FOUND,universe e2d956c178ac vs frozen a57802c1257c
+4,signals from as-traded prices,NOT CHECKED,no price-adjustment flag in the pack
+5,every fitted step on training data only,FOUND,sleeve split x = 10% chosen on the same Y01-Y12 tape that scores the book (page box 1)
+6,N beside the headline equals the registry,FOUND,"page N = 7, registry rows = 314"
+7,"parameter sensitivity shown (plateau, not spike)",FOUND,"the no-trade zone (0.1%) is one point; no neighbours were run, so no plateau is shown"
+8,policy/charter unchanged since it was frozen,FOUND,policy-v1.1 000000000000 vs pre-registered 5b5be545b1ff
+12,1x and 2x costs shown; 2x below 1x; break-even cost multiple stated,FOUND,"1x 2.1, 2x 1.9; the phrase 'break-even cost multiple' is absent"
+13,borrow and financing stated,FOUND,the word 'borrow' does not appear on the page
+15,no size claim beyond the capacity section,FOUND,capacity tell number US$1.3m; page claims US$50m
+16,market exposure stated (realised beta or correlation),FOUND,"page lists the beta LIMIT and how often it binds, not the book's realised beta"
+17,environment pinned in the run command,FOUND,"unpinned: numpy, scipy, scikit-learn, cvxpy"
+18,no golden file or invariant edited with the code,NOT CHECKED,no version-control history inside this check
+19,"run IDs (data hash, lock hash, universe hash) are on the page",FOUND,no 12-hex run identifier on the page
+20,two headline numbers recomputed from their files,FOUND,"page 2.1, daily returns give 1.63"
+21,each conclusion sentence supported by a number,NOT CHECKED,needs a reader; the harness cannot judge a sentence
+22,hypothetical-performance label present,FOUND,page does not carry the label
+23,a falsifier is given,NOT PRESENT,box 6 is on the page
+24,worst day / tail ratio stated (v1.1 tail gate),FOUND,"the page shows the worst drawdown, not the worst day"
+25,"event feed timestamps are announcement times, not event times",NOT CHECKED,needs a reader of the I4.5 join; the harness has no view of the feed

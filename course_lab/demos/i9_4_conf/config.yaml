@@ -1,0 +1,18 @@
+# Hydra config for the I9.4 demo. Hydra COMPOSES and SWEEPS; pydantic (course_lab/experiments/i9_config.py) VALIDATES. Both, in that order.
+defaults:
+  - _self_
+  - override hydra/job_logging: none
+  - override hydra/hydra_logging: none
+
+schema_version: run-config/1
+universe: pit
+strategy: {name: momentum, window: 120, skip: 5}
+costs: {cost_mult: 1.0}
+execution: {rule: t+1_open, allow_bug: false}
+book: {gross_cap: 2.0, capital_usd: 5000000.0}
+seeds: {seed: 0, market_seed: 3}
+
+hydra:
+  job: {chdir: false}
+  run: {dir: /tmp/i9_hydra/run}
+  sweep: {dir: /tmp/i9_hydra/multirun, subdir: "${hydra.job.num}"}

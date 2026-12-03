@@ -1,0 +1,4 @@
+n_trials_in_search,searches,best_passes_raw_pct,best_passes_dsr_pct
+10,1500,54.4667,0.0667
+50,1500,98.3333,0.0000
+200,1500,100.0000,0.0000

@@ -1,0 +1,16 @@
+item,lesson,evidence_file,exists,headline
+architecture and kill path drawn,A1.1,course_lab/outputs/L3/a1/chaos_week.json,True,chaos matrix: 11 of 14 faults recovered by the stack; 3 need a person
+promotion ladder with a gap-band card,A1.3,course_lab/outputs/L3/a1/ladder_gap.json,True,card written before the first order
+"pre-trade gate, red-teamed",A2.1/A2.6,course_lab/outputs/L3/a2/redteam_summary.json,True,"v2: 13 of 14 attacks blocked, 1 detected, 0 silent"
+limit book with breach actions,A2.2,course_lab/outputs/L3/a2/limits_summary.json,True,breach protocol with a named action per severity
+stress library,A2.3,course_lab/outputs/L3/a2/stress_summary.json,True,historical and hypothetical
+model inventory and change control,A2.5,course_lab/outputs/L3/a2/model_inventory.json,True,every model has an owner
+ensemble book with telemetry,A3.6,course_lab/outputs/L3/a3/book_summary.json,True,desk net Sharpe 1.06 vs market 0.50
+"attribution pack, gap budget",A4.6,course_lab/outputs/L3/a4/pack_summary.json,True,residual ~0; live week within the fix budget after the fix
+decay monitor and haircut lines,A5.1,course_lab/outputs/L3/a5/decay_detect_summary.json,True,calibrated thresholds; alarms take years
+capacity memo and resize rule,A5.3/A5.6,course_lab/outputs/L3/a5/lab_rules.json,True,tell number about US$2.9m
+drift gates and one-switch ML sleeve,A6.3/A6.6,course_lab/outputs/L3/a6/lab_summary.json,True,kill 20 minutes after the open; audit log intact
+"research ops: registry, committee, kill list",A8.1-A8.6,course_lab/outputs/L3/a8/a8_6_scoreboard.json,True,0 promoted; 3 held; 2 killed
+drawdown pre-commitment,A9.3,course_lab/templates/drawdown_precommitment.md,True,ladder 5% / 8% / 12% (ILLUSTRATIVE)
+"incident runbook, flatten first",A9.4,course_lab/templates/incident_runbook.md,True,first sell p50 5.7 min with flatten-first vs 62 min by email
+"track record lanes, rebuilt from fills",A9.5,course_lab/outputs/L3/a9/a9_5_summary.json,True,live lane: 0 months

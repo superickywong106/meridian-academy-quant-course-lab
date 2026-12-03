@@ -1,0 +1,6 @@
+universe,sha256_12,guard,cells_in_window,names_in_window,momentum_net_sharpe
+"frozen: pit, seasoning 1",a57802c1257c,pass,1511730,770,0.54
+survivors projected backwards,e2d956c178ac,TRIPS,1140845,500,-0.68
+"pit, seasoning 21 days (a harmless-looking tweak)",2a527e32d834,TRIPS,1506312,770,0.54
+pit + trailing 60-day ADV >= US$2m,c6c20eaf61a3,TRIPS,1298566,730,0.57
+pit + centred 60-day ADV >= US$2m (looks ahead),85249a8c6b7f,TRIPS,1285919,745,0.8

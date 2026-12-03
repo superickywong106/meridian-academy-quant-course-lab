@@ -1,0 +1,97 @@
+{
+  "arms": [
+    {
+      "arm": "founder_alone_bar_after_looking",
+      "bug_promoted": 847,
+      "false_promotions": 1460,
+      "false_share_of_promoted": 0.73,
+      "override_prob": "n/a",
+      "promoted": 2000,
+      "real_found_share": 1.0,
+      "real_promoted": 540
+    },
+    {
+      "arm": "rules_committee",
+      "bug_promoted": 12,
+      "false_promotions": 21,
+      "false_share_of_promoted": 0.06645569620253164,
+      "override_prob": 0.0,
+      "promoted": 316,
+      "real_found_share": 0.5462962962962963,
+      "real_promoted": 295
+    },
+    {
+      "arm": "solo_memo_override_10",
+      "bug_promoted": 95,
+      "false_promotions": 165,
+      "false_share_of_promoted": 0.336734693877551,
+      "override_prob": 0.1,
+      "promoted": 490,
+      "real_found_share": 0.6018518518518519,
+      "real_promoted": 325
+    },
+    {
+      "arm": "solo_memo_override_30",
+      "bug_promoted": 259,
+      "false_promotions": 451,
+      "false_share_of_promoted": 0.5506715506715507,
+      "override_prob": 0.3,
+      "promoted": 819,
+      "real_found_share": 0.6814814814814815,
+      "real_promoted": 368
+    }
+  ],
+  "assumptions": {
+    "bug_boost": 0.6,
+    "evidence_bar": 0.866,
+    "fresh_bar": 0.25,
+    "label": "SIMULATED process, ILLUSTRATIVE parameters except the 7/9 catch rate (outputs/L2/i10/redteam_summary.json)",
+    "ops_pass": 0.85,
+    "p_bug_prescreen": 0.05,
+    "p_real_prescreen": 0.02,
+    "skeptic_catch_rate_7_of_9": 0.7778,
+    "skeptic_false_alarm": 0.1
+  },
+  "base_rate_not_real": 0.73,
+  "dissent": [
+    {
+      "member": "Evidence",
+      "n_no": 1243,
+      "n_sole_dissents": 249,
+      "no_right_share": 0.8986323411102172,
+      "real_ideas_stopped_by_this_member_alone": 82,
+      "sole_dissent_right_share": 0.6706827309236948
+    },
+    {
+      "member": "Confirmation",
+      "n_no": 1059,
+      "n_sole_dissents": 77,
+      "no_right_share": 0.959395656279509,
+      "real_ideas_stopped_by_this_member_alone": 18,
+      "sole_dissent_right_share": 0.7662337662337663
+    },
+    {
+      "member": "Skeptic",
+      "n_no": 779,
+      "n_sole_dissents": 99,
+      "no_right_share": 0.926829268292683,
+      "real_ideas_stopped_by_this_member_alone": 33,
+      "sole_dissent_right_share": 0.6666666666666666
+    },
+    {
+      "member": "Operations",
+      "n_no": 303,
+      "n_sole_dissents": 63,
+      "no_right_share": 0.7326732673267327,
+      "real_ideas_stopped_by_this_member_alone": 57,
+      "sole_dissent_right_share": 0.09523809523809523
+    }
+  ],
+  "mix_reaching_committee": {
+    "bug": 847,
+    "clean": 613,
+    "real": 540
+  },
+  "n_candidates": 2000,
+  "unanimous_promotions": 316
+}

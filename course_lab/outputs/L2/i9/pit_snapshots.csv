@@ -1,0 +1,7 @@
+store,snapshot,as_of,rows_at_the_time,hash_at_the_time,hash_recomputed_now,match,cells_that_changed_since
+append-only (restatement = new row),S1,2016-08-08 16:00:00,9925,53527ec1b71b7a8c,53527ec1b71b7a8c,True,0
+UPDATE in place (restatement overwrites),S1,2016-08-08 16:00:00,8953,0f58ecf7c5ff04a6,bd15998dd418e653,False,68
+append-only (restatement = new row),S2,2020-06-08 16:00:00,18746,51f4dbeaf9dd3891,51f4dbeaf9dd3891,True,0
+UPDATE in place (restatement overwrites),S2,2020-06-08 16:00:00,16859,908d1fe612af9a9c,be07ece4429e856f,False,66
+append-only (restatement = new row),S3,2024-07-22 16:00:00,28162,748c7ca2dd02e9ac,748c7ca2dd02e9ac,True,0
+UPDATE in place (restatement overwrites),S3,2024-07-22 16:00:00,25283,9db7a25c27aafb3e,9db7a25c27aafb3e,True,0

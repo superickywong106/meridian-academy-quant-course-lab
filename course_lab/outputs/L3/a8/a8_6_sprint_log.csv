@@ -1,0 +1,6 @@
+day,bet,trial,parent_trial,declared_change,net_sharpe,n_after
+D3,B0,1,0,none (reference run),0.54,1
+D4,B1,2,1,skip: 5 -> 10,0.57,2
+D5,B2,3,1,window: 120 -> 160,0.51,3
+D5,B3,4,0,new idea: own root,-8.37,4
+D6,B4,5,1,execution: t+1_open -> same_bar,0.62,5

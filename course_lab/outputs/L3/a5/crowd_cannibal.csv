@@ -1,0 +1,13 @@
+aum_musd,execution,net_sharpe,spread_pct_yr,impact_pct_yr
+10,separate,1.1154,1.40981,1.1459
+10,house_co_impact,1.08711,1.40981,1.36651
+10,netted_one_desk,1.09106,1.39318,1.35283
+50,separate,0.931994,1.40981,2.56231
+50,house_co_impact,0.868653,1.40981,3.05561
+50,netted_one_desk,0.874781,1.39318,3.02502
+100,separate,0.794853,1.40981,3.62366
+100,house_co_impact,0.705713,1.40981,4.32128
+100,netted_one_desk,0.713418,1.39318,4.27802
+200,separate,0.602538,1.40981,5.12463
+200,house_co_impact,0.478349,1.40981,6.11122
+200,netted_one_desk,0.488148,1.39318,6.05004

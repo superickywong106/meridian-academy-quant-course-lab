@@ -1,0 +1,39 @@
+{
+  "grid": {
+    "lookback": [
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120
+    ],
+    "hold": [
+      1,
+      2,
+      5,
+      10,
+      20
+    ],
+    "n_combos": 60
+  },
+  "in_sample_years": "Y01\u2013Y06",
+  "out_of_sample_years": "Y07\u2013Y12",
+  "best_in_sample": {
+    "lookback": 120,
+    "hold": 20,
+    "is_sharpe": 0.17,
+    "oos_sharpe": 0.36
+  },
+  "median_is_sharpe": -0.535,
+  "median_oos_sharpe": -0.36,
+  "rank_corr_is_vs_oos": 0.98,
+  "share_of_combos_positive_is_pct": 21.7,
+  "share_of_combos_positive_oos_pct": 40.0
+}

@@ -1,0 +1,26 @@
+{
+  "PR1": {
+    "diff": "--- a/pipeline.py\n+++ b/pipeline.py\n@@ -36 +36 @@\n-    leg_ls = (w_ls.shift(1) * r).sum(axis=1)\n+    leg_ls = (w_ls * r).sum(axis=1)\n",
+    "name": "same-bar fills"
+  },
+  "PR2": {
+    "diff": "--- a/pipeline.py\n+++ b/pipeline.py\n@@ -15 +15 @@\n-    dist = 1.0 - filled / filled.rolling(WINDOW).mean()\n+    dist = 1.0 - filled / filled.rolling(WINDOW, center=True).mean()\n",
+    "name": "centred window"
+  },
+  "PR3": {
+    "diff": "--- a/pipeline.py\n+++ b/pipeline.py\n@@ -16 +16 @@\n-    z = (dist - dist.expanding(min_periods=60).mean()) / dist.expanding(min_periods=60).std()\n+    z = (dist - dist.mean()) / dist.std()\n",
+    "name": "full-sample normalising"
+  },
+  "PR4": {
+    "diff": "--- a/pipeline.py\n+++ b/pipeline.py\n@@ -14 +14 @@\n-    filled = px.ffill(limit=GAP_LIMIT)\n+    filled = px.bfill(limit=GAP_LIMIT)\n",
+    "name": "back-filling gaps"
+  },
+  "PR5": {
+    "diff": "--- a/pipeline.py\n+++ b/pipeline.py\n@@ -17 +17 @@\n-    month = filled.resample(\"ME\", label=\"right\", closed=\"right\").last().pct_change()\n+    month = filled.resample(\"MS\").last().pct_change()\n",
+    "name": "resampling label"
+  },
+  "PR6": {
+    "diff": "--- a/pipeline.py\n+++ b/pipeline.py\n@@ -37 +37 @@\n-    leg_bo = (w_bo.shift(1) * r).sum(axis=1)\n+    leg_bo = (w_bo * r).sum(axis=1)  # a stop order fills intraday, so the same bar is fine\n",
+    "name": "same-bar breakout fill"
+  }
+}

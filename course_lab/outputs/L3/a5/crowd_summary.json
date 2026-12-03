@@ -1,0 +1,65 @@
+{
+  "cannibalization": {
+    "avg_dollar_overlap": 0.6016976784347979,
+    "avg_pairwise_net_corr": 0.6834416922208505,
+    "dollar_overlap_same_sign": {
+      "120_180": 0.6212463448374822,
+      "90_120": 0.6830363369775275,
+      "90_180": 0.5008103534893841
+    },
+    "equal_weight_house_gross_sharpe": 1.4437716231127034,
+    "net_return_corr": {
+      "120_180": 0.7046144524024465,
+      "90_120": 0.7623141279684851,
+      "90_180": 0.5833964962916197
+    },
+    "sleeve_net_sharpe": {
+      "mom_120": 1.2312258687222764,
+      "mom_180": 0.8573425981601014,
+      "mom_90": 1.2749271569155607
+    },
+    "y": 0.5
+  },
+  "cascade_context": {
+    "book_gross_on_D": 2.0,
+    "initiator_cut": 0.5,
+    "median_adv_musd_held": 7.538384432399185,
+    "median_sigma_pct": 2.1927509665040716,
+    "n_names_held_on_D": 94,
+    "theta_crowd": 0.002
+  },
+  "coimpact": {
+    "break_even_total_aum_musd": 308.56641653351033,
+    "check_net_mean_at_break_even": 1.734723475976807e-15,
+    "gross_mean_pct": 12.499018364509888,
+    "impact_pct_at_1m": 0.630627237584395,
+    "spread_pct": 1.421383322127958
+  },
+  "comomentum_mean_loser_by_gamma_max": {
+    "0.0": {
+      "book_gross_mean_pct_yr_after_ramp": 8.989456617962531,
+      "book_gross_vol_pct_yr_after_ramp": 7.924007529762733,
+      "end_of_ramp_to_end": 0.016568614993872074,
+      "monthly_sd_comom_loser_after_ramp": 0.003764075433086464,
+      "pre_ramp": 0.020443999938320006
+    },
+    "0.1": {
+      "book_gross_mean_pct_yr_after_ramp": 8.868307029893096,
+      "book_gross_vol_pct_yr_after_ramp": 9.398144207647908,
+      "end_of_ramp_to_end": 0.017524216964020647,
+      "monthly_sd_comom_loser_after_ramp": 0.003719015000881212,
+      "pre_ramp": 0.020443999938320006
+    },
+    "0.2": {
+      "book_gross_mean_pct_yr_after_ramp": 8.747157441823655,
+      "book_gross_vol_pct_yr_after_ramp": 12.58352518620989,
+      "end_of_ramp_to_end": 0.01994233110223735,
+      "monthly_sd_comom_loser_after_ramp": 0.0036788790145685785,
+      "pre_ramp": 0.020443999938320006
+    }
+  },
+  "fixed_clock": "2026-11-04T00:00:00Z",
+  "label": "SIMULATED EXTENSION: other funds are parameters (crowding term), not agents; Ground-Truth Market seed 3; synthetic dollars",
+  "unwind_day": 2331,
+  "y": 0.5
+}

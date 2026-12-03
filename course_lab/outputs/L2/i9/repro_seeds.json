@@ -1,0 +1,16 @@
+{
+  "named_streams": {
+    "baseline_after_C": 0.021570697116401923,
+    "baseline_before_C": 0.021570697116401923,
+    "moved": false
+  },
+  "python_hash_across_processes": {
+    "three_default_runs_all_differ": true,
+    "two_runs_with_PYTHONHASHSEED_0_identical": true
+  },
+  "shared_generator": {
+    "baseline_after_C": -0.015320407432755987,
+    "baseline_before_C": -0.007627494716745389,
+    "moved": true
+  }
+}

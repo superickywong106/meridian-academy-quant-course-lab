@@ -1,0 +1,6 @@
+allocation,net_sharpe,gap_vs_equal_capital_median,gap_p05,gap_p95,share_of_resamples_better_pct
+equal capital,0.428,0.000,0.000,0.000,0.000
+equal risk (ERC),1.146,0.720,0.463,0.990,100.000
+HRP,1.479,1.060,0.541,1.590,99.950
+hierarchical budget,1.343,0.921,0.533,1.319,100.000
+status-gated,1.460,1.043,0.393,1.705,99.550

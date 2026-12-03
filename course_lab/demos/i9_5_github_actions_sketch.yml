@@ -1,0 +1,70 @@
+# SKETCH. NOT RUN: there is no GitHub runner in the course container, so no line of this workflow has been executed here.
+# What WAS run, locally and for real: every command in the `run:` lines that starts with `uv run` / `pytest` (see i9_5_canary_demo.py and experiments/i9_ci_canary.py).
+# Copy to .github/workflows/ci.yml in YOUR repo, read every line, and pin every `uses:` by commit SHA. Action versions and the `claude` flags below were NOT verified for this course
+# (flags are those named in research/quant/R2 section A1; re-read the current docs). GitHub Free includes 2,000 Actions minutes a month; overage rates are UNVERIFIED (R1 section 1).
+name: ci
+
+on:
+  pull_request:
+  schedule:
+    - cron: "41 5 1 * *"          # monthly: the canary job below
+
+permissions:
+  contents: read                  # least privilege; only the review job asks for more
+
+jobs:
+  lint:                           # cheap and fast first. It catches style. It does NOT catch look-ahead (our six seeded PRs: ruff flagged 0 of 6).
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@<PIN-A-COMMIT-SHA>
+      - run: pip install uv==<PIN-A-UV-VERSION>
+      - run: uv sync --locked
+      - run: uv run --locked ruff check .
+      - run: uv run --locked mypy src/quantlab/contracts       # gate the typed core (data contracts, order objects). mypy and pyright disagree on edge cases: pick ONE.
+
+  gates:                          # the leakage gates, the part that does catch look-ahead
+    needs: lint
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        pandas: ["2.2.3", "3.0.5"]  # one leg per pandas generation. Pin the WHOLE stack of that era in the leg, not only pandas (see the note under the file).
+    steps:
+      - uses: actions/checkout@<PIN-A-COMMIT-SHA>
+      - run: pip install uv==<PIN-A-UV-VERSION>
+      - run: uv run --no-project --python 3.12 --with numpy==<PIN> --with pandas==${{ matrix.pandas }} --with pytest python -m pytest -q -W error tests/   # ban-list, truncation, T+1 pairing, golden file
+
+  ai-review:                      # a second pair of eyes with an UNKNOWN catch rate. It never replaces `gates`.
+    if: github.event_name == 'pull_request'
+    needs: gates
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@<PIN-A-COMMIT-SHA>
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}          # the BASE branch: REVIEW.md, the prompt and the rubric are read from here, never from the PR's own files
+          fetch-depth: 0
+      - run: git fetch origin pull/${{ github.event.pull_request.number }}/head:pr && git diff ${{ github.event.pull_request.base.sha }} pr > /tmp/pr.diff
+      - name: Leakage review, read-only
+        run: |
+          claude -p --bare --output-format json --allowedTools "Read,Grep,Glob" \
+            "Follow course_lab/templates/review_prompt.md and REVIEW.md exactly. The change under review is /tmp/pr.diff. Do not edit anything." > /tmp/review.json
+        # --bare: plain `claude -p` runs a repository's hooks and connects its MCP servers even in a folder you never trusted (R2 A1). Add an explicit --mcp-config if you need servers.
+      - run: gh pr comment ${{ github.event.pull_request.number }} --body-file /tmp/review.json   # findings are a COMMENT, not a required check: vendors say the reviewer never blocks
+        env:
+          GH_TOKEN: ${{ github.token }}
+
+  canary:                         # CI must be able to FAIL. Once a month, plant a known bug; if the gates stay green, CI is broken.
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@<PIN-A-COMMIT-SHA>
+      - run: git apply canary/pr2_centred_window.patch           # rolling(WINDOW) -> rolling(WINDOW, center=True), the same edit as PR2 in i9_ci_canary.py
+      - run: |
+          if pytest -q tests/test_leakage_gates.py; then echo "CANARY SURVIVED: the gates are decoration"; exit 1; else echo "canary caught"; fi
+
+# Settings that live OUTSIDE this file:
+#   * branch protection on main: lint and gates are REQUIRED checks
+#   * CODEOWNERS: a human must approve any change to tests/invariants/, the golden file, REVIEW.md, AGENTS.md, CLAUDE.md, .claude/ and this workflow
+#   * note on the matrix: in our run, pandas 2.2.3 next to numpy 2.5.4 raised a NumPy DeprecationWarning inside pandas' resample(); with -W error the leg went red on a CLEAN pipeline.

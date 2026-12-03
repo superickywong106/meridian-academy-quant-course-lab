@@ -1,0 +1,85 @@
+run_id,family,param_1,param_2,gross_sharpe,net_sharpe_1x,net_sharpe_2x,net_cagr_pct_1x,net_max_dd_pct_1x,annual_turnover_x,gate_A_survives_2x,gate_B_beats_market,verdict,reason
+ff679f95,momentum,20,1,0.96,-0.94,-2.6,-8.9,-68.0,92.8,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+b8437d02,momentum,20,5,0.75,-1.18,-2.86,-10.8,-75.8,93.5,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+066866b1,momentum,20,10,0.31,-1.64,-3.32,-14.3,-85.3,93.5,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+841613f9,momentum,20,21,0.43,-1.56,-3.24,-13.4,-83.6,92.9,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+7f173c1b,momentum,40,1,0.87,-0.5,-1.8,-4.9,-60.5,66.2,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+57d8ad49,momentum,40,5,0.81,-0.57,-1.86,-5.5,-59.2,66.8,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+e77d0183,momentum,40,10,0.72,-0.71,-2.03,-6.5,-65.8,66.8,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+a6709b21,momentum,40,21,0.28,-1.15,-2.47,-10.0,-73.7,66.0,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+814f5600,momentum,60,1,0.94,-0.18,-1.26,-2.1,-39.4,54.6,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+c2e93a84,momentum,60,5,1.03,-0.11,-1.2,-1.4,-38.3,55.1,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+25677e9b,momentum,60,10,0.93,-0.22,-1.32,-2.4,-43.9,55.0,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+818dbc62,momentum,60,21,0.36,-0.8,-1.91,-7.2,-60.1,54.5,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+cea167c2,momentum,90,1,1.25,0.32,-0.59,2.6,-25.3,44.7,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+bd4bab75,momentum,90,5,1.26,0.32,-0.59,2.6,-23.4,45.1,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+6d375e01,momentum,90,10,1.19,0.24,-0.69,1.8,-23.0,45.1,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+a89f1ea6,momentum,90,21,0.91,-0.07,-1.02,-1.0,-26.8,44.6,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+fb729979,momentum,120,1,1.43,0.65,-0.12,5.8,-17.0,38.6,False,True,KILL,fails 2x costs
+c70bdf38,momentum,120,5,1.32,0.54,-0.23,4.8,-16.0,38.7,False,True,KILL,fails 2x costs
+49c5c6ab,momentum,120,10,1.37,0.57,-0.24,4.8,-22.9,38.7,False,True,KILL,fails 2x costs
+296c2031,momentum,120,21,1.06,0.25,-0.55,1.9,-27.1,38.7,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+1c55865e,momentum,180,1,1.21,0.54,-0.11,4.8,-17.8,32.4,False,True,KILL,fails 2x costs
+0ac15114,momentum,180,5,1.14,0.48,-0.18,4.1,-24.0,32.2,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+672e0bfd,momentum,180,10,1.34,0.67,0.01,6.0,-24.9,32.3,True,True,KEEP-ON-WATCH,passes A and B (still needs W)
+8fc54ba1,momentum,180,21,1.0,0.31,-0.37,2.5,-25.3,32.5,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+af5f5fff,strategy_zero,10,1,0.41,-2.8,-5.99,-41.2,-99.8,314.9,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+f090f2d4,strategy_zero,10,2,0.36,-1.5,-3.35,-25.1,-97.0,180.5,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+855b5149,strategy_zero,10,5,0.39,-0.45,-1.29,-9.4,-77.0,81.0,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+134914c2,strategy_zero,10,10,0.45,0.01,-0.43,-1.4,-57.5,42.0,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+8e17a9f3,strategy_zero,10,20,0.44,0.31,0.17,4.0,-52.4,12.9,True,False,KILL,does not beat buy-and-hold
+61833073,strategy_zero,20,1,0.34,-2.75,-5.81,-41.5,-99.8,315.9,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+75a00879,strategy_zero,20,2,0.32,-1.49,-3.28,-25.5,-97.2,181.1,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+42d308f6,strategy_zero,20,5,0.35,-0.49,-1.32,-10.0,-79.1,81.8,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+ec64e51c,strategy_zero,20,10,0.46,0.01,-0.43,-1.4,-58.1,43.1,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+1553c036,strategy_zero,20,20,0.44,0.21,-0.02,2.1,-53.6,22.2,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+cc827244,strategy_zero,30,1,0.49,-2.52,-5.51,-39.4,-99.8,314.9,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+11ff2697,strategy_zero,30,2,0.38,-1.39,-3.14,-24.2,-96.6,181.0,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+ef72e267,strategy_zero,30,5,0.36,-0.47,-1.29,-9.8,-79.2,82.6,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+e5172586,strategy_zero,30,10,0.5,0.05,-0.39,-0.7,-58.1,43.7,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+c517f626,strategy_zero,30,20,0.42,0.18,-0.06,1.6,-55.7,23.1,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+b2527cb2,strategy_zero,40,1,0.46,-2.47,-5.38,-39.5,-99.8,315.2,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+4f3e8c08,strategy_zero,40,2,0.34,-1.41,-3.14,-24.8,-96.9,181.7,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+a4a0ceef,strategy_zero,40,5,0.31,-0.51,-1.33,-10.5,-81.6,83.0,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+cb26d2b1,strategy_zero,40,10,0.48,0.03,-0.41,-1.0,-60.0,44.0,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+06830694,strategy_zero,40,20,0.41,0.17,-0.07,1.4,-55.4,23.4,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+25479708,strategy_zero,50,1,0.4,-2.47,-5.32,-39.9,-99.8,314.9,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+c4ff5a08,strategy_zero,50,2,0.31,-1.41,-3.12,-25.0,-97.1,182.1,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+4e311d37,strategy_zero,50,5,0.32,-0.5,-1.32,-10.4,-81.2,83.6,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+84ea6b40,strategy_zero,50,10,0.49,0.05,-0.4,-0.8,-58.1,44.3,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+fe659d0d,strategy_zero,50,20,0.43,0.19,-0.05,1.8,-54.8,23.5,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+15146343,strategy_zero,60,1,0.39,-2.41,-5.2,-39.7,-99.8,313.5,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+886206c4,strategy_zero,60,2,0.33,-1.38,-3.08,-24.7,-96.9,182.1,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+117fe726,strategy_zero,60,5,0.35,-0.47,-1.28,-10.0,-79.7,83.7,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+cf3cbad4,strategy_zero,60,10,0.49,0.05,-0.4,-0.8,-57.8,44.4,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+e42b2274,strategy_zero,60,20,0.42,0.18,-0.06,1.7,-55.3,23.6,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+08dea517,strategy_zero,70,1,0.36,-2.39,-5.13,-39.7,-99.8,313.7,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+92e74865,strategy_zero,70,2,0.33,-1.37,-3.05,-24.6,-96.8,182.7,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+30a9c4c8,strategy_zero,70,5,0.33,-0.48,-1.28,-10.1,-80.7,83.6,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+bd0a7730,strategy_zero,70,10,0.48,0.04,-0.4,-0.9,-58.5,44.4,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+05e563e4,strategy_zero,70,20,0.43,0.19,-0.05,1.8,-54.7,23.7,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+e3b7f8aa,strategy_zero,80,1,0.38,-2.35,-5.06,-39.3,-99.8,313.7,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+7be48615,strategy_zero,80,2,0.33,-1.35,-3.02,-24.4,-96.8,182.6,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+27c6fb29,strategy_zero,80,5,0.31,-0.48,-1.28,-10.2,-80.6,83.4,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+6986d224,strategy_zero,80,10,0.46,0.03,-0.41,-1.2,-59.5,44.4,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+335969e3,strategy_zero,80,20,0.42,0.19,-0.05,1.8,-55.0,23.6,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+0bbe7073,strategy_zero,90,1,0.39,-2.27,-4.92,-38.9,-99.7,313.8,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+fb816b32,strategy_zero,90,2,0.35,-1.3,-2.94,-23.9,-96.5,183.1,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+044cef73,strategy_zero,90,5,0.34,-0.45,-1.24,-9.7,-79.5,83.8,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+21caf810,strategy_zero,90,10,0.48,0.05,-0.38,-0.8,-58.9,44.5,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+1b82aa3f,strategy_zero,90,20,0.45,0.22,-0.02,2.3,-53.8,23.6,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+230c4f8c,strategy_zero,100,1,0.5,-2.11,-4.7,-37.2,-99.6,313.3,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+299d07a4,strategy_zero,100,2,0.44,-1.19,-2.81,-22.3,-95.5,182.8,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+0b2dc519,strategy_zero,100,5,0.41,-0.37,-1.15,-8.5,-77.6,83.8,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+4d193a9a,strategy_zero,100,10,0.52,0.09,-0.34,-0.0,-57.5,44.6,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+061dbd49,strategy_zero,100,20,0.48,0.25,0.02,3.0,-52.3,23.6,True,False,KILL,does not beat buy-and-hold
+6e940ca2,strategy_zero,110,1,0.46,-2.1,-4.65,-37.4,-99.6,312.9,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+95bfca5e,strategy_zero,110,2,0.47,-1.15,-2.75,-21.7,-95.1,182.4,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+a619be5e,strategy_zero,110,5,0.42,-0.36,-1.14,-8.3,-77.0,84.1,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+a8c98b6a,strategy_zero,110,10,0.53,0.1,-0.32,0.2,-56.7,44.7,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+2aeaf322,strategy_zero,110,20,0.49,0.26,0.03,3.1,-50.9,23.7,True,False,KILL,does not beat buy-and-hold
+9032aab5,strategy_zero,120,1,0.43,-2.1,-4.62,-37.5,-99.7,311.9,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+7afe4094,strategy_zero,120,2,0.45,-1.14,-2.73,-21.8,-95.1,182.6,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+8cf7dcef,strategy_zero,120,5,0.42,-0.36,-1.13,-8.3,-76.3,84.4,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+3426f49d,strategy_zero,120,10,0.54,0.12,-0.31,0.5,-54.4,44.9,False,False,KILL,fails 2x costs; does not beat buy-and-hold
+80bae610,strategy_zero,120,20,0.48,0.25,0.02,3.0,-49.0,23.8,True,False,KILL,does not beat buy-and-hold

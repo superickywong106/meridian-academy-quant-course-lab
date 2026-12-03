@@ -1,0 +1,33 @@
+{
+  "A_vs_B": {
+    "days_where_daily_net_pnl_differs": 39,
+    "decision_logs_identical": true,
+    "decisions_A": 17437,
+    "decisions_B": 17437,
+    "largest_one_day_pnl_difference_bps": 54.9,
+    "manifest_fields_that_differ": [
+      "data_version"
+    ],
+    "net_sharpe_A": 0.53,
+    "net_sharpe_B": 0.36,
+    "of_which_are_a_restated_delisting_day": 39,
+    "restated_cells": 151
+  },
+  "A_vs_C": {
+    "decisions_A": 17437,
+    "decisions_C": 13153,
+    "decisions_in_both": 3030,
+    "decisions_only_in_A": 14407,
+    "decisions_only_in_C": 10123,
+    "manifest_fields_that_differ": [
+      "config_hash",
+      "universe"
+    ],
+    "net_sharpe_A": 0.53,
+    "net_sharpe_C": -0.13,
+    "symbols_ever_decided_A": 678,
+    "symbols_ever_decided_C": 435,
+    "symbols_only_in_A": 245,
+    "symbols_only_in_C": 2
+  }
+}

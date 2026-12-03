@@ -1,0 +1,4 @@
+series,sharpe_daily_clock,sharpe_5day_clock,sharpe_21day_clock,lag1_autocorr,sortino
+raw daily returns,0.5,0.48,0.49,0.0,0.73
+5-day average marks,1.11,0.64,0.58,0.81,1.65
+21-day average marks,2.29,1.09,0.69,0.95,3.52

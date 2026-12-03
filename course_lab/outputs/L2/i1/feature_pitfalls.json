@@ -1,0 +1,42 @@
+{
+  "stale_cache": {
+    "day1_net_sharpe_both_caches": 0.54,
+    "day1_factory_cache": 0.54,
+    "day2_naive_cache_net_sharpe": 0.54,
+    "day2_factory_cache_net_sharpe": -0.15,
+    "day2_no_cache_net_sharpe": -0.15,
+    "naive_cache_hits_misses_after_day2": [
+      1,
+      1
+    ],
+    "factory_cache_hits_misses_after_day2": [
+      0,
+      2
+    ],
+    "key_day1": "78748924034a",
+    "key_day2": "236baeb17ab4"
+  },
+  "centred_window": {
+    "clean": {
+      "gross_sharpe": 1.32,
+      "net_sharpe": 0.54,
+      "lag_gross_sharpe": {
+        "t+1_close": 1.34,
+        "t+1_open": 1.32,
+        "t+2_open": 1.39
+      }
+    },
+    "with_centred_window": {
+      "gross_sharpe": 2.59,
+      "net_sharpe": 1.94,
+      "lag_gross_sharpe": {
+        "t+1_close": 2.9,
+        "t+1_open": 2.59,
+        "t+2_open": 2.09
+      }
+    },
+    "perturbation_gap_clean_feature": 0.0,
+    "perturbation_gap_centred_feature": 0.001974613801842162,
+    "days_past_t_that_the_window_reaches": 4
+  }
+}

@@ -1,0 +1,15 @@
+fault,state_machine_flags,seq_gap_days,recon_break_days,halted_days,gate_refusals,desk_recovered_without_manual_action,first_ritual
+duplicate_fill_same_exec_id,1802,0,0,0,0,True,weekly review (state-machine flags)
+duplicate_fill_new_exec_id,732,0,4,0,0,False,daily reconciliation (pre-open)
+out_of_order_reports,0,0,0,0,0,True,weekly review (exposure report)
+lost_ack_same_id_retry,304,3,0,0,0,True,daily reconciliation (pre-open)
+lost_ack_new_id_retry_BUG,0,3,0,0,0,False,daily reconciliation (pre-open)
+disconnect_with_replay,0,0,0,0,0,True,weekly review (exposure report)
+disconnect_lossy_seq_gap,0,1,1,0,0,True,daily reconciliation (pre-open)
+disconnect_lossy_silent,0,0,1,0,0,True,daily reconciliation (pre-open)
+reject_storm_4h,0,0,0,0,0,True,weekly review (exposure report)
+stale_price_3h,0,0,0,0,294,True,intraday monitor
+clock_skew_95min,0,0,0,1,686,True,intraday monitor
+kill_minus_9_at_10_31,0,0,0,0,0,True,weekly review (exposure report)
+short_recall_buy_in,1,0,0,0,0,False,weekly review (state-machine flags)
+half_day_and_holiday,0,0,0,1,686,True,intraday monitor

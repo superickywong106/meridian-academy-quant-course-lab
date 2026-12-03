@@ -1,0 +1,16 @@
+{
+  "n_combos": 50,
+  "best_in_sample": {
+    "fast": 40,
+    "slow": 200,
+    "is_sharpe": 0.83,
+    "oos_sharpe": 0.73,
+    "time_invested_pct": 73.2
+  },
+  "buy_hold_is_sharpe": 0.33,
+  "buy_hold_oos_sharpe": 0.73,
+  "rank_corr_is_vs_oos": 0.55,
+  "share_beating_buy_hold_is_pct": 52.0,
+  "share_beating_buy_hold_oos_pct": 20.0,
+  "story": "The in-sample window contains one crash; the 'best' parameters are the ones that happened to dodge it."
+}

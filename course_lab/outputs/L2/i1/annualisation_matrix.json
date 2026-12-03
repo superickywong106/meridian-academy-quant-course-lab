@@ -1,0 +1,115 @@
+{
+  "libraries": {
+    "quantstats": "0.0.86",
+    "empyrical_reloaded": "0.7.0"
+  },
+  "rows": [
+    {
+      "series": "as_built",
+      "convention": "quantkit (course toolkit): sqrt(252), ddof=1, rf=0",
+      "sharpe": 2.47,
+      "cagr_pct": 56.8
+    },
+    {
+      "series": "as_built",
+      "convention": "QuantStats defaults",
+      "sharpe": 2.47,
+      "cagr_pct": 56.8
+    },
+    {
+      "series": "as_built",
+      "convention": "empyrical-reloaded, period='daily'",
+      "sharpe": 2.47,
+      "cagr_pct": 56.8
+    },
+    {
+      "series": "as_built",
+      "convention": "by hand: sqrt(365) instead of sqrt(252)",
+      "sharpe": 2.97,
+      "cagr_pct": ""
+    },
+    {
+      "series": "as_built",
+      "convention": "by hand: ddof=0 instead of ddof=1",
+      "sharpe": 2.47,
+      "cagr_pct": ""
+    },
+    {
+      "series": "as_built",
+      "convention": "by hand: risk-free 2% a year subtracted",
+      "sharpe": 2.36,
+      "cagr_pct": ""
+    },
+    {
+      "series": "as_built",
+      "convention": "by hand: CAGR as mean x 252 (not compounded)",
+      "sharpe": "",
+      "cagr_pct": 46.8
+    },
+    {
+      "series": "as_built",
+      "convention": "by hand: Sharpe of LOG returns",
+      "sharpe": 2.37,
+      "cagr_pct": ""
+    },
+    {
+      "series": "honest_gross",
+      "convention": "quantkit (course toolkit): sqrt(252), ddof=1, rf=0",
+      "sharpe": 0.46,
+      "cagr_pct": 6.9
+    },
+    {
+      "series": "honest_gross",
+      "convention": "QuantStats defaults",
+      "sharpe": 0.46,
+      "cagr_pct": 6.9
+    },
+    {
+      "series": "honest_gross",
+      "convention": "empyrical-reloaded, period='daily'",
+      "sharpe": 0.46,
+      "cagr_pct": 6.9
+    },
+    {
+      "series": "honest_gross",
+      "convention": "by hand: sqrt(365) instead of sqrt(252)",
+      "sharpe": 0.55,
+      "cagr_pct": ""
+    },
+    {
+      "series": "honest_gross",
+      "convention": "by hand: ddof=0 instead of ddof=1",
+      "sharpe": 0.46,
+      "cagr_pct": ""
+    },
+    {
+      "series": "honest_gross",
+      "convention": "by hand: risk-free 2% a year subtracted",
+      "sharpe": 0.35,
+      "cagr_pct": ""
+    },
+    {
+      "series": "honest_gross",
+      "convention": "by hand: CAGR as mean x 252 (not compounded)",
+      "sharpe": "",
+      "cagr_pct": 8.3
+    },
+    {
+      "series": "honest_gross",
+      "convention": "by hand: Sharpe of LOG returns",
+      "sharpe": 0.37,
+      "cagr_pct": ""
+    }
+  ],
+  "weekly_trap_honest_gross": {
+    "right_sqrt_252_over_5": 0.45,
+    "wrong_sqrt_252": 1.0,
+    "inflation_factor": 2.236,
+    "n_blocks": 605
+  },
+  "risk_free_input": 0.02,
+  "harness_net_and_gross_for_reference": {
+    "honest_gross_sharpe": 0.46,
+    "as_built_sharpe": 2.47
+  }
+}

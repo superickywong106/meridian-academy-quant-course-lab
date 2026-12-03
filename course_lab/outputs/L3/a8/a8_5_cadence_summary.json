@@ -1,0 +1,17 @@
+{
+  "days": 3023,
+  "days_out_of_band": 149,
+  "episodes_never_flagged_by_weekly_rule": 10,
+  "episodes_out_of_band": 28,
+  "label": "SIMULATED telemetry (A3.6), ILLUSTRATIVE 40-60% band and 3-of-5 rule",
+  "max_delay_days": 6,
+  "median_delay_days_episode_start_to_flagged_week_end": 3.0,
+  "months": 144,
+  "months_with_any_day_out": 24,
+  "pct_days_out": 4.9,
+  "ping_alerts_per_year": 12.4,
+  "weekly_blocks": 605,
+  "weekly_blocks_flagged": 28,
+  "weekly_flags_per_year": 2.3,
+  "years": 12.0
+}

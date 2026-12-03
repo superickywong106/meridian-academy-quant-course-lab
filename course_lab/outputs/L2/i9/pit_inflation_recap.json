@@ -1,0 +1,13 @@
+{
+  "gross_sharpe_canonical_world": {
+    "'latest value' (final restated number)": 0.22,
+    "honest ASOF on system_time (latest vintage known)": 0.0,
+    "join on the period end": 3.31
+  },
+  "source": "course_lab/outputs/L1/e5/pit_fundamentals.json (E5.5)",
+  "twenty_world_mean": {
+    "honest_latest_vintage": 0.01,
+    "join_latest_value": 0.27,
+    "join_on_period_end": 3.67
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "universe": "survivors only (as built by the AI); gross, no costs",
+  "sharpe_by_timing": {
+    "same_bar": 2.47,
+    "t+1_close": 0.58,
+    "t+1_open": 0.6,
+    "t+2_open": 0.59
+  },
+  "cagr_pct_by_timing": {
+    "same_bar": 56.8,
+    "t+1_close": 9.2,
+    "t+1_open": 9.6,
+    "t+2_open": 9.4
+  },
+  "final_wealth_by_timing": {
+    "same_bar": 221.427,
+    "t+1_close": 2.874,
+    "t+1_open": 2.998,
+    "t+2_open": 2.934
+  },
+  "max_dd_pct_by_timing": {
+    "same_bar": -19.5,
+    "t+1_close": -43.0,
+    "t+1_open": -42.0,
+    "t+2_open": -41.6
+  },
+  "event_study": {
+    "n_breakout_events": 152610,
+    "mean_return_bps_by_day_after_signal": {
+      "day_0": 218.2,
+      "day_1": 3.7,
+      "day_2": 4.4,
+      "day_3": 3.3,
+      "day_4": 2.9,
+      "day_5": 5.4,
+      "day_6": 5.9,
+      "day_7": 4.8,
+      "day_8": 6.9,
+      "day_9": 6.0,
+      "day_10": 6.6
+    },
+    "mean_daily_return_bps_all_stock_days": 4.7,
+    "note": "day_0 = the day whose close CREATED the signal. A same-bar backtest is paid day_0."
+  }
+}

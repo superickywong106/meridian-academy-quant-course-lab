@@ -1,0 +1,6 @@
+case,gate,value,limit,result,policy_v1_verdict_on_record
+"I6.6 first draft (hosted, names visible)",cutoff,14.4,3,FAIL (kill),PROMOTE
+"I6.6 candidate A (hosted, masked)",cutoff,5.1,3,FAIL (kill),KILL
+I6.6 candidate B (time-restricted),cutoff,2,3,pass,KILL
+I4.4 short-variance seller,tail,353,150,FAIL,KILL (other lines)
+Gaussian book at the market's Sharpe 0.50 (expected),tail,112,150,pass,n/a

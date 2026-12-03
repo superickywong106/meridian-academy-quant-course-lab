@@ -1,0 +1,168 @@
+{
+  "gates_written_before_the_run": {
+    "A": "net Sharpe at 2x costs > 0 (lesson E1.4)",
+    "B": "net Sharpe at 1x costs > buy-and-hold Sharpe over the same dates (lesson E6.4)",
+    "W": "family: stitched walk-forward out-of-sample net Sharpe > 0 and > buy-and-hold over the same dates, and > 0 at 2x costs",
+    "rule": "a variant fails (KILL) if it fails A or B; a family fails (KILL) if it fails W"
+  },
+  "trial_count_N": {
+    "strategy_zero": 60,
+    "momentum": 24,
+    "total_variants_run": 84
+  },
+  "market_buy_hold_sharpe": 0.5,
+  "counts": {
+    "strategy_zero": {
+      "variants": 60,
+      "fail_gate_A_2x": 56,
+      "fail_gate_B_market": 60,
+      "killed": 60,
+      "kept_on_watch": 0,
+      "best_net_sharpe_1x": 0.31,
+      "median_net_sharpe_1x": -0.47
+    },
+    "momentum": {
+      "variants": 24,
+      "fail_gate_A_2x": 23,
+      "fail_gate_B_market": 19,
+      "killed": 23,
+      "kept_on_watch": 1,
+      "best_net_sharpe_1x": 0.67,
+      "median_net_sharpe_1x": -0.09
+    }
+  },
+  "strategy_zero_top5_by_net_sharpe_1x": [
+    {
+      "run_id": "8e17a9f3",
+      "family": "strategy_zero",
+      "param_1": 10,
+      "param_2": 20,
+      "gross_sharpe": 0.44,
+      "net_sharpe_1x": 0.31,
+      "net_sharpe_2x": 0.17,
+      "net_cagr_pct_1x": 4.0,
+      "net_max_dd_pct_1x": -52.4,
+      "annual_turnover_x": 12.9,
+      "gate_A_survives_2x": true,
+      "gate_B_beats_market": false,
+      "verdict": "KILL",
+      "reason": "does not beat buy-and-hold"
+    },
+    {
+      "run_id": "2aeaf322",
+      "family": "strategy_zero",
+      "param_1": 110,
+      "param_2": 20,
+      "gross_sharpe": 0.49,
+      "net_sharpe_1x": 0.26,
+      "net_sharpe_2x": 0.03,
+      "net_cagr_pct_1x": 3.1,
+      "net_max_dd_pct_1x": -50.9,
+      "annual_turnover_x": 23.7,
+      "gate_A_survives_2x": true,
+      "gate_B_beats_market": false,
+      "verdict": "KILL",
+      "reason": "does not beat buy-and-hold"
+    },
+    {
+      "run_id": "061dbd49",
+      "family": "strategy_zero",
+      "param_1": 100,
+      "param_2": 20,
+      "gross_sharpe": 0.48,
+      "net_sharpe_1x": 0.25,
+      "net_sharpe_2x": 0.02,
+      "net_cagr_pct_1x": 3.0,
+      "net_max_dd_pct_1x": -52.3,
+      "annual_turnover_x": 23.6,
+      "gate_A_survives_2x": true,
+      "gate_B_beats_market": false,
+      "verdict": "KILL",
+      "reason": "does not beat buy-and-hold"
+    },
+    {
+      "run_id": "80bae610",
+      "family": "strategy_zero",
+      "param_1": 120,
+      "param_2": 20,
+      "gross_sharpe": 0.48,
+      "net_sharpe_1x": 0.25,
+      "net_sharpe_2x": 0.02,
+      "net_cagr_pct_1x": 3.0,
+      "net_max_dd_pct_1x": -49.0,
+      "annual_turnover_x": 23.8,
+      "gate_A_survives_2x": true,
+      "gate_B_beats_market": false,
+      "verdict": "KILL",
+      "reason": "does not beat buy-and-hold"
+    },
+    {
+      "run_id": "1b82aa3f",
+      "family": "strategy_zero",
+      "param_1": 90,
+      "param_2": 20,
+      "gross_sharpe": 0.45,
+      "net_sharpe_1x": 0.22,
+      "net_sharpe_2x": -0.02,
+      "net_cagr_pct_1x": 2.3,
+      "net_max_dd_pct_1x": -53.8,
+      "annual_turnover_x": 23.6,
+      "gate_A_survives_2x": false,
+      "gate_B_beats_market": false,
+      "verdict": "KILL",
+      "reason": "fails 2x costs; does not beat buy-and-hold"
+    }
+  ],
+  "post_mortem_rows": [
+    {
+      "name": "Strategy Zero as built (breakout 20/10)",
+      "run_id": "ec64e51c",
+      "gross_sharpe": 0.46,
+      "net_sharpe_1x": 0.01,
+      "net_sharpe_2x": -0.43,
+      "verdict": "KILL",
+      "reason": "fails 2x costs; does not beat buy-and-hold"
+    },
+    {
+      "name": "Strategy Zero, best of 60 in hindsight",
+      "run_id": "8e17a9f3",
+      "param_1": 10,
+      "param_2": 20,
+      "gross_sharpe": 0.44,
+      "net_sharpe_1x": 0.31,
+      "net_sharpe_2x": 0.17,
+      "verdict": "KILL",
+      "reason": "does not beat buy-and-hold"
+    },
+    {
+      "name": "Strategy Zero family, walk-forward (stitched Y04-Y12)",
+      "net_sharpe_1x": 0.21,
+      "net_sharpe_2x": 0.0,
+      "verdict": "KILL",
+      "reason": "does not beat buy-and-hold on the same dates; fails 2x costs out of sample"
+    },
+    {
+      "name": "Momentum 120/5, fixed (the planted real edge)",
+      "run_id": "c70bdf38",
+      "gross_sharpe": 1.32,
+      "net_sharpe_1x": 0.54,
+      "net_sharpe_2x": -0.23,
+      "verdict": "KILL",
+      "reason": "fails 2x costs"
+    },
+    {
+      "name": "Momentum family, walk-forward (stitched Y04-Y12)",
+      "net_sharpe_1x": 0.41,
+      "net_sharpe_2x": -0.4,
+      "verdict": "KILL",
+      "reason": "does not beat buy-and-hold on the same dates; fails 2x costs out of sample"
+    }
+  ],
+  "lie_ledger_inputs": {
+    "as_built_same_bar": 2.47,
+    "after_t1": 0.6,
+    "after_point_in_time": 0.46,
+    "after_costs": 0.01,
+    "market": 0.5
+  }
+}

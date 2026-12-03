@@ -1,0 +1,28 @@
+{
+  "atomic": {
+    "committed_before_crash": 12,
+    "final_identical_to_uninterrupted_run": true,
+    "orphan_tmp_files": 1,
+    "orphans_cleaned": 1,
+    "resume_statuses": {
+      "skipped": 12,
+      "written": 8
+    },
+    "rows_loaded": 10000
+  },
+  "crash_day_index": 13,
+  "days": 20,
+  "expected_rows_total": 10000,
+  "naive": {
+    "crashed_on": "2015-11-18",
+    "error_raised": false,
+    "rows_loaded": 9800,
+    "rows_missing": 200,
+    "rows_on_short_day": [
+      300
+    ],
+    "short_days": [
+      "2015-11-18"
+    ]
+  }
+}

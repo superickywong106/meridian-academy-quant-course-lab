@@ -1,0 +1,244 @@
+{
+  "x_star_momentum_variance_share": 0.1,
+  "scale_factors": {
+    "momentum": 0.20517485375671957,
+    "event": 0.8691667384713875
+  },
+  "book_vol_target_pct": 6.0,
+  "tape": {
+    "momentum_net_sharpe_on_tape": 0.41,
+    "event_net_sharpe_on_tape": 1.53,
+    "momentum_vol_pct": 9.2,
+    "event_vol_pct": 6.5,
+    "correlation_of_sleeves": 0.013071073473465597,
+    "momentum_gross_exposure_x": 1.998595560909549,
+    "event_gross_exposure_x": 0.939672619047619
+  },
+  "limits": {
+    "gross": 2.0,
+    "net": 0.02,
+    "beta": 0.05,
+    "sector": 0.03,
+    "name": 0.015,
+    "turnover": 0.23
+  },
+  "no_trade_zone": 0.001,
+  "plain_projection": {
+    "net_sharpe": 1.179003823642612,
+    "gross_sharpe": 2.7139274509227675,
+    "net_sharpe_2x": -0.35308913515477847,
+    "turnover_x": 26.57504844474497,
+    "cost_drag_pct": 5.033571236336288,
+    "tear": {
+      "sharpe": 1.18,
+      "cagr_pct": 3.9,
+      "vol_pct": 3.3,
+      "max_dd_pct": -4.4,
+      "longest_underwater_days": 396,
+      "final_wealth": 1.581
+    },
+    "failed_solves": 0,
+    "solves": 3084
+  },
+  "breaches_pct_days": {
+    "momentum_alone": {
+      "gross": 0.0,
+      "net": 5.886243386243386,
+      "beta": 84.22619047619048,
+      "sector": 100.0,
+      "name": 100.0,
+      "turnover": 20.006613756613756
+    },
+    "event_alone": {
+      "gross": 0.0,
+      "net": 91.6005291005291,
+      "beta": 76.78571428571429,
+      "sector": 99.57010582010582,
+      "name": 100.0,
+      "turnover": 1.6203703703703702
+    },
+    "combined_naive": {
+      "gross": 0.0,
+      "net": 91.6005291005291,
+      "beta": 72.88359788359789,
+      "sector": 100.0,
+      "name": 100.0,
+      "turnover": 11.342592592592593
+    }
+  },
+  "naive_breach_sizes": {
+    "names_over_cap_avg_per_day": 31.322420634920636,
+    "names_over_cap_max": 56,
+    "net_abs_avg": 0.1109040111450419,
+    "net_abs_max": 0.4693500387745492,
+    "beta_abs_avg": 0.12258637853844943,
+    "beta_abs_max": 0.5554897929247863,
+    "sector_max_avg": 0.09913293099351915,
+    "sector_max_max": 0.22868796152913629,
+    "gross_max": 1.8370518928381505
+  },
+  "naive": {
+    "net_sharpe": 1.5810357934140546,
+    "net_sharpe_2x": 0.6838255854436921,
+    "tear": {
+      "sharpe": 1.58,
+      "cagr_pct": 9.8,
+      "vol_pct": 6.0,
+      "max_dd_pct": -7.4,
+      "longest_underwater_days": 249,
+      "final_wealth": 3.067
+    },
+    "turnover_x": 28.48663240131387,
+    "avg_gross": 1.2073426096758029,
+    "avg_daily_turnover": 0.11304219206870583
+  },
+  "book": {
+    "gross_sharpe": 2.6831658369162485,
+    "net_sharpe": 1.627261373511076,
+    "net_sharpe_2x": 0.5710951170534164,
+    "tear": {
+      "sharpe": 1.63,
+      "cagr_pct": 5.3,
+      "vol_pct": 3.2,
+      "max_dd_pct": -4.3,
+      "longest_underwater_days": 254,
+      "final_wealth": 1.867
+    },
+    "turnover_x": 20.420488558439022,
+    "cost_drag_pct": 3.4059588890466315,
+    "avg_gross": 0.9920915398122916,
+    "failed_solves": 0,
+    "solves": 3084,
+    "avg_l1_gap_to_naive": 0.6036111915339925,
+    "share_of_naive_gross_kept": 0.8217150060484399,
+    "naive_cost_drag_pct": 5.394266200926738
+  },
+  "share_of_days_limit_used_up": {
+    "gross": 0.0,
+    "net": 0.4556878306878307,
+    "beta": 0.21428571428571427,
+    "sector": 0.9298941798941799,
+    "name": 1.0,
+    "turnover": 0.00992063492063492
+  },
+  "market_sharpe_same_days": 0.5003980807097829,
+  "sleeve_risk_shares_pct": {
+    "momentum": 10.311264625687944,
+    "event": 89.68873537431206
+  },
+  "effective_bets": 1.5875494149724823,
+  "capacity": {
+    "binding": "costs_x2_y0.5_break_even",
+    "parts_musd": {
+      "costs_x2_y0.5_break_even": 1.3049948838071896,
+      "participation_x2_y1.0_break_even": 5.272959880775176,
+      "window_edge_with_participation_x2": 904.0679715510157
+    },
+    "tell_the_allocator_musd": 1.3049948838071896,
+    "band_musd": [
+      0.6524974419035948,
+      1.3049948838071896
+    ],
+    "window_edge_musd": 1808.1359431020314,
+    "break_even_base_y05_musd": 42.183679046201405,
+    "dollar_max_base_y05_musd": 18.748301798311733,
+    "gross_mean_pct": 8.660225507530095,
+    "spread_drag_pct": 3.4059588890466315
+  },
+  "policy_lines": {
+    "net_sharpe": 1.627261373511076,
+    "baseline": 0.5,
+    "ci_95": [
+      1.0573280088277233,
+      2.2007817389240696
+    ],
+    "net_sharpe_2x": 0.5710951170534164,
+    "t_stat": 5.6369987522309986,
+    "n_ledger": {
+      "strategy_level_bake_off": 236,
+      "I8.1 portfolio-construction variants": 8,
+      "I8.2 portfolio-construction variants": 25,
+      "I8.3 portfolio-construction variants": 8,
+      "I8.4 portfolio-construction variants": 10,
+      "I8.5 portfolio-construction variants": 20,
+      "I8.6 this lab (rows so far)": 7
+    },
+    "n_book": 314,
+    "dsr_event_family_dispersion": 0.9885933380518417,
+    "dsr_momentum_family_dispersion": 0.6569107532126697,
+    "sr0_event_family": 0.9639046366677565,
+    "sr0_momentum_family": 1.5095273397058646,
+    "registry_verify_i8_6": "7 rows, chain intact"
+  },
+  "risk_log": {
+    "quarters": 45,
+    "mean_ratio_diagonal": 0.9301849897959743,
+    "median_ratio_diagonal": 0.9173518374880185,
+    "mean_ratio_history": 1.0075987643421989,
+    "share_outside_band_pct": 28.888888888888886,
+    "worst_ratio": 1.4964856603613406
+  },
+  "sizing_alternatives": [
+    {
+      "policy": "equal risk (x = 50%)",
+      "momentum_variance_share_pct": 50.0,
+      "sharpe__W0 as simulated": 1.4730160912290289,
+      "sharpe__W1 momentum without its delisting windfall": 0.9235702143113367,
+      "sharpe__W2 event premium halved": 0.6803058715473409,
+      "sharpe__W3 both haircuts": 0.12956787710612125,
+      "max_regret": 0.6092150028168262
+    },
+    {
+      "policy": "Sharpe-proportional at the headline numbers",
+      "momentum_variance_share_pct": 10.0,
+      "sharpe__W0 as simulated": 1.6293220246028088,
+      "sharpe__W1 momentum without its delisting windfall": 1.3846170890113076,
+      "sharpe__W2 event premium halved": 0.5672905720639417,
+      "sharpe__W3 both haircuts": 0.3215772594741256,
+      "max_regret": 0.1481681281168552
+    },
+    {
+      "policy": "minimum-regret (chosen)",
+      "momentum_variance_share_pct": 10.0,
+      "sharpe__W0 as simulated": 1.6293220246028088,
+      "sharpe__W1 momentum without its delisting windfall": 1.3846170890113076,
+      "sharpe__W2 event premium halved": 0.5672905720639417,
+      "sharpe__W3 both haircuts": 0.3215772594741256,
+      "max_regret": 0.1481681281168552
+    },
+    {
+      "policy": "event drift only (x = 0)",
+      "momentum_variance_share_pct": 0.0,
+      "sharpe__W0 as simulated": 1.5327852171281628,
+      "sharpe__W1 momentum without its delisting windfall": 1.5327852171281628,
+      "sharpe__W2 event premium halved": 0.41570681515590924,
+      "sharpe__W3 both haircuts": 0.41570681515590924,
+      "max_regret": 0.27029525656058195
+    }
+  ],
+  "sizing_extra": {
+    "world_sharpes": {
+      "W0 as simulated": {
+        "momentum": 0.5428391325250836,
+        "event": 1.5327852171281628,
+        "correlation": -0.007221105615614953
+      },
+      "W1 momentum without its delisting windfall": {
+        "momentum": -0.23344437817209823,
+        "event": 1.5327852171281628,
+        "correlation": -0.010362039864122107
+      },
+      "W2 event premium halved": {
+        "momentum": 0.5428391325250836,
+        "event": 0.41570681515590924,
+        "correlation": -0.007369908068772291
+      },
+      "W3 both haircuts": {
+        "momentum": -0.23344437817209823,
+        "event": 0.41570681515590924,
+        "correlation": -0.010605108550608536
+      }
+    },
+    "event_half_premium_net_sharpe_2x": -0.27
+  }
+}

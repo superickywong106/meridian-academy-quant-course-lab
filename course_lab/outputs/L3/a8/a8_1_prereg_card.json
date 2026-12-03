@@ -1,0 +1,13 @@
+{
+  "bet": "B1: does skipping 10 days instead of 5 improve momentum 120/5?",
+  "commit": "src-c66824382097",
+  "data_hash": "670aa61fd553",
+  "hypothesis": "Skipping the last 10 days (not 5) removes short-term reversal contamination and raises net Sharpe.",
+  "kill_rule": "net Sharpe at 2x costs <= 0, or lag retention < 0.75, or DSR < 0.95 at decision time",
+  "metric": "net Sharpe at 1x costs (factory.evaluate, t+1_open)",
+  "seeds": "market_seed 3, seed 0",
+  "split": "single frozen sample, index 252 onward; no re-cut after the first look",
+  "threshold": "DSR >= 0.95 at the registry's N at decision time; t >= 3.0",
+  "written_before_first_run": true,
+  "written_on": "2026-11-04"
+}

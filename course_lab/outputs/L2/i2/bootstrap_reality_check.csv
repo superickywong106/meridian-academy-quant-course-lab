@@ -1,0 +1,4 @@
+family,n_rules,benchmark,best_rule,best_mean_excess_bp_per_day,best_rule_sharpe,p_value,block_len
+"Momentum, 28 cells",28,cash (0),mom200_skip0,2.8921,0.7754,0.0290,14
+"Breakout, 60 settings",60,buy-and-hold market,high10_hold20,-1.2502,0.3071,0.9995,14
+"MA timing, 50 rules",50,buy-and-hold market,ma40_200,0.8354,0.7781,0.6890,14

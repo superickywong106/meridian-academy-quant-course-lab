@@ -1,0 +1,7 @@
+code,model,severity,detail
+UNKNOWN_RUNNING,X99,hard,a component is running that is not in the inventory ('the AI did it')
+HASH_MISMATCH,M01,hard,running af0ea4baed95 but approved db1d832239ee: an unreviewed change
+VALIDATION_OVERDUE,M03,soft,249 days since validation; cadence 180
+SELF_VALIDATED,M04,hard,the owner validated their own model
+NO_KILL_SWITCH,M05,soft,nothing turns this off
+NEVER_VALIDATED,M05,soft,no independent validation on record

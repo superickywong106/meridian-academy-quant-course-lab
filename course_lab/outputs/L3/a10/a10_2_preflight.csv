@@ -1,0 +1,12 @@
+check,name,i10_5_result,now,detail
+1,policy-v1 and v1.1 equal the pre-registered hashes,PASS,PASS,v1.1 5b5be545b1ff
+2,frozen universe hash is the one the variants table calls 'pass',PASS,PASS,a57802c1257c
+3,registries verify,PASS,PASS,"13 registries, all chains intact"
+4,every --with in a run command is pinned,FAIL,OPEN,"11 of 67 experiment files still have an unpinned --with (incl. i8_book.py: numpy,scipy,scikit-learn,cvxpy); the a10 command pins all four libraries"
+5,secret scan of course_lab/ (a weak regex scan),PASS,PASS,0 hit(s)
+6,no trading-scope key names in the environment,PASS,PASS,0 found
+7,research-live parity summary present,PASS,PASS,course_lab/outputs/L2/i9/parity_summary.json
+8,kill-path worksheet signed (killpath_review.md),FAIL,PARTIAL,built and drilled: add orders leaked after the kill 0; restart-after-kill blocked in the v2 gate (A2.6); draft worksheet written; signature absent (needs a named human)
+9,second reviewer signed (two different people),FAIL,OPEN,"0 names in signoff.json; A8.2 gives the process (committee, or memo plus 24-hour cool-off); only a person can sign"
+10,"borrow, financing, short-sale eligibility modelled",FAIL,PARTIAL,locate and borrow modelled as STRESS scenarios (A1.2): net Sharpe 1.12 all locatable -> 0.53 with 50% off-peak; real borrow rates and lists are not in the data
+11,verdict allows the stage asked for (paper/shadow),PASS,PASS,HOLD allows paper and shadow only; small live is not allowed by this verdict

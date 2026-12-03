@@ -1,0 +1,56 @@
+{
+  "ae_seed4_net_sharpe_1x": 0.5,
+  "ae_seed4_oos_ic": 0.0164,
+  "ae_seed_agreement_rank_corr": 0.998,
+  "components": 6,
+  "decision_rows": 307881,
+  "features": 36,
+  "fixed_clock": "2026-11-04T00:00:00Z",
+  "in_sample_to_out_of_sample_ic": {
+    "autoencoder6_ridge": [
+      0.0283,
+      0.0165
+    ],
+    "deep_mlp_end_to_end": [
+      0.0307,
+      0.0079
+    ],
+    "group_pca6_ridge": [
+      0.0258,
+      0.0134
+    ],
+    "kernel_pca6_ridge": [
+      0.0304,
+      0.0172
+    ],
+    "momentum_rule_nothing_fitted": [
+      null,
+      0.0101
+    ],
+    "pca6_ridge": [
+      0.028,
+      0.0162
+    ],
+    "raw36_ridge": [
+      0.0383,
+      0.0125
+    ]
+  },
+  "label": "Ground-Truth Market seed 3, SIMULATED; rep_synth.csv is a SIMULATED EXTENSION (an interaction panel), not the market",
+  "oos_weeks": 499,
+  "refits": 10,
+  "registry_anchor": [
+    8,
+    "d562669c1d86"
+  ],
+  "registry_verify": "8 rows, chain intact",
+  "trials_registered": 8,
+  "versions": {
+    "device": "cpu",
+    "numpy": "2.5.4",
+    "python": "3.12.3",
+    "scikit_learn": "1.9.1",
+    "threads": 1,
+    "torch": "2.15.0"
+  }
+}

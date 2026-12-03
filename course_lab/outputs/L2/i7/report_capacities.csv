@@ -1,0 +1,17 @@
+book,y,scenario,break_even_aum_musd,dollar_max_aum_musd
+as_shipped,0.5,base,13.0067,5.78074
+as_shipped,0.5,costs_x2,0.374629,0.166502
+as_shipped,0.5,participation_x2,6.50334,2.89037
+as_shipped,0.5,both_x2,0.187314,0.0832509
+as_shipped,1,base,3.25167,1.44519
+as_shipped,1,costs_x2,0.0936572,0.0416254
+as_shipped,1,participation_x2,1.62583,0.722593
+as_shipped,1,both_x2,0.0468286,0.0208127
+with_buffer_1.0,0.5,base,96.6112,42.9383
+with_buffer_1.0,0.5,costs_x2,14.4184,6.40818
+with_buffer_1.0,0.5,participation_x2,48.3056,21.4691
+with_buffer_1.0,0.5,both_x2,7.2092,3.20409
+with_buffer_1.0,1,base,24.1528,10.7346
+with_buffer_1.0,1,costs_x2,3.6046,1.60205
+with_buffer_1.0,1,participation_x2,12.0764,5.36729
+with_buffer_1.0,1,both_x2,1.8023,0.801023

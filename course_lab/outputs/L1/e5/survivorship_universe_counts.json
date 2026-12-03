@@ -1,0 +1,11 @@
+{
+  "stocks_ever_listed": 783,
+  "stocks_on_last_day": 500,
+  "missing_from_survivor_list": 283,
+  "missing_share_pct": 36.1,
+  "delisted_distress": 151,
+  "delisted_takeover": 132,
+  "stock_days_pit": 1511730,
+  "stock_days_survivors_only": 1140845,
+  "share_of_stock_days_dropped_pct": 24.5
+}

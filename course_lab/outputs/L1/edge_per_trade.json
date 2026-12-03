@@ -1,0 +1,29 @@
+{
+  "note": "unit traded = 100% of capital bought or sold; t+1_open; point-in-time universe",
+  "rows": {
+    "strategy_zero_breakout": {
+      "gross_mean_return_pct_per_year": 8.28,
+      "cost_pct_per_year_at_1x": 8.04,
+      "annual_turnover_x": 43.1,
+      "gross_edge_bps_per_unit_traded": 19.2,
+      "cost_bps_per_unit_traded": 18.7,
+      "break_even_cost_multiple": 1.03
+    },
+    "momentum_120_5_weekly": {
+      "gross_mean_return_pct_per_year": 12.37,
+      "cost_pct_per_year_at_1x": 7.27,
+      "annual_turnover_x": 38.7,
+      "gross_edge_bps_per_unit_traded": 32.0,
+      "cost_bps_per_unit_traded": 18.8,
+      "break_even_cost_multiple": 1.7
+    },
+    "reversal_5d_daily": {
+      "gross_mean_return_pct_per_year": 5.71,
+      "cost_pct_per_year_at_1x": 78.49,
+      "annual_turnover_x": 410.8,
+      "gross_edge_bps_per_unit_traded": 1.4,
+      "cost_bps_per_unit_traded": 19.1,
+      "break_even_cost_multiple": 0.07
+    }
+  }
+}

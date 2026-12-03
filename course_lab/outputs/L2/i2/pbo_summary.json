@@ -1,0 +1,303 @@
+{
+  "n_blocks": 16,
+  "combinations": 12870,
+  "grids": [
+    {
+      "grid": "breakout",
+      "n_configs": 60,
+      "n_blocks": 16,
+      "n_combos": 12870,
+      "block_days": 189,
+      "pbo": 0.0,
+      "prob_oos_loss": 0.213,
+      "winner_is_sharpe_ann": 0.325,
+      "winner_oos_sharpe_ann": 0.271,
+      "top_winner": "high10_hold20",
+      "top_winner_share": 0.721,
+      "distinct_winners": 4,
+      "effective_n": 1.178
+    },
+    {
+      "grid": "ma",
+      "n_configs": 50,
+      "n_blocks": 16,
+      "n_combos": 12870,
+      "block_days": 189,
+      "pbo": 0.287,
+      "prob_oos_loss": 0.045,
+      "winner_is_sharpe_ann": 0.845,
+      "winner_oos_sharpe_ann": 0.518,
+      "top_winner": "ma40_200",
+      "top_winner_share": 0.279,
+      "distinct_winners": 23,
+      "effective_n": 1.564
+    },
+    {
+      "grid": "ma_active",
+      "n_configs": 50,
+      "n_blocks": 16,
+      "n_combos": 12870,
+      "block_days": 189,
+      "pbo": 0.271,
+      "prob_oos_loss": 0.614,
+      "winner_is_sharpe_ann": 0.256,
+      "winner_oos_sharpe_ann": -0.141,
+      "top_winner": "ma40_200",
+      "top_winner_share": 0.332,
+      "distinct_winners": 22,
+      "effective_n": 2.115
+    },
+    {
+      "grid": "momentum",
+      "n_configs": 28,
+      "n_blocks": 16,
+      "n_combos": 12870,
+      "block_days": 189,
+      "pbo": 0.12,
+      "prob_oos_loss": 0.096,
+      "winner_is_sharpe_ann": 0.86,
+      "winner_oos_sharpe_ann": 0.472,
+      "top_winner": "mom200_skip0",
+      "top_winner_share": 0.489,
+      "distinct_winners": 18,
+      "effective_n": 2.507
+    },
+    {
+      "grid": "registry_89",
+      "n_configs": 89,
+      "n_blocks": 16,
+      "n_combos": 12870,
+      "block_days": 189,
+      "pbo": 0.022,
+      "prob_oos_loss": 0.187,
+      "winner_is_sharpe_ann": 0.9,
+      "winner_oos_sharpe_ann": 0.337,
+      "top_winner": "mom200_skip0",
+      "top_winner_share": 0.445,
+      "distinct_winners": 21,
+      "effective_n": 2.324
+    },
+    {
+      "grid": "coin_flips_1000",
+      "n_configs": 1000,
+      "n_blocks": 16,
+      "n_combos": 3000,
+      "block_days": 78,
+      "pbo": 0.562,
+      "prob_oos_loss": 0.57,
+      "winner_is_sharpe_ann": 2.144,
+      "winner_oos_sharpe_ann": -0.084,
+      "top_winner": "flip947",
+      "top_winner_share": 0.128,
+      "distinct_winners": 136,
+      "effective_n": 57.5
+    }
+  ],
+  "plateau_vs_spike": {
+    "breakout": {
+      "winner_cell": [
+        10,
+        20
+      ],
+      "winner_sharpe": 0.31,
+      "mean_neighbour_sharpe": 0.08,
+      "gap": 0.23,
+      "grid_sharpe_sd": 0.99,
+      "gap_in_grid_sds": 0.23
+    },
+    "momentum": {
+      "winner_cell": [
+        200,
+        0
+      ],
+      "winner_sharpe": 0.78,
+      "mean_neighbour_sharpe": 0.59,
+      "gap": 0.18,
+      "grid_sharpe_sd": 0.53,
+      "gap_in_grid_sds": 0.35
+    },
+    "ma": {
+      "winner_cell": [
+        40,
+        200
+      ],
+      "winner_sharpe": 0.78,
+      "mean_neighbour_sharpe": 0.62,
+      "gap": 0.16,
+      "grid_sharpe_sd": 0.2,
+      "gap_in_grid_sds": 0.78
+    }
+  },
+  "pure_noise_60_configs": {
+    "draws": 100,
+    "mean_pbo": 0.482,
+    "p5": 0.196,
+    "p95": 0.757,
+    "min": 0.106,
+    "max": 0.9
+  },
+  "block_sweep": [
+    {
+      "grid": "breakout",
+      "n_blocks": 4,
+      "pbo": 0.0
+    },
+    {
+      "grid": "breakout",
+      "n_blocks": 8,
+      "pbo": 0.0
+    },
+    {
+      "grid": "breakout",
+      "n_blocks": 12,
+      "pbo": 0.0
+    },
+    {
+      "grid": "breakout",
+      "n_blocks": 16,
+      "pbo": 0.0
+    },
+    {
+      "grid": "breakout",
+      "n_blocks": 20,
+      "pbo": 0.0
+    },
+    {
+      "grid": "ma",
+      "n_blocks": 4,
+      "pbo": 0.167
+    },
+    {
+      "grid": "ma",
+      "n_blocks": 8,
+      "pbo": 0.329
+    },
+    {
+      "grid": "ma",
+      "n_blocks": 12,
+      "pbo": 0.233
+    },
+    {
+      "grid": "ma",
+      "n_blocks": 16,
+      "pbo": 0.287
+    },
+    {
+      "grid": "ma",
+      "n_blocks": 20,
+      "pbo": 0.268
+    },
+    {
+      "grid": "momentum",
+      "n_blocks": 4,
+      "pbo": 0.167
+    },
+    {
+      "grid": "momentum",
+      "n_blocks": 8,
+      "pbo": 0.114
+    },
+    {
+      "grid": "momentum",
+      "n_blocks": 12,
+      "pbo": 0.134
+    },
+    {
+      "grid": "momentum",
+      "n_blocks": 16,
+      "pbo": 0.12
+    },
+    {
+      "grid": "momentum",
+      "n_blocks": 20,
+      "pbo": 0.107
+    }
+  ],
+  "pruned_grid_trap": [
+    {
+      "grid": "breakout",
+      "n_full": 60,
+      "pbo_full": 0.0,
+      "n_pruned": 10,
+      "pbo_pruned": 0.165,
+      "trials_the_registry_must_still_count": 60
+    },
+    {
+      "grid": "ma",
+      "n_full": 50,
+      "pbo_full": 0.287,
+      "n_pruned": 10,
+      "pbo_pruned": 0.687,
+      "trials_the_registry_must_still_count": 50
+    },
+    {
+      "grid": "momentum",
+      "n_full": 28,
+      "pbo_full": 0.12,
+      "n_pruned": 10,
+      "pbo_pruned": 0.608,
+      "trials_the_registry_must_still_count": 28
+    }
+  ],
+  "two_half_splits": [
+    {
+      "grid": "ma",
+      "n_configs": 50,
+      "direction": "train Y01-Y06, rank on Y07-Y12",
+      "winner": "ma40_200",
+      "winner_in_sample_sharpe": 0.825,
+      "winner_out_of_sample_sharpe": 0.728,
+      "out_of_sample_rank_1_is_best": 12
+    },
+    {
+      "grid": "ma",
+      "n_configs": 50,
+      "direction": "train Y07-Y12, rank on Y01-Y06",
+      "winner": "ma15_20",
+      "winner_in_sample_sharpe": 0.901,
+      "winner_out_of_sample_sharpe": 0.34,
+      "out_of_sample_rank_1_is_best": 26
+    },
+    {
+      "grid": "breakout",
+      "n_configs": 60,
+      "direction": "train Y01-Y06, rank on Y07-Y12",
+      "winner": "high120_hold20",
+      "winner_in_sample_sharpe": 0.17,
+      "winner_out_of_sample_sharpe": 0.363,
+      "out_of_sample_rank_1_is_best": 8
+    },
+    {
+      "grid": "breakout",
+      "n_configs": 60,
+      "direction": "train Y07-Y12, rank on Y01-Y06",
+      "winner": "high10_hold20",
+      "winner_in_sample_sharpe": 0.534,
+      "winner_out_of_sample_sharpe": 0.135,
+      "out_of_sample_rank_1_is_best": 3
+    },
+    {
+      "grid": "momentum",
+      "n_configs": 28,
+      "direction": "train Y01-Y06, rank on Y07-Y12",
+      "winner": "mom200_skip0",
+      "winner_in_sample_sharpe": 1.219,
+      "winner_out_of_sample_sharpe": 0.26,
+      "out_of_sample_rank_1_is_best": 8
+    },
+    {
+      "grid": "momentum",
+      "n_configs": 28,
+      "direction": "train Y07-Y12, rank on Y01-Y06",
+      "winner": "mom120_skip10",
+      "winner_in_sample_sharpe": 0.45,
+      "winner_out_of_sample_sharpe": 0.668,
+      "out_of_sample_rank_1_is_best": 12
+    }
+  ],
+  "course1_rank_corr_is_vs_oos": {
+    "breakout": 0.98,
+    "ma": 0.55,
+    "source": "parameter_mining.json, ma_timing_grid.json"
+  }
+}

@@ -1,0 +1,9 @@
+panel,signal,ic_mean,ic_se,months
+recruiting,clean,0.141881,0.00513957,81
+recruiting,naive,0.0998782,0.00578392,81
+recruiting,per_panel,0.106899,0.0053907,81
+recruiting,demeaned,0.0998782,0.00578392,81
+stable,clean,0.141881,0.00513957,81
+stable,naive,0.127257,0.00554004,81
+stable,per_panel,0.106899,0.0053907,81
+stable,demeaned,0.127257,0.00554004,81

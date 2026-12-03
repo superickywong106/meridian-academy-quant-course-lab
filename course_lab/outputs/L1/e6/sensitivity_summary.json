@@ -1,0 +1,279 @@
+{
+  "buy_and_hold": {
+    "in_sample_sharpe": 0.33,
+    "out_of_sample_sharpe": 0.73
+  },
+  "grid": {
+    "n_combos": 50,
+    "fast": [
+      5,
+      10,
+      15,
+      20,
+      30,
+      40,
+      50
+    ],
+    "slow": [
+      20,
+      40,
+      60,
+      80,
+      100,
+      150,
+      200,
+      250
+    ],
+    "mean_is_sharpe": 0.34,
+    "mean_oos_sharpe": 0.51,
+    "share_beating_buy_and_hold_in_sample_pct": 52.0,
+    "share_beating_buy_and_hold_out_of_sample_pct": 20.0,
+    "rank_corr_in_sample_vs_out_of_sample": 0.55
+  },
+  "trial_counter": {
+    "shuffles": 4000,
+    "seed": 6,
+    "best_of_1": {
+      "expected_best_is": 0.34,
+      "chance_beats_buy_hold_is_pct": 52.0
+    },
+    "best_of_5": {
+      "expected_best_is": 0.64,
+      "chance_beats_buy_hold_is_pct": 98.0
+    },
+    "best_of_10": {
+      "expected_best_is": 0.73
+    },
+    "best_of_50": {
+      "expected_best_is": 0.83,
+      "expected_oos_of_winner": 0.73
+    },
+    "single_try_expected_oos": 0.51,
+    "for_loop_order_best_so_far": {
+      "1": 0.34,
+      "10": 0.35,
+      "20": 0.68,
+      "30": 0.71,
+      "43": 0.83,
+      "50": 0.83
+    }
+  },
+  "in_sample_winner": {
+    "fast": 40,
+    "slow": 200,
+    "is_sharpe": 0.83,
+    "oos_sharpe": 0.73,
+    "buy_and_hold_is": 0.33,
+    "buy_and_hold_oos": 0.73,
+    "invested_share_during_crash_window_pct": 0.0,
+    "in_sample_excess_vs_market_arithmetic_pct_points": 33.2,
+    "of_which_the_45_day_crash_window": 11.5,
+    "of_which_year_4_all_of_it": 27.0,
+    "year_5_outside_the_crash_window": -2.2,
+    "crash_window_plus_year_4_share_of_in_sample_excess_pct": 116.0,
+    "out_of_sample_excess_vs_market_arithmetic_pct_points": -7.9,
+    "market_return_year_4_pct": -27.8,
+    "rule_return_year_4_pct": -4.7,
+    "market_return_year_8_pct": -23.2,
+    "rule_return_year_8_pct": -21.2,
+    "invested_share_year_4_pct": 42.0,
+    "invested_share_year_8_pct": 65.0,
+    "market_excl_crash_window_is_sharpe": 0.47
+  },
+  "yearly": [
+    {
+      "year": "Y01",
+      "window": "in-sample",
+      "rule_return_pct": -4.9,
+      "market_return_pct": -5.0,
+      "invested_share_pct": 58.0,
+      "rule_minus_market_pct_points": 0.2
+    },
+    {
+      "year": "Y02",
+      "window": "in-sample",
+      "rule_return_pct": 30.7,
+      "market_return_pct": 33.6,
+      "invested_share_pct": 98.0,
+      "rule_minus_market_pct_points": -2.9
+    },
+    {
+      "year": "Y03",
+      "window": "in-sample",
+      "rule_return_pct": 11.2,
+      "market_return_pct": 11.2,
+      "invested_share_pct": 100.0,
+      "rule_minus_market_pct_points": 0.0
+    },
+    {
+      "year": "Y04",
+      "window": "in-sample",
+      "rule_return_pct": -4.7,
+      "market_return_pct": -27.8,
+      "invested_share_pct": 42.0,
+      "rule_minus_market_pct_points": 23.0
+    },
+    {
+      "year": "Y05",
+      "window": "in-sample",
+      "rule_return_pct": 0.0,
+      "market_return_pct": -11.1,
+      "invested_share_pct": 0.0,
+      "rule_minus_market_pct_points": 11.1
+    },
+    {
+      "year": "Y06",
+      "window": "in-sample",
+      "rule_return_pct": 46.2,
+      "market_return_pct": 45.0,
+      "invested_share_pct": 64.0,
+      "rule_minus_market_pct_points": 1.2
+    },
+    {
+      "year": "Y07",
+      "window": "out-of-sample",
+      "rule_return_pct": 17.0,
+      "market_return_pct": 17.0,
+      "invested_share_pct": 100.0,
+      "rule_minus_market_pct_points": 0.0
+    },
+    {
+      "year": "Y08",
+      "window": "out-of-sample",
+      "rule_return_pct": -21.2,
+      "market_return_pct": -23.2,
+      "invested_share_pct": 65.0,
+      "rule_minus_market_pct_points": 2.1
+    },
+    {
+      "year": "Y09",
+      "window": "out-of-sample",
+      "rule_return_pct": 14.1,
+      "market_return_pct": 21.1,
+      "invested_share_pct": 57.0,
+      "rule_minus_market_pct_points": -7.0
+    },
+    {
+      "year": "Y10",
+      "window": "out-of-sample",
+      "rule_return_pct": 8.5,
+      "market_return_pct": 12.0,
+      "invested_share_pct": 94.0,
+      "rule_minus_market_pct_points": -3.4
+    },
+    {
+      "year": "Y11",
+      "window": "out-of-sample",
+      "rule_return_pct": 37.7,
+      "market_return_pct": 37.7,
+      "invested_share_pct": 100.0,
+      "rule_minus_market_pct_points": 0.0
+    },
+    {
+      "year": "Y12",
+      "window": "out-of-sample",
+      "rule_return_pct": 7.7,
+      "market_return_pct": 7.7,
+      "invested_share_pct": 100.0,
+      "rule_minus_market_pct_points": 0.0
+    }
+  ],
+  "spike": {
+    "fast": 20,
+    "slow": 60,
+    "is": 0.49,
+    "oos": 0.33,
+    "neighbour_mean": 0.11,
+    "neighbour_min": -0.17,
+    "neighbour_max": 0.34,
+    "n_neighbours": 8,
+    "spike_score": 0.38,
+    "smooth_3x3": 0.15
+  },
+  "max_cell": {
+    "fast": 40,
+    "slow": 200,
+    "is": 0.83,
+    "oos": 0.73,
+    "neighbour_mean": 0.6,
+    "neighbour_min": 0.45,
+    "neighbour_max": 0.78,
+    "n_neighbours": 8,
+    "spike_score": 0.23,
+    "smooth_3x3": 0.62
+  },
+  "plateau_pick": {
+    "fast": 30,
+    "slow": 250,
+    "is": 0.56,
+    "oos": 0.66,
+    "neighbour_mean": 0.73,
+    "neighbour_min": 0.63,
+    "neighbour_max": 0.83,
+    "n_neighbours": 5,
+    "spike_score": -0.17,
+    "smooth_3x3": 0.7
+  },
+  "out_of_sample_best_cell": {
+    "fast": 15,
+    "slow": 20,
+    "is": 0.34,
+    "oos": 0.9,
+    "neighbour_mean": 0.16,
+    "neighbour_min": 0.04,
+    "neighbour_max": 0.26,
+    "n_neighbours": 4,
+    "spike_score": 0.18,
+    "smooth_3x3": 0.2
+  },
+  "breakout_grid": {
+    "n_combos": 60,
+    "rank_corr_in_sample_vs_out_of_sample": 0.98,
+    "best_in_sample": {
+      "lookback": 120,
+      "hold": 20,
+      "is_sharpe": 0.17,
+      "oos_sharpe": 0.36
+    },
+    "in_sample_range": [
+      -2.78,
+      0.17
+    ],
+    "out_of_sample_range": [
+      -2.87,
+      0.53
+    ],
+    "mean_sharpe_by_holding_days_in_sample": {
+      "1": -2.35,
+      "2": -1.41,
+      "5": -0.53,
+      "10": -0.09,
+      "20": 0.09
+    },
+    "mean_sharpe_by_holding_days_out_of_sample": {
+      "1": -2.51,
+      "2": -1.28,
+      "5": -0.35,
+      "10": 0.24,
+      "20": 0.38
+    },
+    "spread_across_lookbacks_at_hold_20_in_sample": [
+      0.02,
+      0.17
+    ],
+    "cells_at_or_above_buy_and_hold_in_sample": 0,
+    "cells_at_or_above_buy_and_hold_out_of_sample": 0,
+    "reading": "The surface is smooth and its slope is the cost of trading (more holding days = less turnover = less spread paid). A smooth surface made of one cost curve is stable, not an edge."
+  },
+  "module_trial_tally_through_E6_5": {
+    "E6.1_trend_windows": 5,
+    "E6.2_dip_exit_rules": 3,
+    "E6.2_reversal_fix_ladder": 10,
+    "E6.3_ranking_book": 1,
+    "E6.4_baselines": 0,
+    "E6.5_moving_average_grid": 50,
+    "E6.5_breakout_grid": 60,
+    "total": 129,
+    "caveat": "Counts what these scripts evaluate. The authors' own exploratory runs are not in it, which is why a real N must come from a log, not from memory."
+  }
+}

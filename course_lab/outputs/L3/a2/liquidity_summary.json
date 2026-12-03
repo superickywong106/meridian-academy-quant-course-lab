@@ -1,0 +1,19 @@
+{
+  "book": "live momentum book, index 3255, gross 2.0",
+  "book_daily_sigma_calm_years": 0.005739296421609674,
+  "exit_50m_calm_days_to_100": 204.8,
+  "exit_50m_calm_share_1d": 0.667,
+  "exit_50m_calm_share_5d": 0.927,
+  "exit_50m_stressed_days_to_100": 819.3,
+  "exit_50m_stressed_share_1d": 0.292,
+  "exit_50m_stressed_share_5d": 0.781,
+  "implied_phi_range": [
+    0.037,
+    0.166
+  ],
+  "label": "SIMULATED; synthetic dollars; square-root law with Y = 0.5 (I7.3); outside ~0.1%-10% of volume the law is an extrapolation",
+  "pooled_days_all_names_at_100pct_of_volume": 0.035,
+  "pooled_days_all_names_at_20pct_of_volume": 0.1751,
+  "position_cap_R3_example": 0.05,
+  "spiral_R3_reproduced_exactly": true
+}

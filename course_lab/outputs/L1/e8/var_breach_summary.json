@@ -1,0 +1,64 @@
+{
+  "days": 3024,
+  "normal_var99_pct": -2.52,
+  "breaches": 40,
+  "expected_breaches": 30.24,
+  "breach_test_normal_var": {
+    "breaches": 40,
+    "expected": 30.24,
+    "lr": 2.89,
+    "p_value": 0.0892
+  },
+  "breach_test_ewma_var": {
+    "breaches": 52,
+    "expected": 30.24,
+    "lr": 13.01,
+    "p_value": 0.0003
+  },
+  "breach_test_historical_504d_var": {
+    "breaches": 37,
+    "expected": 30.24,
+    "lr": 1.42,
+    "p_value": 0.2326
+  },
+  "expected_shortfall_pct": -3.78,
+  "expected_shortfall_over_var": 1.5,
+  "worst_day_pct": -10.83,
+  "worst_day_over_var": 4.3,
+  "worst_day_in_sigmas": -9.9,
+  "days_beyond_4_sigma": 7,
+  "normal_expected_days_beyond_4_sigma": 0.096,
+  "ten_day": {
+    "sqrt10_scaled_var_pct": -7.96,
+    "worst_10_day_loss_pct": -15.64,
+    "worst_over_scaled_var": 1.96
+  },
+  "breaches_inside_the_45_day_synthetic_crash": 3,
+  "worst_day_inside_the_synthetic_crash": false,
+  "named_stress_table": [
+    {
+      "name": "Worst day repeats",
+      "when": "evaluation day 263 (full-sample index 514)",
+      "loss_pct": -10.83,
+      "multiple_of_1_day_var": 4.3
+    },
+    {
+      "name": "Worst 10 trading days in the sample",
+      "when": "the 10 days ending at full-sample index 1346",
+      "loss_pct": -15.64,
+      "multiple_of_1_day_var": 6.2
+    },
+    {
+      "name": "Replay of the synthetic crash window",
+      "when": "the 45 days from full-sample index 1335 (Y05)",
+      "loss_pct": -12.32,
+      "multiple_of_1_day_var": 4.9
+    },
+    {
+      "name": "Market peak-to-trough",
+      "when": "Y01-Y12",
+      "loss_pct": -46.85,
+      "multiple_of_1_day_var": 18.6
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+embargo_days,mean_cv_sharpe,sd_across_markets
+0,0.0814,0.2630
+10,0.0930,0.2741
+21,0.0903,0.2778
+63,0.0811,0.2914

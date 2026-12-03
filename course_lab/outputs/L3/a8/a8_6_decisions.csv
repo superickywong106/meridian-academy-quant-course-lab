@@ -1,0 +1,6 @@
+bet,name,net_sharpe,t_stat,dsr_at_sprint_N,dsr_at_lineage_N,n_sprint,n_lineage,net_sharpe_2x,lag_retention,review_fatal,fails,verdict
+B0,momentum_120_5 baseline,0.54,1.88037,0,0,5,319,-0.23,1.05303,False,t>=3;DSR>=0.95 (lineage N);2x costs > 0,HOLD
+B1,skip 5 -> 10,0.57,1.95785,0,0,5,319,-0.24,0.861314,False,t>=3;DSR>=0.95 (lineage N);2x costs > 0,HOLD
+B2,window 120 -> 160,0.51,1.7623,0,0,5,319,-0.19,1.00826,False,t>=3;DSR>=0.95 (lineage N);2x costs > 0,HOLD
+B3,reversal 5d (new idea),-8.37,-28.9901,0,0,5,319,-17.21,0.772727,False,t>=3;DSR>=0.95 (lineage N);2x costs > 0,KILL
+B4,momentum 120/5 filled same bar,0.62,2.15377,0,0,5,319,-0.15,1.05303,True,t>=3;DSR>=0.95 (lineage N);2x costs > 0,KILL
