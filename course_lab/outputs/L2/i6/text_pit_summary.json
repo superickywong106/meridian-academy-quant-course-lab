@@ -1,0 +1,107 @@
+{
+  "setup": {
+    "seed": 62,
+    "hold_days": 5,
+    "a_react": 0.25,
+    "b_drift": 0.04,
+    "snapshot_minute": 1200,
+    "label": "SIMULATED text layer on the Ground-Truth Market"
+  },
+  "corpus": {
+    "n_filings": 24637,
+    "n_with_change_score": 21334,
+    "n_stocks": 762,
+    "filings_per_day": 7.5,
+    "share_accepted_same_day_pct": 65.1,
+    "share_accepted_1_day_later_pct": 21.7,
+    "share_accepted_2plus_days_later_pct": 13.2,
+    "share_before_open_pct": 20.1,
+    "share_in_session_pct": 40.2,
+    "share_after_close_pct": 39.7,
+    "share_after_2000_pct": 12.7,
+    "mean_text_change": 0.0177,
+    "words_per_filing": 400
+  },
+  "signal_quality": {
+    "ic_score_vs_tradable_drift": 0.0404,
+    "ic_score_vs_untradable_reaction": 0.1731,
+    "corr_c_true_vs_measured_change": 0.857
+  },
+  "ladder": [
+    {
+      "join": "A",
+      "description": "printed date, treated as pre-open",
+      "gross_sharpe": 1.25,
+      "se": 0.38,
+      "gross_cagr_pct": 27.8,
+      "t_stat": 4.32,
+      "turnover_x_per_year": 248.2
+    },
+    {
+      "join": "B",
+      "description": "acceptance date, time of day ignored",
+      "gross_sharpe": 1.27,
+      "se": 0.39,
+      "gross_cagr_pct": 26.4,
+      "t_stat": 4.4,
+      "turnover_x_per_year": 251.7
+    },
+    {
+      "join": "C",
+      "description": "acceptance timestamp, 20:00 decision run",
+      "gross_sharpe": 0.68,
+      "se": 0.32,
+      "gross_cagr_pct": 11.6,
+      "t_stat": 2.34,
+      "turnover_x_per_year": 252.1
+    },
+    {
+      "join": "A+1d",
+      "description": "A with 1 more day(s) of delay (the lag test)",
+      "gross_sharpe": 0.93,
+      "se": 0.35,
+      "gross_cagr_pct": 19.1,
+      "t_stat": 3.21,
+      "turnover_x_per_year": NaN
+    },
+    {
+      "join": "A+2d",
+      "description": "A with 2 more day(s) of delay (the lag test)",
+      "gross_sharpe": 0.5,
+      "se": 0.31,
+      "gross_cagr_pct": 8.8,
+      "t_stat": 1.74,
+      "turnover_x_per_year": NaN
+    },
+    {
+      "join": "C+1d",
+      "description": "C with 1 more day(s) of delay (the lag test)",
+      "gross_sharpe": 0.63,
+      "se": 0.32,
+      "gross_cagr_pct": 10.7,
+      "t_stat": 2.17,
+      "turnover_x_per_year": NaN
+    },
+    {
+      "join": "C+2d",
+      "description": "C with 2 more day(s) of delay (the lag test)",
+      "gross_sharpe": 0.61,
+      "se": 0.31,
+      "gross_cagr_pct": 10.6,
+      "t_stat": 2.12,
+      "turnover_x_per_year": NaN
+    }
+  ],
+  "inflation_A_minus_C_sharpe": 0.57,
+  "C_net_sharpe_1x_costs": -1.95,
+  "mean_days_early_under_A": 1.71,
+  "share_early_under_A_pct": 100.0,
+  "amendments": {
+    "share_amended_pct": 8.2,
+    "mean_days_until_amendment": 27.7,
+    "rows_that_would_see_a_text_that_did_not_exist_yet": 2010,
+    "of_filings": 24637,
+    "note": "In this simulation an amendment carries no extra information, so overwriting costs nothing in Sharpe; real restatements do carry information, which is why the bug is dangerous"
+  },
+  "truncation_test_known_at_rows_passed": true
+}

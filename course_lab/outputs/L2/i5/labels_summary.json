@@ -1,0 +1,102 @@
+{
+  "parity_with_e9": {
+    "rows_e9_label": 306905,
+    "rule_momentum_ic": 0.0048,
+    "rule_momentum_ic_t": 1.62,
+    "weeks": 502,
+    "matches_e9_setup_json": true
+  },
+  "paired_game_net_sharpe": {
+    "tb_vs_sg1": {
+      "diff_sharpe": 0.51,
+      "lo": -0.12,
+      "hi": 1.2,
+      "p_below_zero": 0.06
+    },
+    "tb_vs_sg20": {
+      "diff_sharpe": -0.11,
+      "lo": -0.79,
+      "hi": 0.57,
+      "p_below_zero": 0.625
+    },
+    "sg20_vs_sg1": {
+      "diff_sharpe": 0.53,
+      "lo": -0.09,
+      "hi": 1.18,
+      "p_below_zero": 0.045
+    },
+    "tb_vs_rule": {
+      "diff_sharpe": -0.87,
+      "lo": -1.5,
+      "hi": -0.24,
+      "p_below_zero": 0.996
+    }
+  },
+  "paired_meta": {
+    "mom_meta_blind_vs_primary": {
+      "diff_sharpe": -0.65,
+      "lo": -1.26,
+      "hi": -0.03,
+      "p_below_zero": 0.98
+    },
+    "mom_meta_aware_vs_primary": {
+      "diff_sharpe": -0.37,
+      "lo": -1.04,
+      "hi": 0.27,
+      "p_below_zero": 0.879
+    },
+    "coin_meta_aware_vs_coin": {
+      "diff_sharpe": 0.39,
+      "lo": -0.23,
+      "hi": 0.95,
+      "p_below_zero": 0.104
+    },
+    "coin_meta_blind_vs_coin": {
+      "diff_sharpe": 1.26,
+      "lo": 0.69,
+      "hi": 1.86,
+      "p_below_zero": 0.0
+    },
+    "mom5_vs_mom10": {
+      "diff_sharpe": -0.17,
+      "lo": -0.86,
+      "hi": 0.45,
+      "p_below_zero": 0.707
+    }
+  },
+  "n_trials": 24,
+  "registry_verify": "24 rows, chain intact",
+  "anchor": [
+    24,
+    "4baa678a8aac"
+  ],
+  "data_version": "d-b9b72efed345",
+  "game": {
+    "H": 20,
+    "c": 1.0,
+    "frac": 0.1,
+    "book": "BarrierBook",
+    "evaluation_from_day": 756
+  },
+  "barrier_label_share_pct": {
+    "c": 1.0,
+    "share_upper_pct": 29.0,
+    "share_lower_pct": 23.4,
+    "share_time_out_pct": 47.6,
+    "mean_days_to_touch": 11.1,
+    "label_positive_pct": 51.9,
+    "net_sharpe": -0.53,
+    "net_sharpe_2x": -1.64,
+    "turnover_x": 26.8
+  },
+  "label_rows": 305441,
+  "cite_examples": {
+    "rule_mom_120_5": "net Sharpe 0.43  N=1  run e56e258dc964 on d-b9b72efed345",
+    "sg1": "net Sharpe -0.91  N=3  run e56e258dc964 on d-b9b72efed345",
+    "sg5": "net Sharpe -0.91  N=5  run e56e258dc964 on d-b9b72efed345",
+    "sg20": "net Sharpe -0.49  N=7  run e56e258dc964 on d-b9b72efed345",
+    "up20": "net Sharpe -0.42  N=9  run e56e258dc964 on d-b9b72efed345",
+    "dm20": "net Sharpe -0.17  N=11  run e56e258dc964 on d-b9b72efed345",
+    "tb20c1.0": "net Sharpe -0.53  N=13  run e56e258dc964 on d-b9b72efed345"
+  }
+}

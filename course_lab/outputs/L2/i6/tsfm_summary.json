@@ -1,0 +1,131 @@
+{
+  "setup": {
+    "label": "baselines on the Ground-Truth Market; NO foundation model is run",
+    "n_stock_days_scored": 1442022,
+    "delisting_jump_days_excluded": 331,
+    "rows_from": 252,
+    "min_age_days": 255,
+    "target": "next-day close-to-close return",
+    "stocks_ever_in_panel": 500,
+    "years": 12
+  },
+  "stocks": [
+    {
+      "model": "zero",
+      "r2_vs_zero_pct": 0.0,
+      "r2_vs_hist_mean_pct": 0.0886,
+      "r2_vs_zero_by_year_min_pct": 0.0,
+      "r2_vs_zero_by_year_max_pct": 0.0,
+      "r2_vs_zero_by_year_sd_pct": 0.0,
+      "gross_sharpe": 0.0,
+      "net_sharpe": 0.0,
+      "turnover_x_per_year": 0.0,
+      "net_sharpe_weekly": 0.0
+    },
+    {
+      "model": "hist_mean",
+      "r2_vs_zero_pct": -0.0887,
+      "r2_vs_hist_mean_pct": 0.0,
+      "r2_vs_zero_by_year_min_pct": -0.243,
+      "r2_vs_zero_by_year_max_pct": 0.1631,
+      "r2_vs_zero_by_year_sd_pct": 0.1208,
+      "gross_sharpe": 0.5807,
+      "net_sharpe": 0.0095,
+      "turnover_x_per_year": 24.9788,
+      "net_sharpe_weekly": 0.3139
+    },
+    {
+      "model": "last_value",
+      "r2_vs_zero_pct": -100.8581,
+      "r2_vs_hist_mean_pct": -100.68,
+      "r2_vs_zero_by_year_min_pct": -105.0791,
+      "r2_vs_zero_by_year_max_pct": -92.9925,
+      "r2_vs_zero_by_year_sd_pct": 3.4084,
+      "gross_sharpe": -0.2683,
+      "net_sharpe": -19.8346,
+      "turnover_x_per_year": 884.3567,
+      "net_sharpe_weekly": -3.7137
+    },
+    {
+      "model": "ar1",
+      "r2_vs_zero_pct": -0.0211,
+      "r2_vs_hist_mean_pct": 0.0676,
+      "r2_vs_zero_by_year_min_pct": -0.1063,
+      "r2_vs_zero_by_year_max_pct": -0.0003,
+      "r2_vs_zero_by_year_sd_pct": 0.0294,
+      "gross_sharpe": -0.1201,
+      "net_sharpe": -19.7595,
+      "turnover_x_per_year": 884.0226,
+      "net_sharpe_weekly": -3.2535
+    },
+    {
+      "model": "rev5",
+      "r2_vs_zero_pct": -0.0196,
+      "r2_vs_hist_mean_pct": 0.0691,
+      "r2_vs_zero_by_year_min_pct": -0.0886,
+      "r2_vs_zero_by_year_max_pct": 0.0532,
+      "r2_vs_zero_by_year_sd_pct": 0.0465,
+      "gross_sharpe": 0.6335,
+      "net_sharpe": -8.2485,
+      "turnover_x_per_year": 411.6171,
+      "net_sharpe_weekly": -3.6451
+    },
+    {
+      "model": "mom125",
+      "r2_vs_zero_pct": -0.009,
+      "r2_vs_hist_mean_pct": 0.0796,
+      "r2_vs_zero_by_year_min_pct": -0.0531,
+      "r2_vs_zero_by_year_max_pct": 0.0198,
+      "r2_vs_zero_by_year_sd_pct": 0.0211,
+      "gross_sharpe": 1.3695,
+      "net_sharpe": -0.3961,
+      "turnover_x_per_year": 88.7502,
+      "net_sharpe_weekly": 0.6615
+    },
+    {
+      "model": "oracle",
+      "r2_vs_zero_pct": 0.0061,
+      "r2_vs_hist_mean_pct": 0.0948,
+      "r2_vs_zero_by_year_min_pct": -0.0015,
+      "r2_vs_zero_by_year_max_pct": 0.0169,
+      "r2_vs_zero_by_year_sd_pct": 0.0064,
+      "gross_sharpe": 1.1731,
+      "net_sharpe": -8.9411,
+      "turnover_x_per_year": 409.3752,
+      "net_sharpe_weekly": -3.7523
+    }
+  ],
+  "market": [
+    {
+      "model": "zero",
+      "r2_vs_zero_pct": 0.0,
+      "r2_vs_hist_mean_pct": -0.0002,
+      "n_days": 3023
+    },
+    {
+      "model": "hist_mean",
+      "r2_vs_zero_pct": 0.0002,
+      "r2_vs_hist_mean_pct": 0.0,
+      "n_days": 3023
+    },
+    {
+      "model": "last_value",
+      "r2_vs_zero_pct": -99.4914,
+      "r2_vs_hist_mean_pct": -99.4919,
+      "n_days": 3023
+    },
+    {
+      "model": "ar1",
+      "r2_vs_zero_pct": -0.1661,
+      "r2_vs_hist_mean_pct": -0.1663,
+      "n_days": 3023
+    }
+  ],
+  "ceiling": {
+    "oracle_r2_vs_zero_pct": 0.0061,
+    "sd_of_daily_return_pct": 2.3,
+    "reading": "even a forecaster that knows both planted effects explains this share of the variance of tomorrow's return; an R2 far above it is not credible on this market",
+    "r2_of_1_pct_is_x_times_the_ceiling": 164.0
+  },
+  "unit_note": "R2 values are in PERCENT"
+}

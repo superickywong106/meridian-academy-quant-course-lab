@@ -1,0 +1,44 @@
+---
+description: Timing and leakage rules for quant code. Apply whenever writing or reviewing signals, features, weights, returns, backtests or their tests.
+globs: **/*.py
+alwaysApply: false
+---
+
+<!--
+SCOPE: This Cursor rule is part of the course template for a standalone
+research project, not a restriction on installing the course-lab root.
+The documented lab-root install `python -m pip install -r requirements.txt`
+is allowed. See the lab-root README.md (the parent of course_lab/).
+-->
+
+
+# Quant timing rules (Cursor project rule)
+
+Cursor only loads project rules saved with the `.mdc` extension; a plain `.md` file in this folder is ignored.
+Cursor also reads the root `AGENTS.md`, which holds the full rulebook. This file adds only the timing core,
+scoped to Python files, so it is in context exactly when signal or backtest code is being written.
+Rules are context, not enforcement: the truncation test and the lag test in `tests/` are the verdict.
+After saving, open Cursor's rules settings and confirm this rule shows as attached to Python files (front-matter keys and glob syntax: check the current Cursor rules docs).
+
+## T+1
+- A signal computed with data through the close of day t earns returns only from day t+1. Default fill: the NEXT OPEN.
+- Lag the weights, not the returns: `w_held = w_decided.shift(1)`. Name the clock: `w_decided_t`, `w_held_t`, `ret_t`.
+- Stacked panel: `groupby("stock_id").shift(1)`. Never a bare `df.shift(1)`.
+
+## Never in a feature or signal
+- `rolling(..., center=True)`, `.bfill()`, two-sided `interpolate()`, `shift(-n)`.
+- Whole-sample mean, std, quantile, PCA or scaler fit. Fit on the train window only, inside a Pipeline.
+- Joins on `period_end` or on date-only keys. Join on `known_at` with `merge_asof(direction="backward")`.
+- `resample` without explicit `closed=` and `label=`. Label bars by the time they became known.
+
+## Every backtest
+- Costs on, `cost_model` argument with no default. Report gross and net.
+- Summary starts with: signal time, fill time, costs, universe as-of, trial count, and a `Not verified:` line.
+- Append one row to `reports/trials.csv` per run, including failed variants.
+
+## Every new signal ships with
+- a truncation test (weights for day t unchanged when the data after t is deleted),
+- a lag test (delay one more day and report the change),
+- a tiny-panel test with hand-computed expected values.
+
+Never edit anything in `tests/invariants/` to make a test pass. If you think a test is wrong, stop and say why.

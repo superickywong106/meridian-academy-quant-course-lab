@@ -1,0 +1,167 @@
+{
+  "as_of": "2026-11-04T00:00:00Z",
+  "budget": {
+    "bugs": 0.03,
+    "costs": 0.05,
+    "data": 0.03,
+    "fills": 0.02,
+    "latency": 0.02,
+    "model": 0.05
+  },
+  "categories": [
+    {
+      "break_days": NaN,
+      "budget_sharpe": 0.05,
+      "category": "model",
+      "d_cagr_pts": -1.200000000000001,
+      "d_sharpe": -0.10999999999999988,
+      "fill_rate": NaN,
+      "over_budget": true,
+      "over_sent_days": NaN,
+      "rank_by_impact": 3,
+      "sent_over_intended": NaN,
+      "slippage_vs_model_bps": NaN,
+      "what_if": "constant weights vs share counts"
+    },
+    {
+      "break_days": 0.0,
+      "budget_sharpe": 0.05,
+      "category": "costs",
+      "d_cagr_pts": -1.8666666666666671,
+      "d_sharpe": -0.20000000000000007,
+      "fill_rate": 0.8367472623925091,
+      "over_budget": true,
+      "over_sent_days": 0.0,
+      "rank_by_impact": 2,
+      "sent_over_intended": 1.0,
+      "slippage_vs_model_bps": 18.736965451041936,
+      "what_if": "costs_2x"
+    },
+    {
+      "break_days": 0.0,
+      "budget_sharpe": 0.02,
+      "category": "fills",
+      "d_cagr_pts": -0.06666666666666643,
+      "d_sharpe": -0.010000000000000009,
+      "fill_rate": 0.38991616273881413,
+      "over_budget": false,
+      "over_sent_days": 0.0,
+      "rank_by_impact": 4,
+      "sent_over_intended": 1.0,
+      "slippage_vs_model_bps": -0.07280895589118923,
+      "what_if": "fills_cap_2pct"
+    },
+    {
+      "break_days": 0.0,
+      "budget_sharpe": 0.02,
+      "category": "latency",
+      "d_cagr_pts": 0.033333333333333215,
+      "d_sharpe": 0.0,
+      "fill_rate": 0.7524755478276587,
+      "over_budget": false,
+      "over_sent_days": 0.0,
+      "rank_by_impact": 6,
+      "sent_over_intended": 1.0,
+      "slippage_vs_model_bps": -0.9588521824306516,
+      "what_if": "latency_hours_late"
+    },
+    {
+      "break_days": 0.0,
+      "budget_sharpe": 0.03,
+      "category": "data",
+      "d_cagr_pts": -2.0666666666666655,
+      "d_sharpe": -0.21333333333333349,
+      "fill_rate": 0.7702335536927251,
+      "over_budget": true,
+      "over_sent_days": 0.0,
+      "rank_by_impact": 1,
+      "sent_over_intended": 1.0,
+      "slippage_vs_model_bps": -0.7094170822223825,
+      "what_if": "data_3_days_stale"
+    },
+    {
+      "break_days": 0.0,
+      "budget_sharpe": 0.03,
+      "category": "bugs",
+      "d_cagr_pts": -0.06666666666666643,
+      "d_sharpe": -0.010000000000000009,
+      "fill_rate": 0.8280240594777406,
+      "over_budget": false,
+      "over_sent_days": 89.0,
+      "rank_by_impact": 4,
+      "sent_over_intended": 1.0211649190341872,
+      "slippage_vs_model_bps": -0.2876278764699052,
+      "what_if": "bugs_retry_new_id"
+    }
+  ],
+  "costs2x": {
+    "desk_sharpe": 0.91,
+    "share_count_sim_sharpe_1x": 1.12,
+    "share_count_sim_sharpe_2x": 0.92,
+    "vectorised_sharpe_2x": 1.07
+  },
+  "equity": 5000000.0,
+  "gap_after_fix_points_by_year_abs_max": 1.051651818495114,
+  "gap_points_by_year_max": 0.8257431111611258,
+  "gap_points_by_year_min": -5.119465720479899,
+  "gap_points_mean": -1.3433345746552803,
+  "ladder": [
+    {
+      "cagr_pct": 11.3,
+      "d_cagr_pct": NaN,
+      "d_sharpe": NaN,
+      "final_wealth": 3.599,
+      "max_dd_pct": -12.5,
+      "sharpe": 1.23,
+      "step": "1 vectorised factory: constant weights, free daily rebalance"
+    },
+    {
+      "cagr_pct": 10.1,
+      "d_cagr_pct": -1.200000000000001,
+      "d_sharpe": -0.10999999999999988,
+      "final_wealth": 3.157,
+      "max_dd_pct": -13.5,
+      "sharpe": 1.12,
+      "step": "2 share-count simulator: hold shares between rebalances (US$1bn, no rounding)"
+    },
+    {
+      "cagr_pct": 10.1,
+      "d_cagr_pct": 0.0,
+      "d_sharpe": 0.0,
+      "final_wealth": 3.157,
+      "max_dd_pct": -13.5,
+      "sharpe": 1.12,
+      "step": "3 + whole shares at US$5m"
+    },
+    {
+      "cagr_pct": 10.1,
+      "d_cagr_pct": 0.0,
+      "d_sharpe": 0.0,
+      "final_wealth": 3.157,
+      "max_dd_pct": -13.5,
+      "sharpe": 1.12,
+      "step": "4 desk, ideal fills at US$5m (the broker simulation with the frictions off)"
+    },
+    {
+      "cagr_pct": 9.966666666666667,
+      "d_cagr_pct": -0.13333333333333286,
+      "d_sharpe": -0.010000000000000009,
+      "final_wealth": 3.122,
+      "max_dd_pct": -13.9,
+      "sharpe": 1.11,
+      "step": "5 desk, realistic fills at US$5m (latency, partial fills, 10% cap, late job; 3 seeds)"
+    }
+  ],
+  "model_line_share_of_gap_pct": 91.66666666666666,
+  "parity_max_abs_daily_diff": 0.0,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "total_gap_sharpe": -0.11999999999999988,
+  "tracking_error_bps_yr_after_fix": 47.76733665290641,
+  "tracking_error_bps_yr_before_fix": 108.56063772160581,
+  "years": 12,
+  "years_negative": 9
+}

@@ -1,0 +1,20 @@
+signal,rebalance_every_days,leak,clean_version,leaky_version,gross_sharpe_clean,gross_sharpe_leaky,inflation,abs_distortion,net_sharpe_clean,net_sharpe_leaky
+mom_120_5,5,centred 21-day window,trailing price,centred 21-day mean of price,1.32000,3.58000,2.26000,2.26000,0.54000,3.20000
+mom_120_5,5,full-sample z-score,expanding z-score,full-sample z-score,1.17000,-0.66000,-1.83000,1.83000,0.20000,-1.61000
+mom_120_5,5,global full-sample scaler,no scaler,"panel-wide mean/std, future included",1.32000,1.32000,0.00000,0.00000,0.54000,0.54000
+mom_120_5,5,back-fill of vendor holes,forward-fill (3% holes),back-fill (3% holes),1.33000,1.31000,-0.02000,0.02000,0.55000,0.53000
+mom_120_5,5,same-bar fill,trade at next open,trade at the same close,1.32000,1.41000,0.09000,0.09000,0.54000,0.62000
+mom_125_0,5,centred 21-day window,trailing price,centred 21-day mean of price,1.31000,7.50000,6.19000,6.19000,0.54000,7.13000
+mom_125_0,5,full-sample z-score,expanding z-score,full-sample z-score,0.93000,-0.85000,-1.78000,1.78000,-0.02000,-1.78000
+mom_125_0,5,global full-sample scaler,no scaler,"panel-wide mean/std, future included",1.31000,1.31000,0.00000,0.00000,0.54000,0.54000
+mom_125_0,5,back-fill of vendor holes,forward-fill (3% holes),back-fill (3% holes),1.31000,1.37000,0.06000,0.06000,0.54000,0.60000
+mom_125_0,5,same-bar fill,trade at next open,trade at the same close,1.31000,4.23000,2.92000,2.92000,0.54000,3.66000
+rev_5,1,centred 21-day window,trailing price,centred 21-day mean of price,0.62000,-35.78000,-36.40000,36.40000,-8.33000,-37.48000
+rev_5,1,full-sample z-score,expanding z-score,full-sample z-score,0.66000,1.16000,0.50000,0.50000,-8.94000,-8.60000
+rev_5,1,global full-sample scaler,no scaler,"panel-wide mean/std, future included",0.62000,0.62000,0.00000,0.00000,-8.33000,-8.33000
+rev_5,1,back-fill of vendor holes,forward-fill (3% holes),back-fill (3% holes),0.53000,-1.25000,-1.78000,1.78000,-8.47000,-10.10000
+rev_5,1,same-bar fill,trade at next open,trade at the same close,0.62000,-52.51000,-53.13000,53.13000,-8.33000,-56.89000
+own_history_value,5,full-sample z-score,expanding z-score,full-sample z-score,-1.26000,4.27000,5.53000,5.53000,-1.85000,3.75000
+own_history_value,5,full-sample z-score (vs rolling 252),rolling-252 z-score,full-sample z-score,-0.93000,4.27000,5.20000,5.20000,-2.06000,3.75000
+own_history_value,5,centred 21-day window,trailing price,centred 21-day mean of price,-1.26000,-7.05000,-5.79000,5.79000,-1.85000,-7.32000
+own_history_value,5,same-bar fill,trade at next open,trade at the same close,-1.26000,-4.10000,-2.84000,2.84000,-1.85000,-4.47000

@@ -1,0 +1,29 @@
+{
+  "name": "llm_news_tone",
+  "provider": "simulated (the course never calls a real model in a lab)",
+  "model_id": "sim-hosted-1",
+  "model_version_pinned": "SIMULATED; no real model",
+  "training_cutoff": "start of Y09",
+  "prompt_versions": {
+    "p1": "headline-tone-v1",
+    "p2": "headline-tone-v2",
+    "p3": "headline-tone-v3"
+  },
+  "prompt_aggregation": "mean of 3 paraphrased prompts; disagreement logged",
+  "entity_masking": "company name replaced by [COMPANY] before scoring",
+  "sample_start": "Y09",
+  "sample_end": "Y12",
+  "cost_per_signal": "598 tokens per item (3 passes); price per million tokens = the desk's own contract price, never typed here",
+  "items_scored_per_year": 2450.0,
+  "cache_key": "sha256(text) + model_id + prompt_version",
+  "data_policy": "headlines are synthetic; production text goes only to vendors on the approved list",
+  "third_party_components": [
+    "hosted LLM API",
+    "feed vendor",
+    "prompt store (git)",
+    "factory harness",
+    "trial registry"
+  ],
+  "owner": "research lead",
+  "policy": "policy-v1 (frozen 2026-10-26)"
+}

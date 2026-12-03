@@ -1,0 +1,8 @@
+eval_year,day_of_year,return_pct,sigma_multiple,multiple_of_ewma_vol,inside_crash_window
+Y02,11,-10.83,-9.9,-6.3,False
+Y05,83,-10.2,-9.3,-4.7,True
+Y06,64,-4.92,-4.5,-3.5,False
+Y08,47,-5.54,-5.1,-4.5,False
+Y08,184,-4.96,-4.5,-2.9,False
+Y08,226,-5.33,-4.9,-4.1,False
+Y10,184,-4.57,-4.2,-6.3,False

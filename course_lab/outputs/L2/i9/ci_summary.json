@@ -1,0 +1,53 @@
+{
+  "caught_by_any_gate": 6,
+  "caught_by_ban_list": 4,
+  "caught_by_behavioural_gates_only": 6,
+  "caught_by_each_pr": {
+    "PR1": [
+      "test_pairing_is_next_day",
+      "test_golden_headline"
+    ],
+    "PR2": [
+      "test_banned_patterns",
+      "test_truncation_3_days",
+      "test_truncation_24_days",
+      "test_golden_headline"
+    ],
+    "PR3": [
+      "test_banned_patterns",
+      "test_truncation_3_days",
+      "test_truncation_24_days",
+      "test_golden_headline"
+    ],
+    "PR4": [
+      "test_banned_patterns",
+      "test_truncation_3_days",
+      "test_truncation_24_days",
+      "test_golden_headline"
+    ],
+    "PR5": [
+      "test_banned_patterns",
+      "test_truncation_3_days",
+      "test_truncation_24_days",
+      "test_golden_headline"
+    ],
+    "PR6": [
+      "test_pairing_is_next_day",
+      "test_golden_headline"
+    ]
+  },
+  "caught_by_golden": 6,
+  "caught_by_pairing": 2,
+  "caught_by_truncation_24": 4,
+  "caught_by_truncation_3": 4,
+  "clean_all_gates_pass": true,
+  "clean_ruff_findings": 0,
+  "golden_gross_sharpe": 0.6662162426043913,
+  "prs": 6,
+  "ruff_flags_prs": 0,
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.0.5",
+    "python": "3.12.3"
+  }
+}

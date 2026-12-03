@@ -1,0 +1,45 @@
+{
+  "raw": {
+    "breakout_20_10": {
+      "breakout_20_10": 1.0,
+      "ma_cross_50_200": 0.98,
+      "ts_momentum_60": 0.99,
+      "market": 0.97
+    },
+    "ma_cross_50_200": {
+      "breakout_20_10": 0.98,
+      "ma_cross_50_200": 1.0,
+      "ts_momentum_60": 0.99,
+      "market": 0.97
+    },
+    "ts_momentum_60": {
+      "breakout_20_10": 0.99,
+      "ma_cross_50_200": 0.99,
+      "ts_momentum_60": 1.0,
+      "market": 0.97
+    },
+    "market": {
+      "breakout_20_10": 0.97,
+      "ma_cross_50_200": 0.97,
+      "ts_momentum_60": 0.97,
+      "market": 1.0
+    }
+  },
+  "after_removing_market_beta": {
+    "breakout_20_10": {
+      "breakout_20_10": 1.0,
+      "ma_cross_50_200": 0.69,
+      "ts_momentum_60": 0.79
+    },
+    "ma_cross_50_200": {
+      "breakout_20_10": 0.69,
+      "ma_cross_50_200": 1.0,
+      "ts_momentum_60": 0.8
+    },
+    "ts_momentum_60": {
+      "breakout_20_10": 0.79,
+      "ma_cross_50_200": 0.8,
+      "ts_momentum_60": 1.0
+    }
+  }
+}

@@ -1,0 +1,5 @@
+quit_at_pct,paths_that_quit_pct,median_loss_locked_in_pct,quitters_whose_strategy_made_a_new_high_pct,median_days_from_quit_to_new_high,median_final_hold_x,median_final_quit_return_x,median_final_quit_forever_x
+5,100,-5.2363,100,86,2.6143,1.62066,1.01957
+10,94.4,-10.2276,97.1398,206,2.57224,2.05697,1.19657
+15,47.8,-15.2258,86.6109,333,2.23907,1.88806,1.30917
+20,14.7,-20.1865,74.8299,410.5,1.98381,1.60769,1.25546

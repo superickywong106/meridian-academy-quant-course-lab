@@ -1,0 +1,7 @@
+k_sigma,days_down_actual,days_up_actual,normal_expects_one_side,actual_over_normal_down,days_down_after_scaling_by_ewma_vol
+1,317,345,479.7735,0.66,
+2,59,80,68.7964,0.86,79
+3,18,23,4.0821,4.41,20
+4,7,12,0.0958,73.09,8
+5,3,5,0.0009,3460.87,5
+6,2,3,0.0,670366.86,

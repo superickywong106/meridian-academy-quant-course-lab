@@ -1,0 +1,14 @@
+{
+  "python": "3.12.3",
+  "numpy": "2.5.4",
+  "pandas": "3.0.5",
+  "scikit_learn": "1.9.1",
+  "scipy": "1.18.1",
+  "lightgbm": "4.7.0",
+  "shap": "0.54.1",
+  "optuna": "5.0.0",
+  "seed": 3,
+  "market_seed": 3,
+  "clock": "2026-10-26T00:00:00Z",
+  "note": "I5_JOBS (LightGBM threads) was 4 for labels, selection, trades and the lab, and 2 for search and retrain; deterministic=True makes the models thread-independent"
+}

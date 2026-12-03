@@ -1,0 +1,4 @@
+strategy,net_sharpe,max_dd_pct,longest_underwater_days,worst_month_pct,months_down_pct,worst_month_over_monthly_vol
+momentum 120/5 (real GTM),0.5400,-16.0000,724,-5.2000,43.0000,-2.0000
+"value, B/P with filing lag (simulated, bleed world)",0.1700,-38.1000,2316,-4.9000,47.0000,-2.5000
+"carry, yield (simulated)",0.2400,-31.6000,2622,-5.9000,47.0000,-2.7000

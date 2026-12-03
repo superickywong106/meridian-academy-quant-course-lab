@@ -1,0 +1,13 @@
+model,Y,delta,scenario,break_even_aum_musd,dollar_max_aum_musd
+v1_assumed_Y0.5_d0.5,0.5,0.5,base,308.566,130.479
+v1_assumed_Y0.5_d0.5,0.5,0.5,costs_x2,58.6154,27.0151
+v1_assumed_Y0.5_d0.5,0.5,0.5,participation_x2,154.283,69.4973
+v1_assumed_Y0.5_d0.5,0.5,0.5,both_x2,29.3077,12.955
+v2_refit_fixed_d0.5,0.567508,0.5,base,239.522,105.767
+v2_refit_fixed_d0.5,0.567508,0.5,costs_x2,45.4997,19.716
+v2_refit_fixed_d0.5,0.567508,0.5,participation_x2,119.761,50.7202
+v2_refit_fixed_d0.5,0.567508,0.5,both_x2,22.7498,10.5014
+v2_refit_free,0.648245,0.540319,base,179.982,77.1904
+v2_refit_free,0.648245,0.540319,costs_x2,38.7007,17.751
+v2_refit_free,0.648245,0.540319,participation_x2,89.991,41.114
+v2_refit_free,0.648245,0.540319,both_x2,19.3503,8.51243

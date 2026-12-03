@@ -1,0 +1,17 @@
+{
+  "decay_start_day": 1764,
+  "fixed_clock": "2026-11-04T00:00:00Z",
+  "label": "Ground-Truth Market seed 3 + A5.1 SIMULATED EXTENSION (decaying planted momentum), SIMULATED",
+  "psi_threshold": {
+    "mom": 0.3005820991254903,
+    "rev": 0.32253526825012135,
+    "size": 0.0188884275643818,
+    "vol": 2.223893366868208
+  },
+  "registry_anchor": [
+    12,
+    "054fd502fdf6"
+  ],
+  "registry_verify": "12 rows, chain intact",
+  "trials_registered": 12
+}

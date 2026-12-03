@@ -1,0 +1,121 @@
+{
+  "feature_perturbation_gap": {
+    "raw": 0.0,
+    "sector": 0.0,
+    "beta_sector": 0.0
+  },
+  "ic_half_life_days_raw": 4.0,
+  "ic_half_life_days_beta_sector": 4.0,
+  "ou_half_life": {
+    "window_days": 60,
+    "n_series": 3600,
+    "real_residuals_q25_q50_q75": [
+      5.1,
+      8.9,
+      15.9
+    ],
+    "shuffled_residuals_q25_q50_q75": [
+      5.3,
+      8.8,
+      16.2
+    ],
+    "share_with_finite_half_life_real_pct": 96.3,
+    "share_with_finite_half_life_shuffled_pct": 95.6,
+    "share_under_10_days_real_pct": 53.9,
+    "share_under_10_days_shuffled_pct": 53.8
+  },
+  "mc_critical_values": {
+    "n_sim_pairs": 70800,
+    "crit_1pct": -3.9783674949775003,
+    "crit_5pct": -3.3757439457877143,
+    "crit_10pct": -3.0555851964166267
+  },
+  "pairs_formation": {
+    "formation_dates": 21,
+    "pairs_tested_total": 227820,
+    "passing_5pct_total": 8085,
+    "share_passing_pct": 3.55,
+    "expected_by_chance": 11391,
+    "true_cointegrated_pairs_planted": 0,
+    "chosen_pairs_retested_next_252d": 388,
+    "chosen_pairs_passing_again": 17,
+    "share_passing_again_pct": 4.4,
+    "first_formation": {
+      "d": 504,
+      "pairs_tested": 11438,
+      "pairs_passing_5pct": 361,
+      "expected_by_chance_5pct": 572.0,
+      "chosen_pairs_retested_next_252d": 20,
+      "chosen_pairs_passing_again": 2,
+      "chosen": 20
+    }
+  },
+  "pair_example": {
+    "formation_day": 504,
+    "formation_t_stat": -5.58,
+    "critical_5pct": -3.38,
+    "hedge_ratio": 0.69,
+    "formation_half_life_days": 3.7,
+    "z_sd_in_formation": 1.0,
+    "z_sd_after": 2.1,
+    "z_abs_max_after": 6.7,
+    "days_abs_z_over_2_after": 122,
+    "z_at_day_756": 0.42
+  },
+  "pairs_trading": [
+    {
+      "strategy": "pairs_z2",
+      "trial": 10,
+      "gross_sharpe": -0.19,
+      "net_sharpe": -1.0,
+      "net_sharpe_2x": -1.79,
+      "turnover_x": 9.0,
+      "cost_drag_pct": 1.68,
+      "max_dd_pct": -25.0,
+      "market_sharpe": 0.5
+    },
+    {
+      "strategy": "pairs_z1.5",
+      "trial": 11,
+      "gross_sharpe": -0.08,
+      "net_sharpe": -1.04,
+      "net_sharpe_2x": -1.98,
+      "turnover_x": 12.0,
+      "cost_drag_pct": 2.27,
+      "max_dd_pct": -28.4,
+      "market_sharpe": 0.5
+    },
+    {
+      "strategy": "pairs_z2.5",
+      "trial": 12,
+      "gross_sharpe": -0.61,
+      "net_sharpe": -1.32,
+      "net_sharpe_2x": -2.01,
+      "turnover_x": 6.5,
+      "cost_drag_pct": 1.23,
+      "max_dd_pct": -25.3,
+      "market_sharpe": 0.5
+    },
+    {
+      "strategy": "bug_pairs_hindsight_z2",
+      "trial": 13,
+      "gross_sharpe": 7.05,
+      "net_sharpe": 6.55,
+      "net_sharpe_2x": 6.01,
+      "turnover_x": 5.5,
+      "cost_drag_pct": 0.97,
+      "max_dd_pct": -0.4,
+      "market_sharpe": 0.5
+    }
+  ],
+  "finalist_truncation_gap": 0.0,
+  "finalist": "rev_beta_sector_5d_every2_largecap",
+  "trial_counter": {
+    "registry_rows": 13,
+    "verify": "13 rows, chain intact",
+    "anchor": [
+      13,
+      "037cfa48e342"
+    ]
+  }
+}

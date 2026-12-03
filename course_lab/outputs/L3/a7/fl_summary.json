@@ -1,0 +1,323 @@
+{
+  "breadth_mean": {
+    "avg_corr_market_removed": -0.0018836544532351569,
+    "avg_corr_raw": 0.24848203069305372,
+    "names": 477.6666666666667,
+    "pr_market_and_sector_removed": 155.41350531189983,
+    "pr_market_removed": 126.53834574626507,
+    "pr_raw": 14.41131159149785
+  },
+  "fixed_clock": "2026-11-04T00:00:00Z",
+  "ic": [
+    {
+      "horizon_days": 1,
+      "ic_mean": 0.00139,
+      "ic_se": 0.00084,
+      "ic_std": 0.04614,
+      "law_ir": 0.48819,
+      "law_ir_hi": 0.78272,
+      "law_ir_lo": 0.19367,
+      "n_periods": 3023,
+      "names": 488.78208,
+      "signal": "planted",
+      "t_stat": 1.65759
+    },
+    {
+      "horizon_days": 5,
+      "ic_mean": 0.00285,
+      "ic_se": 0.0019,
+      "ic_std": 0.04662,
+      "law_ir": 0.44703,
+      "law_ir_hi": 0.74476,
+      "law_ir_lo": 0.1493,
+      "n_periods": 604,
+      "names": 488.78208,
+      "signal": "planted",
+      "t_stat": 1.50146
+    },
+    {
+      "horizon_days": 21,
+      "ic_mean": 0.0054,
+      "ic_se": 0.0037,
+      "ic_std": 0.04429,
+      "law_ir": 0.41345,
+      "law_ir_hi": 0.69709,
+      "law_ir_lo": 0.12981,
+      "n_periods": 143,
+      "names": 488.78208,
+      "signal": "planted",
+      "t_stat": 1.45767
+    },
+    {
+      "horizon_days": 1,
+      "ic_mean": 0.00306,
+      "ic_se": 0.00118,
+      "ic_std": 0.06487,
+      "law_ir": 1.07337,
+      "law_ir_hi": 1.48732,
+      "law_ir_lo": 0.65941,
+      "n_periods": 3023,
+      "names": 488.5086,
+      "signal": "tradable",
+      "t_stat": 2.59293
+    },
+    {
+      "horizon_days": 5,
+      "ic_mean": 0.00622,
+      "ic_se": 0.00268,
+      "ic_std": 0.06595,
+      "law_ir": 0.9754,
+      "law_ir_hi": 1.39649,
+      "law_ir_lo": 0.55432,
+      "n_periods": 604,
+      "names": 488.5086,
+      "signal": "tradable",
+      "t_stat": 2.3164
+    },
+    {
+      "horizon_days": 21,
+      "ic_mean": 0.01199,
+      "ic_se": 0.00502,
+      "ic_std": 0.05999,
+      "law_ir": 0.91793,
+      "law_ir_hi": 1.30203,
+      "law_ir_lo": 0.53383,
+      "n_periods": 143,
+      "names": 488.5086,
+      "signal": "tradable",
+      "t_stat": 2.38984
+    }
+  ],
+  "live": {
+    "buffered_book_ir_close_to_close": 1.249059891835372,
+    "gross_sharpe": 1.3921679675147458,
+    "net_sharpe": 1.2312258687222764,
+    "reference_ir_close_to_close_tradable": 1.0288297747835167,
+    "turnover_x": 7.5385616010203025
+  },
+  "n_seeds": 20,
+  "ref_ir_mean": 1.009069332325574,
+  "ref_ir_se": 0.08424083469263412,
+  "ref_turnover_x": 6.73956863463935,
+  "risk": [
+    {
+      "ic1_mean": 0.0019146569782868502,
+      "ir_unc_daily_mean": 1.1563603467732846,
+      "ir_unc_daily_se": 0.09162523023452064,
+      "kappa_ic_mean": 0.9957435841834483,
+      "kappa_ic_se": 0.0032898428663455754,
+      "signal": "planted",
+      "vol_ratio_mean": 1.1546552069967244,
+      "vol_ratio_se": 0.006827840135048205
+    },
+    {
+      "ic1_mean": 0.0026631687042041633,
+      "ir_unc_daily_mean": 1.0290210008924365,
+      "ir_unc_daily_se": 0.08745737164018993,
+      "kappa_ic_mean": 1.3677537005475573,
+      "kappa_ic_se": 0.013959925161674588,
+      "signal": "tradable",
+      "vol_ratio_mean": 1.5948724296554142,
+      "vol_ratio_se": 0.024414227361238498
+    }
+  ],
+  "seed": 3,
+  "subset_sweep": [
+    {
+      "ir_mean": 0.2974924987305586,
+      "ir_over_full": 0.249607632170804,
+      "ir_se_across_draws": 0.0417061676852307,
+      "names": 10,
+      "sqrt_law": 0.14307504595995318
+    },
+    {
+      "ir_mean": 0.19351870501659615,
+      "ir_over_full": 0.1623696259437518,
+      "ir_se_across_draws": 0.0655368260604685,
+      "names": 25,
+      "sqrt_law": 0.22622151078336206
+    },
+    {
+      "ir_mean": 0.6967768521819995,
+      "ir_over_full": 0.5846225399521643,
+      "ir_se_across_draws": 0.08970005999957566,
+      "names": 50,
+      "sqrt_law": 0.31992552865036195
+    },
+    {
+      "ir_mean": 0.6329512308628995,
+      "ir_over_full": 0.5310703923273595,
+      "ir_se_across_draws": 0.13342984072478414,
+      "names": 100,
+      "sqrt_law": 0.4524430215667241
+    },
+    {
+      "ir_mean": 0.8609730306288919,
+      "ir_over_full": 0.7223894399194261,
+      "ir_se_across_draws": 0.05832324686813261,
+      "names": 200,
+      "sqrt_law": 0.6398510573007239
+    },
+    {
+      "ir_mean": 1.1618855901926364,
+      "ir_over_full": 0.9748666344828766,
+      "ir_se_across_draws": 0.023223931761065443,
+      "names": 400,
+      "sqrt_law": 0.9048860431334482
+    },
+    {
+      "ir_mean": 1.1918405544866812,
+      "ir_over_full": 1.0,
+      "ir_se_across_draws": 0.0,
+      "names": 488,
+      "sqrt_law": 1.0
+    }
+  ],
+  "tc_aum": [
+    {
+      "aum_over_median_adv": 1,
+      "ir_mean": 1.0018981684091122,
+      "ir_ratio_se": 0.0023247524754989543,
+      "ir_ratio_to_optimum": 0.9928932892054755,
+      "tc_mean": 0.9014287232740543,
+      "tc_rel": 0.9994136589650894
+    },
+    {
+      "aum_over_median_adv": 3,
+      "ir_mean": 0.9718287987709093,
+      "ir_ratio_se": 0.007207564803354677,
+      "ir_ratio_to_optimum": 0.9630941776133088,
+      "tc_mean": 0.8977221441256897,
+      "tc_rel": 0.9953041761704253
+    },
+    {
+      "aum_over_median_adv": 10,
+      "ir_mean": 0.9002577867971538,
+      "ir_ratio_se": 0.018779966703801356,
+      "ir_ratio_to_optimum": 0.8921664329272151,
+      "tc_mean": 0.8737976696610144,
+      "tc_rel": 0.9687791210593416
+    },
+    {
+      "aum_over_median_adv": 30,
+      "ir_mean": 0.7358419261264235,
+      "ir_ratio_se": 0.029618796948451705,
+      "ir_ratio_to_optimum": 0.7292283122216678,
+      "tc_mean": 0.784826804046204,
+      "tc_rel": 0.8701371585285386
+    },
+    {
+      "aum_over_median_adv": 100,
+      "ir_mean": 0.4272998480847545,
+      "ir_ratio_se": 0.045371819453822446,
+      "ir_ratio_to_optimum": 0.42345935447266886,
+      "tc_mean": 0.4644278613000374,
+      "tc_rel": 0.5149109809828945
+    }
+  ],
+  "tc_table": [
+    {
+      "book": "ref",
+      "ir_mean": 1.009069332325574,
+      "ir_ratio_se": 0.0,
+      "ir_ratio_to_optimum": 1.0,
+      "label": "Unconstrained optimum (alpha / variance), dollar-neutral",
+      "tc_mean": 0.9019575780137924,
+      "tc_rel": 1.0
+    },
+    {
+      "book": "decile",
+      "ir_mean": 0.9951761541276202,
+      "ir_ratio_se": 0.05984117052132645,
+      "ir_ratio_to_optimum": 0.9862316911703831,
+      "label": "Decile long-short, equal weight",
+      "tc_mean": 0.6091685674799423,
+      "tc_rel": 0.6753849430717097
+    },
+    {
+      "book": "decile_buffer",
+      "ir_mean": 0.9176990938884542,
+      "ir_ratio_se": 0.0557776110826016,
+      "ir_ratio_to_optimum": 0.9094509807105708,
+      "label": "Decile long-short with exit buffer 1.0 (desk rule)",
+      "tc_mean": 0.5135989040190088,
+      "tc_rel": 0.5694268960520391
+    },
+    {
+      "book": "turncap50",
+      "ir_mean": 1.0212893726751204,
+      "ir_ratio_se": 0.007577830868573647,
+      "ir_ratio_to_optimum": 1.012110208841035,
+      "label": "Unconstrained, turnover cap 50% of gross per rebalance",
+      "tc_mean": 0.8969453016641389,
+      "tc_rel": 0.9944428912491748
+    },
+    {
+      "book": "turncap25",
+      "ir_mean": 1.0335332027274382,
+      "ir_ratio_se": 0.04157492036020702,
+      "ir_ratio_to_optimum": 1.0242439935673033,
+      "label": "Unconstrained, turnover cap 25% of gross per rebalance",
+      "tc_mean": 0.7662515696436885,
+      "tc_rel": 0.8495428036993234
+    },
+    {
+      "book": "turncap10",
+      "ir_mean": 1.0248862898959534,
+      "ir_ratio_se": 0.06832089588401778,
+      "ir_ratio_to_optimum": 1.015674797621613,
+      "label": "Unconstrained, turnover cap 10% of gross per rebalance",
+      "tc_mean": 0.5131905769330563,
+      "tc_rel": 0.568974183977873
+    },
+    {
+      "book": "longonly0.1",
+      "ir_mean": 0.7820383097959129,
+      "ir_ratio_se": 0.03839530050127471,
+      "ir_ratio_to_optimum": 0.775009491165063,
+      "label": "Long-only vs equal-weight benchmark, active gross 0.1",
+      "tc_mean": 0.8476827760333723,
+      "tc_rel": 0.9398255491129205
+    },
+    {
+      "book": "longonly0.5",
+      "ir_mean": 0.9959030706683727,
+      "ir_ratio_se": 0.008346277067958454,
+      "ir_ratio_to_optimum": 0.9869520743169775,
+      "label": "Long-only vs equal-weight benchmark, active gross 0.5",
+      "tc_mean": 0.8963628388889232,
+      "tc_rel": 0.9937971150071278
+    },
+    {
+      "book": "longonly2",
+      "ir_mean": 1.0020305696940779,
+      "ir_ratio_se": 0.020262131639673327,
+      "ir_ratio_to_optimum": 0.9930245004916818,
+      "label": "Long-only vs equal-weight benchmark, active gross 2",
+      "tc_mean": 0.8378047248592688,
+      "tc_rel": 0.9288737577926945
+    }
+  ],
+  "worked": [
+    {
+      "ir": 1.5811388300841898,
+      "note": "IC 0.05 x sqrt(1,000)",
+      "step": "textbook law"
+    },
+    {
+      "ir": 1.0540925533894598,
+      "note": "Qian-Hua kappa, R3 1.1 #7",
+      "step": "divide by realised/model risk 1.5"
+    },
+    {
+      "ir": 0.7378647873726218,
+      "note": "long-short with sensible turnover limits",
+      "step": "x TC 0.7"
+    },
+    {
+      "ir": 0.31622776601683794,
+      "note": "turnover cap + no shorting + cap neutrality (press-reported case)",
+      "step": "x TC 0.3"
+    }
+  ]
+}

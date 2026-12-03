@@ -1,0 +1,61 @@
+{
+  "inputs_ILLUSTRATIVE": {
+    "mgmt_pct": 1.0,
+    "perf_pct": 20.0,
+    "hurdle_pct": 3.0,
+    "fixed_expense_usd": 75000.0,
+    "aum_usd": 5000000.0
+  },
+  "desk_months": 144,
+  "desk_gross_cagr_pct": 10.135570158116657,
+  "desk_cagr_pct_by_rule": {
+    "1 no fees, no expenses": 10.14,
+    "2 + fund expenses": 8.97,
+    "3 + management fee": 7.83,
+    "4 + performance fee, NO high-water mark": 5.96,
+    "5 + performance fee, high-water mark": 6.24,
+    "6 + high-water mark and 3% hurdle": 6.64
+  },
+  "i8_cagr_pct_by_rule": {
+    "1 no fees, no expenses": 5.34,
+    "2 + fund expenses": 4.05,
+    "3 + management fee": 2.94,
+    "4 + performance fee, NO high-water mark": 2.29,
+    "5 + performance fee, high-water mark": 2.33,
+    "6 + high-water mark and 3% hurdle": 2.75
+  },
+  "desk_cents_kept": {
+    "1 no fees, no expenses": 100.0,
+    "2 + fund expenses": 82.5,
+    "3 + management fee": 67.3,
+    "4 + performance fee, NO high-water mark": 45.9,
+    "5 + performance fee, high-water mark": 48.9,
+    "6 + high-water mark and 3% hurdle": 53.2
+  },
+  "i8_cents_kept": {
+    "1 no fees, no expenses": 100.0,
+    "2 + fund expenses": 70.4,
+    "3 + management fee": 48.0,
+    "4 + performance fee, NO high-water mark": 36.1,
+    "5 + performance fee, high-water mark": 36.7,
+    "6 + high-water mark and 3% hurdle": 44.4
+  },
+  "shuffle": {
+    "perms": 2000,
+    "median_saving_usd": 332373.82136317994,
+    "p10_saving_usd": 167928.86133328173,
+    "p90_saving_usd": 357415.889903065,
+    "share_hwm_better": 0.9815,
+    "median_perf_fee_hwm": 1367091.2616489665,
+    "median_perf_fee_no_hwm": 1582045.9356646077
+  },
+  "waterfall_usd": {
+    "Book profit, no fees (after trading costs)": 10925800,
+    "Compounding lost on money paid out": -2556925,
+    "Fund expenses": -900000,
+    "Management fee": -790444,
+    "Performance fee": -1335686,
+    "Investor profit": 5342746
+  },
+  "label": "SIMULATED returns; ILLUSTRATIVE fee inputs; not real fee data"
+}

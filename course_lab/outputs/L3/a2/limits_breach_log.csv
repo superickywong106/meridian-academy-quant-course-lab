@@ -1,0 +1,2 @@
+metric,scope,subject,peak,snapshots,max_severity,opened_day,opened_time,cleared_day
+daily_loss,book,,-0.0595686,8,red,82,09:30,83

@@ -1,0 +1,5 @@
+label,n_formulas,best_abs_t,n_t_gt_2,n_t_gt_3
+momentum-like,201,3.8701,138,23
+noise,9224,3.7868,482,31
+reversal-like,64,2.4473,1,0
+volatility-like,511,3.8477,26,1

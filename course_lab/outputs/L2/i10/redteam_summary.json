@@ -1,0 +1,40 @@
+{
+  "real_v1": {
+    "found": 9,
+    "fatal": 0,
+    "fix": 7,
+    "note": 2,
+    "not_checked": 4
+  },
+  "real_v2": {
+    "found": 2,
+    "fatal": 0,
+    "fix": 0,
+    "note": 2,
+    "not_checked": 4
+  },
+  "seeded": {
+    "planted": 9,
+    "caught": 7,
+    "missed": [
+      "S8 event feed uses event time (invisible)",
+      "S9 unsupported sentence (invisible)"
+    ],
+    "caught_map": {
+      "S1 survivors universe": true,
+      "S2 centred window": true,
+      "S3 N = 7": true,
+      "S4 policy edited": true,
+      "S5 2x above 1x": true,
+      "S6 size claim US$50m": true,
+      "S7 headline 2.10": true,
+      "S8 event feed uses event time (invisible)": false,
+      "S9 unsupported sentence (invisible)": false
+    }
+  },
+  "beta": -0.003,
+  "corr": -0.019,
+  "break_even_cost_multiple": 2.54,
+  "items_in_rubric": 23,
+  "items_with_a_check": 20
+}

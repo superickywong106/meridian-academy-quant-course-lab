@@ -1,0 +1,391 @@
+{
+  "ac_infinite_horizon_left_at_half_day": 0.36787944117144233,
+  "ac_left_at_half_day": {
+    "T=1d": 0.3240271368319427,
+    "T=2d": 0.3670907044182706,
+    "T=5d": 0.3678794363269019
+  },
+  "ac_theta_days": 0.5,
+  "as_of": "2026-11-04T00:00:00Z",
+  "breakeven": [
+    {
+      "TWAP_1h": 93.12741477534566,
+      "TWAP_full_day": 58.776355058422716,
+      "alpha_bps_day": 0.0,
+      "market_first_bar": 170.02670748892214
+    },
+    {
+      "TWAP_1h": 93.353934307772,
+      "TWAP_full_day": 60.050035593313844,
+      "alpha_bps_day": 2.5,
+      "market_first_bar": 170.05930378060683
+    },
+    {
+      "TWAP_1h": 95.39290421812102,
+      "TWAP_full_day": 71.52277875415076,
+      "alpha_bps_day": 25.0,
+      "market_first_bar": 170.35267510720504
+    },
+    {
+      "TWAP_1h": 102.19329577944215,
+      "TWAP_full_day": 109.8906095921592,
+      "alpha_bps_day": 100.0,
+      "market_first_bar": 171.33064065047836
+    },
+    {
+      "TWAP_1h": 115.81175253810109,
+      "TWAP_full_day": 187.20844440185465,
+      "alpha_bps_day": 250.0,
+      "market_first_bar": 173.2868538650761
+    },
+    {
+      "TWAP_1h": 138.56165443979233,
+      "TWAP_full_day": 317.81724043636336,
+      "alpha_bps_day": 500.0,
+      "market_first_bar": 176.54804532741318
+    },
+    {
+      "TWAP_1h": 184.2590030380212,
+      "TWAP_full_day": 585.7319392339961,
+      "alpha_bps_day": 1000.0,
+      "market_first_bar": 183.073564850813
+    }
+  ],
+  "breakeven_alpha_bps_day_market_vs_full_day": 222.29042400737535,
+  "frontier_5pct": [
+    {
+      "bars": 1,
+      "hours": 0.08,
+      "mean_bps": 170.02670748892214,
+      "p95_bps": 201.87835713684677,
+      "sd_bps": 19.60916628537847
+    },
+    {
+      "bars": 6,
+      "hours": 0.5,
+      "mean_bps": 120.22892480208094,
+      "p95_bps": 177.41176635049052,
+      "sd_bps": 34.02081682109755
+    },
+    {
+      "bars": 13,
+      "hours": 1.08,
+      "mean_bps": 93.12741477534566,
+      "p95_bps": 163.52502276904977,
+      "sd_bps": 42.782175520536086
+    },
+    {
+      "bars": 26,
+      "hours": 2.17,
+      "mean_bps": 78.88191873135307,
+      "p95_bps": 173.08919884076673,
+      "sd_bps": 57.57302728810173
+    },
+    {
+      "bars": 39,
+      "hours": 3.25,
+      "mean_bps": 74.86317451417773,
+      "p95_bps": 187.5345855617866,
+      "sd_bps": 69.25261401499468
+    },
+    {
+      "bars": 78,
+      "hours": 6.5,
+      "mean_bps": 58.776355058422716,
+      "p95_bps": 214.14891953417256,
+      "sd_bps": 95.71737711437228
+    },
+    {
+      "bars": 156,
+      "hours": 13.0,
+      "mean_bps": 48.45371963543081,
+      "p95_bps": 300.36992092396457,
+      "sd_bps": 151.3157044144747
+    },
+    {
+      "bars": 390,
+      "hours": 32.5,
+      "mean_bps": 41.40663213477821,
+      "p95_bps": 468.6616338357243,
+      "sd_bps": 259.16398856551064
+    }
+  ],
+  "inputs": {
+    "Y": 0.75,
+    "alpha_bps_day": {
+      "momentum": 2.526305117482401,
+      "reversal": 1.1321961173462496
+    },
+    "bars": 78,
+    "half_spread_bps": 15.81827307856373,
+    "paths": 4000,
+    "seed": 3,
+    "sigma_day_pct": 2.0747244259398885
+  },
+  "policies_momentum": [
+    {
+      "alpha_bps_day": 2.53,
+      "completed_pct": 100.0,
+      "mean_bps": 170.05964676087515,
+      "p95_bps": 201.91139957176887,
+      "policy": "market_first_bar",
+      "sd_bps": 19.60922979668279,
+      "share_paths_incomplete_pct": 0.0,
+      "share_paths_over_20pct_bar_participation": 100.0,
+      "worst_participation_p50_pct": 100.0
+    },
+    {
+      "alpha_bps_day": 2.53,
+      "completed_pct": 100.0,
+      "mean_bps": 120.34366817675371,
+      "p95_bps": 177.5273435940595,
+      "policy": "TWAP_30min",
+      "sd_bps": 34.02125131227472,
+      "share_paths_incomplete_pct": 0.0,
+      "share_paths_over_20pct_bar_participation": 100.0,
+      "worst_participation_p50_pct": 80.50962733902394
+    },
+    {
+      "alpha_bps_day": 2.53,
+      "completed_pct": 100.0,
+      "mean_bps": 93.35631779168133,
+      "p95_bps": 163.75561441483103,
+      "policy": "TWAP_1h",
+      "sd_bps": 42.78333353769076,
+      "share_paths_incomplete_pct": 0.0,
+      "share_paths_over_20pct_bar_participation": 99.5,
+      "worst_participation_p50_pct": 54.466421907841664
+    },
+    {
+      "alpha_bps_day": 2.53,
+      "completed_pct": 100.0,
+      "mean_bps": 79.32286266802025,
+      "p95_bps": 173.53621194966473,
+      "policy": "TWAP_2h",
+      "sd_bps": 57.576110154337364,
+      "share_paths_incomplete_pct": 0.0,
+      "share_paths_over_20pct_bar_participation": 99.05000000000001,
+      "worst_participation_p50_pct": 48.919610096537774
+    },
+    {
+      "alpha_bps_day": 2.53,
+      "completed_pct": 99.99999999999999,
+      "mean_bps": 60.06343845544229,
+      "p95_bps": 215.4585556743885,
+      "policy": "TWAP_full_day",
+      "sd_bps": 95.7325311710727,
+      "share_paths_incomplete_pct": 0.0,
+      "share_paths_over_20pct_bar_participation": 86.25,
+      "worst_participation_p50_pct": 29.95677420031293
+    },
+    {
+      "alpha_bps_day": 2.53,
+      "completed_pct": 100.00000000000003,
+      "mean_bps": 57.252379496010214,
+      "p95_bps": 207.79776992736205,
+      "policy": "VWAP_full_day",
+      "sd_bps": 91.46949261479492,
+      "share_paths_incomplete_pct": 0.0,
+      "share_paths_over_20pct_bar_participation": 47.525,
+      "worst_participation_p50_pct": 19.539467829942524
+    },
+    {
+      "alpha_bps_day": 2.53,
+      "completed_pct": 99.82392524393502,
+      "mean_bps": 64.8917956798214,
+      "p95_bps": 167.51960464458617,
+      "policy": "POV_10%",
+      "sd_bps": 62.059289837074665,
+      "share_paths_incomplete_pct": 1.8499999999999999,
+      "share_paths_over_20pct_bar_participation": 0.0,
+      "worst_participation_p50_pct": 10.000000000000002
+    },
+    {
+      "alpha_bps_day": 2.53,
+      "completed_pct": 100.0,
+      "mean_bps": 75.38760430736244,
+      "p95_bps": 154.52644621769548,
+      "policy": "POV_15%",
+      "sd_bps": 47.87374715495066,
+      "share_paths_incomplete_pct": 0.0,
+      "share_paths_over_20pct_bar_participation": 0.0,
+      "worst_participation_p50_pct": 15.0
+    },
+    {
+      "alpha_bps_day": 2.53,
+      "completed_pct": 100.00000000000003,
+      "mean_bps": 59.438093699600664,
+      "p95_bps": 197.1397773085587,
+      "policy": "AC_k1.5/day",
+      "sd_bps": 84.63709399014496,
+      "share_paths_incomplete_pct": 0.0,
+      "share_paths_over_20pct_bar_participation": 82.92500000000001,
+      "worst_participation_p50_pct": 28.314685469759343
+    },
+    {
+      "alpha_bps_day": 2.53,
+      "completed_pct": 100.00000000000003,
+      "mean_bps": 64.63209025244996,
+      "p95_bps": 164.2370141407746,
+      "policy": "AC_k4/day",
+      "sd_bps": 60.12563118384153,
+      "share_paths_incomplete_pct": 0.0,
+      "share_paths_over_20pct_bar_participation": 83.25,
+      "worst_participation_p50_pct": 28.797630337240687
+    }
+  ],
+  "policies_no_alpha": [
+    {
+      "alpha_bps_day": 0.0,
+      "completed_pct": 100.0,
+      "mean_bps": 170.02670748892214,
+      "p95_bps": 201.87835713684677,
+      "policy": "market_first_bar",
+      "sd_bps": 19.60916628537847,
+      "share_paths_incomplete_pct": 0.0,
+      "share_paths_over_20pct_bar_participation": 100.0,
+      "worst_participation_p50_pct": 100.0
+    },
+    {
+      "alpha_bps_day": 0.0,
+      "completed_pct": 100.0,
+      "mean_bps": 120.22892480208094,
+      "p95_bps": 177.41176635049052,
+      "policy": "TWAP_30min",
+      "sd_bps": 34.02081682109755,
+      "share_paths_incomplete_pct": 0.0,
+      "share_paths_over_20pct_bar_participation": 100.0,
+      "worst_participation_p50_pct": 80.50962733902394
+    },
+    {
+      "alpha_bps_day": 0.0,
+      "completed_pct": 100.0,
+      "mean_bps": 93.12741477534566,
+      "p95_bps": 163.52502276904977,
+      "policy": "TWAP_1h",
+      "sd_bps": 42.782175520536086,
+      "share_paths_incomplete_pct": 0.0,
+      "share_paths_over_20pct_bar_participation": 99.5,
+      "worst_participation_p50_pct": 54.466421907841664
+    },
+    {
+      "alpha_bps_day": 0.0,
+      "completed_pct": 100.0,
+      "mean_bps": 78.88191873135307,
+      "p95_bps": 173.08919884076673,
+      "policy": "TWAP_2h",
+      "sd_bps": 57.57302728810173,
+      "share_paths_incomplete_pct": 0.0,
+      "share_paths_over_20pct_bar_participation": 99.05000000000001,
+      "worst_participation_p50_pct": 48.919610096537774
+    },
+    {
+      "alpha_bps_day": 0.0,
+      "completed_pct": 99.99999999999999,
+      "mean_bps": 58.776355058422716,
+      "p95_bps": 214.14891953417256,
+      "policy": "TWAP_full_day",
+      "sd_bps": 95.71737711437228,
+      "share_paths_incomplete_pct": 0.0,
+      "share_paths_over_20pct_bar_participation": 86.25,
+      "worst_participation_p50_pct": 29.95677420031293
+    },
+    {
+      "alpha_bps_day": 0.0,
+      "completed_pct": 100.00000000000003,
+      "mean_bps": 55.96561593807752,
+      "p95_bps": 206.48665174136352,
+      "policy": "VWAP_full_day",
+      "sd_bps": 91.45352046665921,
+      "share_paths_incomplete_pct": 0.0,
+      "share_paths_over_20pct_bar_participation": 47.525,
+      "worst_participation_p50_pct": 19.539467829942524
+    },
+    {
+      "alpha_bps_day": 0.0,
+      "completed_pct": 99.82392524393502,
+      "mean_bps": 64.3013374596027,
+      "p95_bps": 167.198545284384,
+      "policy": "POV_10%",
+      "sd_bps": 62.05665322114994,
+      "share_paths_incomplete_pct": 1.8499999999999999,
+      "share_paths_over_20pct_bar_participation": 0.0,
+      "worst_participation_p50_pct": 10.000000000000002
+    },
+    {
+      "alpha_bps_day": 0.0,
+      "completed_pct": 100.0,
+      "mean_bps": 75.0522400105029,
+      "p95_bps": 154.25379469981286,
+      "policy": "POV_15%",
+      "sd_bps": 47.872862107584226,
+      "share_paths_incomplete_pct": 0.0,
+      "share_paths_over_20pct_bar_participation": 0.0,
+      "worst_participation_p50_pct": 15.0
+    },
+    {
+      "alpha_bps_day": 0.0,
+      "completed_pct": 100.00000000000003,
+      "mean_bps": 58.34583035236383,
+      "p95_bps": 196.02250480602976,
+      "policy": "AC_k1.5/day",
+      "sd_bps": 84.6250275455908,
+      "share_paths_incomplete_pct": 0.0,
+      "share_paths_over_20pct_bar_participation": 82.92500000000001,
+      "worst_participation_p50_pct": 28.314685469759343
+    },
+    {
+      "alpha_bps_day": 0.0,
+      "completed_pct": 100.00000000000003,
+      "mean_bps": 64.00334679659714,
+      "p95_bps": 163.5997849486517,
+      "policy": "AC_k4/day",
+      "sd_bps": 60.12026429640966,
+      "share_paths_incomplete_pct": 0.0,
+      "share_paths_over_20pct_bar_participation": 83.25,
+      "worst_participation_p50_pct": 28.797630337240687
+    }
+  ],
+  "scale": [
+    {
+      "account_musd": 0.05,
+      "dollar_weighted_median_order_pct_adv": 0.012188134244632786,
+      "dollar_weighted_p95_order_pct_adv": 0.11066980320178618,
+      "impact_bps_whole_day": 2.5963546904326775,
+      "share_dollars_above_10pct_adv": 0.0,
+      "share_dollars_above_1pct_adv": 0.37630028171628005
+    },
+    {
+      "account_musd": 2.0,
+      "dollar_weighted_median_order_pct_adv": 0.4875253697853114,
+      "dollar_weighted_p95_order_pct_adv": 4.4267921280714475,
+      "impact_bps_whole_day": 16.420788870857287,
+      "share_dollars_above_10pct_adv": 1.4434606663991945,
+      "share_dollars_above_1pct_adv": 29.81623581680007
+    },
+    {
+      "account_musd": 5.0,
+      "dollar_weighted_median_order_pct_adv": 1.2188134244632784,
+      "dollar_weighted_p95_order_pct_adv": 11.066980320178619,
+      "impact_bps_whole_day": 25.963546904326773,
+      "share_dollars_above_10pct_adv": 5.897734109031679,
+      "share_dollars_above_1pct_adv": 55.17602353592712
+    },
+    {
+      "account_musd": 20.0,
+      "dollar_weighted_median_order_pct_adv": 4.875253697853114,
+      "dollar_weighted_p95_order_pct_adv": 44.267921280714475,
+      "impact_bps_whole_day": 51.927093808653545,
+      "share_dollars_above_10pct_adv": 29.81623581680007,
+      "share_dollars_above_1pct_adv": 85.58676017921275
+    },
+    {
+      "account_musd": 100.0,
+      "dollar_weighted_median_order_pct_adv": 24.376268489265566,
+      "dollar_weighted_p95_order_pct_adv": 221.33960640357233,
+      "impact_bps_whole_day": 116.1125116301578,
+      "share_dollars_above_10pct_adv": 72.93678588909852,
+      "share_dollars_above_1pct_adv": 98.37536520268155
+    }
+  ]
+}

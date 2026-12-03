@@ -1,0 +1,5 @@
+strategy,trial,gross_sharpe,net_sharpe,net_sharpe_2x,net_sharpe_3x,max_dd_pct,longest_underwater_days,turnover_x,cost_drag_pct,lag_t1_open,lag_t2_open,universe
+momentum_120_5,10,1.3200,0.5400,-0.2300,-0.9700,-16.0000,724,38.7000,7.2700,1.3200,1.3900,point-in-time (stocks that really traded)
+momentum_120_5,14,0.0600,-0.6800,-1.4000,-2.0900,-68.1000,2633,39.1000,7.0500,0.0600,0.0900,survivors only (the look-ahead universe)
+mom_120_5_large_cap_half,15,0.6000,0.2000,-0.2100,-0.6100,-25.7000,2499,43.2000,4.6300,0.6000,0.6500,large-cap half
+mom_120_5_small_cap_half,16,1.2500,0.3800,-0.4700,-1.2800,-24.9000,948,41.6000,11.1400,1.2500,1.3500,small-cap half

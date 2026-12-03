@@ -1,0 +1,39 @@
+{
+  "n_trials": 89,
+  "n_distinct_configs": 89,
+  "by_family": {
+    "breakout": 60,
+    "momentum": 28,
+    "reversal": 1
+  },
+  "best_by_family": {
+    "breakout": {
+      "config": "high10_hold20",
+      "net_sharpe": 0.31
+    },
+    "momentum": {
+      "config": "mom200_skip0",
+      "net_sharpe": 0.78
+    },
+    "reversal": {
+      "config": "rev5_daily",
+      "net_sharpe": -8.37
+    }
+  },
+  "tally": {
+    "kill": 80,
+    "hold": 9
+  },
+  "registry_verify": "89 rows, chain intact",
+  "anchor": [
+    89,
+    "47cae9e27e4b"
+  ],
+  "feature_cache": {
+    "computed": 42,
+    "reused": 107,
+    "evaluate_calls": 89
+  },
+  "matches_course1_capstone_trials_csv": true,
+  "data_version": "d-b9b72efed345"
+}

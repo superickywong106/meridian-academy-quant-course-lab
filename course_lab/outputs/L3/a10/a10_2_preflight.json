@@ -1,0 +1,13 @@
+{
+  "closed": 0,
+  "fail": 0,
+  "open": 2,
+  "partial": 2,
+  "pass": 7,
+  "the_four": {
+    "4": "OPEN",
+    "8": "PARTIAL",
+    "9": "OPEN",
+    "10": "PARTIAL"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "days": 3023,
+  "mandate_ILLUSTRATIVE": {
+    "gross_x_nav": 2.0,
+    "vol_pct": 10.0,
+    "drawdown_pct": 15.0
+  },
+  "pct_days_gross_over_cap": 32.054250744293746,
+  "days_gross_over_cap": 969,
+  "max_gross": 2.87325,
+  "pct_days_vol_over_cap": 21.171022163413827,
+  "days_vol_over_cap": 640,
+  "max_vol_pct": 14.3282,
+  "max_drawdown_pct": 14.61539768156136,
+  "days_drawdown_over_cap": 0,
+  "pct_days_drawdown_over_10": 15.216672179953688,
+  "label": "SIMULATED book; ILLUSTRATIVE mandate"
+}

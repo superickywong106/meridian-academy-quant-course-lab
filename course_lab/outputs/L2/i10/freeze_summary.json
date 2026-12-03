@@ -1,0 +1,16 @@
+{
+  "freeze_sha256_12": "5bb83f013f8d",
+  "universe_sha256_12": "a57802c1257c",
+  "data_version": "d-b9b72efed345",
+  "log": "1 rows, chain intact",
+  "i9_recap": {
+    "net_sharpe_pit": 0.53,
+    "net_sharpe_survivors": -0.13,
+    "decisions_pit": 17437,
+    "decisions_survivors": 13153
+  },
+  "i9_obs_diff_keys": [
+    "A_vs_B",
+    "A_vs_C"
+  ]
+}

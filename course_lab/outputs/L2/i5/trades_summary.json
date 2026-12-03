@@ -1,0 +1,111 @@
+{
+  "probabilities": {
+    "raw": {
+      "p01": 0.4372,
+      "p10": 0.4699,
+      "p50": 0.4997,
+      "p90": 0.5287,
+      "p99": 0.5659,
+      "min": 0.3588,
+      "max": 0.6559
+    },
+    "isotonic": {
+      "p01": 0.4735,
+      "p10": 0.4896,
+      "p50": 0.5,
+      "p90": 0.507,
+      "p99": 0.5446,
+      "min": 0.0,
+      "max": 1.0,
+      "rows_exactly_0_or_1": 23,
+      "distinct_values": 196
+    },
+    "calibrated": {
+      "p01": 0.481,
+      "p10": 0.4925,
+      "p50": 0.4995,
+      "p90": 0.5065,
+      "p99": 0.5171,
+      "min": 0.4508,
+      "max": 0.5494
+    },
+    "share_rows_p_at_least_0.52_pct": {
+      "raw": 17.197,
+      "calibrated": 0.519
+    },
+    "share_rows_p_at_least_0.55_pct": {
+      "raw": 2.606,
+      "calibrated": 0.0
+    },
+    "share_rows_p_above_0.50_pct": {
+      "raw": 49.4,
+      "calibrated": 39.4
+    }
+  },
+  "calibration": {
+    "brier_raw": 0.25038,
+    "brier_isotonic": 0.25009,
+    "brier_calibrated": 0.25,
+    "brier_always_half": 0.25,
+    "reliability_slope_raw": 0.188,
+    "reliability_slope_isotonic": 0.227,
+    "reliability_slope_calibrated": 0.527,
+    "rows": 243335
+  },
+  "kelly_math": {
+    "top_decile_mean_calibrated_p": 0.5111,
+    "top_decile_realised_frequency": 0.508,
+    "rows": 24334,
+    "se_of_frequency": 0.0032,
+    "edge_in_se_units": 2.5,
+    "full_kelly_even_odds_2p_minus_1_pct": 1.6,
+    "one_se_band_on_full_kelly_pct": [
+      0.96,
+      2.24
+    ],
+    "quarter_kelly_pct": 0.4,
+    "note": "[MATH] f* = 2p - 1 for an even-odds bet; weekly-decile stock-weeks are not independent bets"
+  },
+  "stamp_what_if": {
+    "commission_bps_per_unit_traded": 10.0,
+    "market_cost_bps_per_unit_1x": 18.6,
+    "with_stamp_bps_per_unit": 28.6,
+    "variants_positive_1x": 2,
+    "variants_positive_with_stamp": 0,
+    "n_variants": 12,
+    "rank_correlation_1x_vs_stamp": 0.986
+  },
+  "grid": {
+    "p_in": [
+      0.505,
+      0.51,
+      0.515
+    ],
+    "p_out": [
+      0.5,
+      0.495
+    ],
+    "budget_x": 10.0
+  },
+  "paired": {
+    "band_budget_vs_band": {
+      "diff_sharpe": 1.84,
+      "lo": 1.25,
+      "hi": 2.43,
+      "p_below_zero": 0.0
+    },
+    "decile_budget_vs_decile": {
+      "diff_sharpe": 3.41,
+      "lo": 2.82,
+      "hi": 4.02,
+      "p_below_zero": 0.0
+    }
+  },
+  "n_trials": 24,
+  "registry_verify": "24 rows, chain intact",
+  "anchor": [
+    24,
+    "447a5b47192c"
+  ],
+  "data_version": "d-b9b72efed345"
+}

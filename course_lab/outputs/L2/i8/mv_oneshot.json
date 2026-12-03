@@ -1,0 +1,17 @@
+{
+  "one_shot_full_sample": {
+    "reported_in_sample_sharpe": 1.3265415388171533,
+    "weights_gross_exposure_x": 2.1969709548487595,
+    "largest_long_pct": 49.07062428851695,
+    "largest_short_pct": -55.010295858830936,
+    "sharpe_of_those_weights_on_the_same_12_years": 1.3265415388171544,
+    "equal_weight_sharpe_same_12_years": 0.39994889671539036
+  },
+  "fit_first_6_years_score_last_6": {
+    "in_sample_sharpe_y01_y06": 1.6448357401510703,
+    "out_of_sample_sharpe_y07_y12": 0.4504862250327686,
+    "equal_weight_y07_y12": 0.6468965829160027,
+    "gross_exposure_x": 1.8926552978826177
+  },
+  "note": "close-to-close basket returns, no costs: this is the quick script an assistant writes, not the T+1 walk-forward of Part C"
+}

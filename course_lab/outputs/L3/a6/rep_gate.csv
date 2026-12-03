@@ -1,0 +1,7 @@
+rung,versus_best_below,blocks_won,blocks,net_sharpe_gain_1x,passes_gate
+raw36_ridge,momentum_rule_nothing_fitted,7,10,-0.75,False
+pca6_ridge,momentum_rule_nothing_fitted,7,10,-0.25,False
+group_pca6_ridge,momentum_rule_nothing_fitted,6,10,-0.37,False
+kernel_pca6_ridge,momentum_rule_nothing_fitted,7,10,-0.15,False
+autoencoder6_ridge,momentum_rule_nothing_fitted,7,10,-0.28,False
+deep_mlp_end_to_end,momentum_rule_nothing_fitted,5,10,-1.08,False

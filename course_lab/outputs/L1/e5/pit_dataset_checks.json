@@ -1,0 +1,72 @@
+{
+  "names_ever_listed": {
+    "got": 783,
+    "want": 783,
+    "ok": true
+  },
+  "names_on_last_day": {
+    "got": 500,
+    "want": 500,
+    "ok": true
+  },
+  "distress_delistings": {
+    "got": 151,
+    "want": 151,
+    "ok": true
+  },
+  "takeover_delistings": {
+    "got": 132,
+    "want": 132,
+    "ok": true
+  },
+  "missing_from_survivor_list_pct": {
+    "got": 36.1,
+    "want": 36.1,
+    "ok": true
+  },
+  "rows_outside_listing_window": {
+    "got": 0,
+    "want": 0,
+    "ok": true
+  },
+  "earnings_known_after_decision": {
+    "got": 0,
+    "want": 0,
+    "ok": true
+  },
+  "duplicate_keys": {
+    "got": 0,
+    "want": 0,
+    "ok": true
+  },
+  "blocking_gate_cells_after_quarantine": {
+    "got": 0,
+    "want": 0,
+    "ok": true
+  },
+  "rows_plus_missing_cells_equal_listing_calendar": {
+    "got": 1638000,
+    "want": 1638000,
+    "ok": true
+  },
+  "missing_cells_vs_universe_table": {
+    "got": 613,
+    "want": "612 in the gap ledger + 1 at the edge of a history (first or last row): only the universe table sees those",
+    "ok": true
+  },
+  "returns_match_simulator_max_abs_error": {
+    "got": 4.575103322679991e-05,
+    "want": "< 1e-3 (closes are rounded to 4 decimals)",
+    "ok": true
+  },
+  "surviving_prices_equal_truth": {
+    "got": 0,
+    "want": 0,
+    "ok": true
+  },
+  "rebuild_gives_same_hash": {
+    "got": true,
+    "want": true,
+    "ok": true
+  }
+}

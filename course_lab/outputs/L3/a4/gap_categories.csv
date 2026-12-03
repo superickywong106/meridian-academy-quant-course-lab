@@ -1,0 +1,7 @@
+category,what_if,d_sharpe,d_cagr_pts,slippage_vs_model_bps,fill_rate,sent_over_intended,over_sent_days,break_days,budget_sharpe,over_budget,rank_by_impact
+model,constant weights vs share counts,-0.11,-1.2,,,,,,0.05,True,3
+costs,costs_2x,-0.2,-1.86667,18.737,0.836747,1,0,0,0.05,True,2
+fills,fills_cap_2pct,-0.01,-0.0666667,-0.072809,0.389916,1,0,0,0.02,False,4
+latency,latency_hours_late,0,0.0333333,-0.958852,0.752476,1,0,0,0.02,False,6
+data,data_3_days_stale,-0.213333,-2.06667,-0.709417,0.770234,1,0,0,0.03,True,1
+bugs,bugs_retry_new_id,-0.01,-0.0666667,-0.287628,0.828024,1.02116,89,0,0.03,False,4

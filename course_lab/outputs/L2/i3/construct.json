@@ -1,0 +1,157 @@
+{
+  "score": "within-sector percentile rank of the 120/5 momentum, as a z-score",
+  "constraints": {
+    "name_cap": 0.04,
+    "turnover_cap_per_week": 0.5,
+    "participation": 0.05,
+    "aum_musd": 25.0
+  },
+  "solver": {
+    "name": "CLARABEL",
+    "cvxpy": "1.9.3"
+  },
+  "maps": [
+    {
+      "mapping": "M1 decile long-short (10% / 10%, equal weight)",
+      "gross_sharpe": 1.4,
+      "net_sharpe": 0.43,
+      "net_sharpe_2x_costs": -0.52,
+      "turnover_x_per_year": 42.7,
+      "cost_drag_pct_per_year": 8.05,
+      "gross_exposure": 2.0,
+      "names_held_avg": 96.9,
+      "largest_net_sector_bet_pct_avg": 1.1,
+      "largest_single_weight_pct": 2.17,
+      "tc_corr": 0.69,
+      "ir_ratio_gross_vs_O1": 1.28,
+      "alpha_kept_vs_O1": 1.35,
+      "failed_solves": 0
+    },
+    {
+      "mapping": "M2 rank weights (linear in rank, every name)",
+      "gross_sharpe": 1.09,
+      "net_sharpe": -0.13,
+      "net_sharpe_2x_costs": -1.3,
+      "turnover_x_per_year": 27.7,
+      "cost_drag_pct_per_year": 5.25,
+      "gross_exposure": 2.0,
+      "names_held_avg": 488.4,
+      "largest_net_sector_bet_pct_avg": 0.3,
+      "largest_single_weight_pct": 0.84,
+      "tc_corr": 1.0,
+      "ir_ratio_gross_vs_O1": 1.0,
+      "alpha_kept_vs_O1": 1.0,
+      "failed_solves": 0
+    },
+    {
+      "mapping": "M3 z-score weights (raw score, clipped at +-3, every name)",
+      "gross_sharpe": 1.15,
+      "net_sharpe": 0.07,
+      "net_sharpe_2x_costs": -0.98,
+      "turnover_x_per_year": 28.9,
+      "cost_drag_pct_per_year": 5.42,
+      "gross_exposure": 2.0,
+      "names_held_avg": 488.5,
+      "largest_net_sector_bet_pct_avg": 1.1,
+      "largest_single_weight_pct": 1.9,
+      "tc_corr": 0.95,
+      "ir_ratio_gross_vs_O1": 1.06,
+      "alpha_kept_vs_O1": 1.06,
+      "failed_solves": 0
+    },
+    {
+      "mapping": "O1 optimiser: dollar + sector neutral",
+      "gross_sharpe": 1.09,
+      "net_sharpe": -0.13,
+      "net_sharpe_2x_costs": -1.3,
+      "turnover_x_per_year": 27.7,
+      "cost_drag_pct_per_year": 5.25,
+      "gross_exposure": 2.0,
+      "names_held_avg": 483.2,
+      "largest_net_sector_bet_pct_avg": 0.0,
+      "largest_single_weight_pct": 0.84,
+      "tc_corr": 1.0,
+      "ir_ratio_gross_vs_O1": 1.0,
+      "alpha_kept_vs_O1": 1.0,
+      "failed_solves": 0
+    },
+    {
+      "mapping": "O2 + name cap 4% of capital",
+      "gross_sharpe": 1.09,
+      "net_sharpe": -0.13,
+      "net_sharpe_2x_costs": -1.3,
+      "turnover_x_per_year": 27.7,
+      "cost_drag_pct_per_year": 5.25,
+      "gross_exposure": 2.0,
+      "names_held_avg": 483.2,
+      "largest_net_sector_bet_pct_avg": 0.0,
+      "largest_single_weight_pct": 0.84,
+      "tc_corr": 1.0,
+      "ir_ratio_gross_vs_O1": 1.0,
+      "alpha_kept_vs_O1": 1.0,
+      "failed_solves": 0
+    },
+    {
+      "mapping": "O3 + turnover cap 0.5 per week",
+      "gross_sharpe": 1.1,
+      "net_sharpe": -0.0,
+      "net_sharpe_2x_costs": -1.07,
+      "turnover_x_per_year": 24.9,
+      "cost_drag_pct_per_year": 4.73,
+      "gross_exposure": 1.99,
+      "names_held_avg": 487.5,
+      "largest_net_sector_bet_pct_avg": 0.0,
+      "largest_single_weight_pct": 0.84,
+      "tc_corr": 1.0,
+      "ir_ratio_gross_vs_O1": 1.01,
+      "alpha_kept_vs_O1": 0.99,
+      "failed_solves": 0
+    },
+    {
+      "mapping": "O4 + liquidity cap (5% of ADV at AUM $25m)",
+      "gross_sharpe": 0.93,
+      "net_sharpe": -0.11,
+      "net_sharpe_2x_costs": -1.12,
+      "turnover_x_per_year": 24.0,
+      "cost_drag_pct_per_year": 3.95,
+      "gross_exposure": 1.81,
+      "names_held_avg": 488.5,
+      "largest_net_sector_bet_pct_avg": 0.0,
+      "largest_single_weight_pct": 0.91,
+      "tc_corr": 0.97,
+      "ir_ratio_gross_vs_O1": 0.85,
+      "alpha_kept_vs_O1": 0.89,
+      "failed_solves": 0
+    }
+  ],
+  "liquidity": [
+    {
+      "aum_musd": 25.0,
+      "gross_share_above_5pct_adv_pct": 55.5,
+      "gross_share_above_10pct_adv_pct": 36.5
+    },
+    {
+      "aum_musd": 100.0,
+      "gross_share_above_5pct_adv_pct": 85.3,
+      "gross_share_above_10pct_adv_pct": 73.4
+    },
+    {
+      "aum_musd": 500.0,
+      "gross_share_above_5pct_adv_pct": 98.2,
+      "gross_share_above_10pct_adv_pct": 94.8
+    },
+    {
+      "aum_musd": 3000.0,
+      "gross_share_above_5pct_adv_pct": 100.0,
+      "gross_share_above_10pct_adv_pct": 99.9
+    }
+  ],
+  "trial_counter": {
+    "n_mappings_scored": 7,
+    "note": "seven mappings of one score; the table is the finding, no winner is picked"
+  },
+  "reference_unconstrained": {
+    "gross_sharpe": 1.09,
+    "net_sharpe": -0.13
+  }
+}

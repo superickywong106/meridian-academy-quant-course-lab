@@ -1,0 +1,28 @@
+candidate,kind,gate,value,threshold,passed
+rule_mom_120_5,kill,headline net Sharpe >= baseline,1.08000,0.50000,True
+rule_mom_120_5,kill,CPCV 5th-percentile path Sharpe > 0,1.08000,0.00000,True
+rule_mom_120_5,kill,lag retention (+1 day) >= 0.75,0.99300,0.75000,True
+rule_mom_120_5,promote,CPCV median path Sharpe >= baseline,1.08000,0.50000,True
+rule_mom_120_5,promote,DSR >= 0.95 (true N),0.02900,0.95000,False
+rule_mom_120_5,promote,95% CI lower bound > 0,0.43700,0.00000,True
+rule_mom_120_5,promote,net Sharpe at 2x costs > 0,0.82000,0.00000,True
+rule_mom_120_5,promote,t-statistic >= 3.0,3.41500,3.00000,True
+rule_mom_120_5,promote,confirmation on 10 other markets,1.07000,0.00000,True
+ridge,kill,headline net Sharpe >= baseline,0.70000,0.50000,True
+ridge,kill,CPCV 5th-percentile path Sharpe > 0,0.59700,0.00000,True
+ridge,kill,lag retention (+1 day) >= 0.75,0.97100,0.75000,True
+ridge,promote,CPCV median path Sharpe >= baseline,0.74000,0.50000,True
+ridge,promote,DSR >= 0.95 (true N),0.00100,0.95000,False
+ridge,promote,95% CI lower bound > 0,0.04400,0.00000,True
+ridge,promote,net Sharpe at 2x costs > 0,0.35000,0.00000,True
+ridge,promote,t-statistic >= 3.0,2.21400,3.00000,False
+ridge,promote,confirmation on 10 other markets,0.47000,0.00000,True
+lgbm,kill,headline net Sharpe >= baseline,0.36000,0.50000,False
+lgbm,kill,CPCV 5th-percentile path Sharpe > 0,-0.51500,0.00000,False
+lgbm,kill,lag retention (+1 day) >= 0.75,1.02600,0.75000,True
+lgbm,promote,CPCV median path Sharpe >= baseline,-0.15000,0.50000,False
+lgbm,promote,DSR >= 0.95 (true N),0.00000,0.95000,False
+lgbm,promote,95% CI lower bound > 0,-0.25400,0.00000,False
+lgbm,promote,net Sharpe at 2x costs > 0,-0.41000,0.00000,False
+lgbm,promote,t-statistic >= 3.0,1.13800,3.00000,False
+lgbm,promote,confirmation on 10 other markets,0.01000,0.00000,False

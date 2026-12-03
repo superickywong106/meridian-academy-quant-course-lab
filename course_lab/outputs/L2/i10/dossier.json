@@ -1,0 +1,326 @@
+{
+  "policy": "policy-v1.1",
+  "adopted_on": "2026-10-27",
+  "preregistration": {
+    "adopted_on": "2026-10-27",
+    "policy_v1_sha256": "4bf358945260702ec0ee31310949a777920e9af975d3ea2779e28d6310f5181e",
+    "policy_v1_1_sha256": "5b5be545b1ffef623caa1009acf55c6b0d328a5656d96ec8e81fa95ea19674f7",
+    "freeze_sha256_12": "5bb83f013f8d",
+    "candidates_scored_at_this_moment": 0,
+    "tail_limit_days": 150,
+    "cutoff_limit_standard_errors": 3.0
+  },
+  "registry": "4 rows, chain intact",
+  "n_for_dsr": 314,
+  "lineage_scan": {
+    "registries_scanned": 13,
+    "rows_scanned": 204,
+    "language_model_hits": 0,
+    "hits": []
+  },
+  "candidates": [
+    {
+      "candidate": "I8.6 book",
+      "verdict": "HOLD",
+      "lines": [
+        {
+          "kind": "kill",
+          "line": "headline net Sharpe >= 0.50",
+          "threshold": 0.5,
+          "value": 1.63,
+          "status": "pass"
+        },
+        {
+          "kind": "kill",
+          "line": "CPCV 5th-percentile path > 0; lag retention >= 0.75",
+          "threshold": null,
+          "value": null,
+          "status": "OPEN: not run for a book (no search family to cross-validate)"
+        },
+        {
+          "kind": "promote",
+          "line": "CPCV median path >= 0.50; PBO <= 0.20",
+          "threshold": null,
+          "value": null,
+          "status": "OPEN: not defined for a book; sizing x was chosen on the same tape"
+        },
+        {
+          "kind": "promote",
+          "line": "DSR >= 0.95 (N = 314)",
+          "threshold": 0.95,
+          "value": "0.99 | 0.66",
+          "status": "OPEN: depends on the spread assumed; policy-v1 has no book rule"
+        },
+        {
+          "kind": "promote",
+          "line": "95% interval lower bound > 0",
+          "threshold": 0,
+          "value": 1.06,
+          "status": "pass"
+        },
+        {
+          "kind": "promote",
+          "line": "net Sharpe at 2x costs > 0",
+          "threshold": 0,
+          "value": 0.57,
+          "status": "pass"
+        },
+        {
+          "kind": "promote",
+          "line": "t-statistic >= 3.0",
+          "threshold": 3.0,
+          "value": 5.64,
+          "status": "pass"
+        },
+        {
+          "kind": "promote",
+          "line": "pre-registered confirmation on 10 fresh markets",
+          "threshold": 1,
+          "value": null,
+          "status": "OPEN: not run for the book"
+        },
+        {
+          "kind": "promote",
+          "line": "tail ratio <= 150 days (v1.1)",
+          "threshold": 150,
+          "value": 56.2,
+          "status": "pass"
+        },
+        {
+          "kind": "kill",
+          "line": "cutoff gate: IC gap <= 3 standard errors (v1.1)",
+          "threshold": 3.0,
+          "value": null,
+          "status": "n/a: lineage scan found no language-model component"
+        }
+      ],
+      "blocking_lines": [
+        "CPCV median path >= 0.50; PBO <= 0.20",
+        "DSR >= 0.95 (N = 314)",
+        "pre-registered confirmation on 10 fresh markets"
+      ]
+    },
+    {
+      "candidate": "momentum 120/5 sleeve",
+      "verdict": "HOLD",
+      "lines": [
+        {
+          "kind": "kill",
+          "line": "headline net Sharpe >= baseline",
+          "threshold": 0.5,
+          "value": 0.5428,
+          "status": "pass"
+        },
+        {
+          "kind": "kill",
+          "line": "CPCV 5th-percentile path Sharpe > 0",
+          "threshold": 0.0,
+          "value": 0.5957,
+          "status": "pass"
+        },
+        {
+          "kind": "kill",
+          "line": "lag retention (+1 day) >= 0.75",
+          "threshold": 0.75,
+          "value": 1.1185,
+          "status": "pass"
+        },
+        {
+          "kind": "promote",
+          "line": "CPCV median path Sharpe >= baseline",
+          "threshold": 0.5,
+          "value": 0.849,
+          "status": "pass"
+        },
+        {
+          "kind": "promote",
+          "line": "DSR >= 0.95 (N from registry)",
+          "threshold": 0.95,
+          "value": 0.0007,
+          "status": "FAIL"
+        },
+        {
+          "kind": "promote",
+          "line": "PBO <= 0.20",
+          "threshold": 0.2,
+          "value": 0.0637,
+          "status": "pass"
+        },
+        {
+          "kind": "promote",
+          "line": "95% CI lower bound > 0",
+          "threshold": 0.0,
+          "value": -0.016,
+          "status": "FAIL"
+        },
+        {
+          "kind": "promote",
+          "line": "net Sharpe at 2x costs > 0",
+          "threshold": 0.0,
+          "value": -0.2283,
+          "status": "FAIL"
+        },
+        {
+          "kind": "promote",
+          "line": "t-statistic >= 3.0",
+          "threshold": 3.0,
+          "value": 1.8804,
+          "status": "FAIL"
+        },
+        {
+          "kind": "promote",
+          "line": "pre-registered confirmation passed",
+          "threshold": 1.0,
+          "value": 1.0,
+          "status": "pass"
+        },
+        {
+          "kind": "promote",
+          "line": "tail ratio <= 150 days (v1.1)",
+          "threshold": 150,
+          "value": 134.3,
+          "status": "pass"
+        },
+        {
+          "kind": "kill",
+          "line": "cutoff gate: IC gap <= 3 standard errors (v1.1)",
+          "threshold": 3.0,
+          "value": null,
+          "status": "n/a: lineage scan found no language-model component"
+        }
+      ],
+      "blocking_lines": [
+        "DSR >= 0.95 (N from registry)",
+        "95% CI lower bound > 0",
+        "net Sharpe at 2x costs > 0",
+        "t-statistic >= 3.0"
+      ]
+    },
+    {
+      "candidate": "event drift sleeve",
+      "verdict": "HOLD",
+      "lines": [
+        {
+          "kind": "kill",
+          "line": "headline net Sharpe >= baseline",
+          "threshold": 0.5,
+          "value": 1.5328,
+          "status": "pass"
+        },
+        {
+          "kind": "kill",
+          "line": "CPCV 5th-percentile path Sharpe > 0",
+          "threshold": 0.0,
+          "value": 1.1641,
+          "status": "pass"
+        },
+        {
+          "kind": "kill",
+          "line": "lag retention (+1 day) >= 0.75",
+          "threshold": 0.75,
+          "value": 0.9603,
+          "status": "pass"
+        },
+        {
+          "kind": "promote",
+          "line": "CPCV median path Sharpe >= baseline",
+          "threshold": 0.5,
+          "value": 1.2906,
+          "status": "pass"
+        },
+        {
+          "kind": "promote",
+          "line": "DSR >= 0.95 (N from registry)",
+          "threshold": 0.95,
+          "value": 0.9813,
+          "status": "pass"
+        },
+        {
+          "kind": "promote",
+          "line": "PBO <= 0.20",
+          "threshold": 0.2,
+          "value": 0.229,
+          "status": "FAIL"
+        },
+        {
+          "kind": "promote",
+          "line": "95% CI lower bound > 0",
+          "threshold": 0.0,
+          "value": 0.9835,
+          "status": "pass"
+        },
+        {
+          "kind": "promote",
+          "line": "net Sharpe at 2x costs > 0",
+          "threshold": 0.0,
+          "value": 0.8435,
+          "status": "pass"
+        },
+        {
+          "kind": "promote",
+          "line": "t-statistic >= 3.0",
+          "threshold": 3.0,
+          "value": 5.3097,
+          "status": "pass"
+        },
+        {
+          "kind": "promote",
+          "line": "pre-registered confirmation passed",
+          "threshold": 1.0,
+          "value": 1.0,
+          "status": "pass"
+        },
+        {
+          "kind": "promote",
+          "line": "tail ratio <= 150 days (v1.1)",
+          "threshold": 150,
+          "value": 55.5,
+          "status": "pass"
+        },
+        {
+          "kind": "kill",
+          "line": "cutoff gate: IC gap <= 3 standard errors (v1.1)",
+          "threshold": 3.0,
+          "value": null,
+          "status": "n/a: lineage scan found no language-model component"
+        }
+      ],
+      "blocking_lines": [
+        "PBO <= 0.20"
+      ]
+    }
+  ],
+  "tail": [
+    {
+      "candidate": "I8.6 book",
+      "mean_daily_bps": 2.0850264359061366,
+      "worst_day_pct": -1.172004363808155,
+      "worst_day_sds": -5.762019295205438,
+      "tail_ratio": 56.21052777198055,
+      "n_days": 3024,
+      "net_sharpe": 1.627261373511076
+    },
+    {
+      "candidate": "momentum 120/5 sleeve",
+      "mean_daily_bps": 2.023511904761905,
+      "worst_day_pct": -2.7182999999999997,
+      "worst_day_sds": -4.593698618262595,
+      "tail_ratio": 134.33575525812617,
+      "n_days": 3024,
+      "net_sharpe": 0.5428391325250836
+    },
+    {
+      "candidate": "event drift sleeve",
+      "mean_daily_bps": 3.983369708994709,
+      "worst_day_pct": -2.212,
+      "worst_day_sds": -5.361860848660501,
+      "tail_ratio": 55.530873647132466,
+      "n_days": 3024,
+      "net_sharpe": 1.5327852171281628
+    }
+  ],
+  "solves": 3084,
+  "failed_solves": 0,
+  "book_net_sharpe": 1.6273,
+  "policy_files_unchanged_after_scoring": true
+}

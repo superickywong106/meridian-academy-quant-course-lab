@@ -1,0 +1,78 @@
+{
+  "facts": [
+    {
+      "kappa_hi": 0.08,
+      "level_trend_naive_usage_pct_per_year": 78.93049801299057,
+      "level_trend_true_engagement_pct_per_year": 6.183654654535957,
+      "mean_panel_growth_pct_per_year": 68.00956488465495,
+      "panel_growth_share_of_naive_variance": 0.38020942003354796
+    },
+    {
+      "kappa_hi": 0.01,
+      "level_trend_naive_usage_pct_per_year": 13.636307813430793,
+      "level_trend_true_engagement_pct_per_year": 6.183654654535957,
+      "mean_panel_growth_pct_per_year": 6.7005728081476645,
+      "panel_growth_share_of_naive_variance": 0.010280742342621663
+    }
+  ],
+  "fixed_clock": "2026-11-04T00:00:00Z",
+  "ic": [
+    {
+      "ic_mean": 0.1418810974050069,
+      "ic_se": 0.005139571643830794,
+      "months": 81,
+      "panel": "recruiting",
+      "signal": "clean"
+    },
+    {
+      "ic_mean": 0.09987823535008203,
+      "ic_se": 0.0057839188872074255,
+      "months": 81,
+      "panel": "recruiting",
+      "signal": "naive"
+    },
+    {
+      "ic_mean": 0.10689913108253221,
+      "ic_se": 0.005390704449483115,
+      "months": 81,
+      "panel": "recruiting",
+      "signal": "per_panel"
+    },
+    {
+      "ic_mean": 0.09987823535008203,
+      "ic_se": 0.0057839188872074255,
+      "months": 81,
+      "panel": "recruiting",
+      "signal": "demeaned"
+    },
+    {
+      "ic_mean": 0.1418810974050069,
+      "ic_se": 0.005139571643830794,
+      "months": 81,
+      "panel": "stable",
+      "signal": "clean"
+    },
+    {
+      "ic_mean": 0.12725671665077537,
+      "ic_se": 0.005540041058953308,
+      "months": 81,
+      "panel": "stable",
+      "signal": "naive"
+    },
+    {
+      "ic_mean": 0.10689913108253221,
+      "ic_se": 0.005390704449483115,
+      "months": 81,
+      "panel": "stable",
+      "signal": "per_panel"
+    },
+    {
+      "ic_mean": 0.12725671665077537,
+      "ic_se": 0.005540041058953308,
+      "months": 81,
+      "panel": "stable",
+      "signal": "demeaned"
+    }
+  ],
+  "rho_true": 0.15
+}

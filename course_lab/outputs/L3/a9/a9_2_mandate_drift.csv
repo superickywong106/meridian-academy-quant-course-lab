@@ -1,0 +1,10 @@
+constraint,cap,tightness,days_over,pct_days_over,worst
+gross_x_nav,1.5,0.75,2226,73.6355,2.87325
+gross_x_nav,2,1,969,32.0543,2.87325
+gross_x_nav,2.5,1.25,294,9.72544,2.87325
+vol_pct,7.5,0.75,2597,85.908,14.3282
+vol_pct,10,1,640,21.171,14.3282
+vol_pct,12.5,1.25,12,0.396957,14.3282
+drawdown_pct,11.25,0.75,356,11.7764,14.6154
+drawdown_pct,15,1,0,0,14.6154
+drawdown_pct,18.75,1.25,0,0,14.6154

@@ -1,0 +1,130 @@
+{
+  "A_vs_C_difference_bps": 0.002083033337680007,
+  "as_of": "2026-11-04T00:00:00Z",
+  "children_per_arm_for_80pct_power_1bp": 4153,
+  "children_per_year": {
+    "alex_50k": 1226.1791666666666,
+    "sleeve_5m": 1485.6583333333335
+  },
+  "inputs": {
+    "b_B": 0.5,
+    "b_C": 1.0,
+    "children_per_venue_in_sim": 400000,
+    "fee_dark_bps": 0.1,
+    "fee_take_bps": 0.3,
+    "half_spread_bps": 15.81827307856373,
+    "rebate_bps": 0.2,
+    "sd_5min_bps": 23.49162819670566,
+    "seed": 3,
+    "sigma_day_pct": 2.0747244259398885,
+    "target_fill_B": 0.45,
+    "target_fill_C": 0.2
+  },
+  "n_needed": [
+    {
+      "children_per_venue_for_80pct_power": 66438,
+      "true_edge_bps": 0.25
+    },
+    {
+      "children_per_venue_for_80pct_power": 16610,
+      "true_edge_bps": 0.5
+    },
+    {
+      "children_per_venue_for_80pct_power": 4153,
+      "true_edge_bps": 1.0
+    },
+    {
+      "children_per_venue_for_80pct_power": 1039,
+      "true_edge_bps": 2.0
+    },
+    {
+      "children_per_venue_for_80pct_power": 167,
+      "true_edge_bps": 5.0
+    },
+    {
+      "children_per_venue_for_80pct_power": 42,
+      "true_edge_bps": 10.0
+    }
+  ],
+  "power_1bp": [
+    {
+      "children_per_venue": 300,
+      "power_bootstrap_pct": NaN,
+      "power_to_detect_1bp_analytic_pct": 11.705764841445172
+    },
+    {
+      "children_per_venue": 600,
+      "power_bootstrap_pct": NaN,
+      "power_to_detect_1bp_analytic_pct": 18.66268786430309
+    },
+    {
+      "children_per_venue": 1200,
+      "power_bootstrap_pct": 36.5,
+      "power_to_detect_1bp_analytic_pct": 32.52089130106305
+    },
+    {
+      "children_per_venue": 5000,
+      "power_bootstrap_pct": NaN,
+      "power_to_detect_1bp_analytic_pct": 86.74212004469334
+    },
+    {
+      "children_per_venue": 20000,
+      "power_bootstrap_pct": 100.0,
+      "power_to_detect_1bp_analytic_pct": 99.99859637853325
+    },
+    {
+      "children_per_venue": 100000,
+      "power_bootstrap_pct": 100.0,
+      "power_to_detect_1bp_analytic_pct": 100.0
+    },
+    {
+      "children_per_venue": 400000,
+      "power_bootstrap_pct": NaN,
+      "power_to_detect_1bp_analytic_pct": 100.0
+    }
+  ],
+  "scorecard": [
+    {
+      "all_in_cost_bps_per_intended_share": 16.11530311109006,
+      "all_in_vs_take_bps": 0.0,
+      "fill_rate_pct": 100.0,
+      "identity_check_bps": -0.03205655304026103,
+      "markout_5min_bps_on_fills": 0.03205655304026103,
+      "price_improvement_bps_per_fill": 0.0,
+      "rank_by_all_in_cost": 2,
+      "rank_by_price_improvement": 3,
+      "sd_all_in_bps": 6.00182154905607,
+      "se_all_in_bps": 0.009489713102448592,
+      "venue": "A  lit, take"
+    },
+    {
+      "all_in_cost_bps_per_intended_share": 4.3705883303009525,
+      "all_in_vs_take_bps": -11.744714780789108,
+      "fill_rate_pct": 45.082,
+      "identity_check_bps": -11.741209508098095,
+      "markout_5min_bps_on_fills": -6.0924276439778735,
+      "price_improvement_bps_per_fill": 32.136546157127455,
+      "rank_by_all_in_cost": 1,
+      "rank_by_price_improvement": 1,
+      "sd_all_in_bps": 25.736915049529728,
+      "se_all_in_bps": 0.0406936357513896,
+      "venue": "B  lit, post then chase"
+    },
+    {
+      "all_in_cost_bps_per_intended_share": 16.11738614442774,
+      "all_in_vs_take_bps": 0.002083033337680007,
+      "fill_rate_pct": 19.87825,
+      "identity_check_bps": 0.06839645462414945,
+      "markout_5min_bps_on_fills": -16.36234991945339,
+      "price_improvement_bps_per_fill": 16.018273078563727,
+      "rank_by_all_in_cost": 3,
+      "rank_by_price_improvement": 2,
+      "sd_all_in_bps": 22.20384697090135,
+      "se_all_in_bps": 0.035107364622939334,
+      "venue": "C  dark midpoint then chase"
+    }
+  ],
+  "sd_A": 6.00182154905607,
+  "sd_C": 22.20384697090135,
+  "years_for_alex_to_reach_n80_per_arm_if_split_in_two": 6.773887720323635
+}

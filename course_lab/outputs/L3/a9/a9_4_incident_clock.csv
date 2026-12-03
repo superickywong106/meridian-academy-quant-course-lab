@@ -1,0 +1,4 @@
+protocol,first_sell_p50_min,first_sell_p90_min,median_name_flat_p50_min,median_name_flat_p90_min,share_selling_within_10_min_pct
+"1 inbox email, diagnose first",62.1894,126.553,118.289,182.653,0.03
+"2 page, diagnose first",33.1146,76.7654,89.2146,132.865,2
+"3 page, flatten first",5.68839,7.92335,61.7884,64.0234,98.2

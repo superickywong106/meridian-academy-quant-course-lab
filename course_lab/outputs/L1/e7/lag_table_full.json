@@ -1,0 +1,49 @@
+{
+  "note": "Gross Sharpe by execution timing, Y01-Y12, point-in-time universe. Matches outputs/L1/tplus_table.json cell by cell.",
+  "rows": {
+    "strategy_zero_breakout": {
+      "same_bar": 2.52,
+      "t+1_close": 0.44,
+      "t+1_open": 0.46,
+      "t+2_open": 0.46
+    },
+    "momentum_120_5_longshort": {
+      "same_bar": 1.41,
+      "t+1_close": 1.34,
+      "t+1_open": 1.32,
+      "t+2_open": 1.39
+    },
+    "reversal_5d_longshort": {
+      "same_bar": -53.16,
+      "t+1_close": 1.05,
+      "t+1_open": 0.66,
+      "t+2_open": 0.51
+    }
+  },
+  "derived": {
+    "strategy_zero_breakout": {
+      "timing_bonus_same_bar_minus_t1_close": 2.08,
+      "fill_optimism_t1_close_minus_t1_open": -0.02,
+      "fill_optimism_pct_of_t1_close": -4.5,
+      "t2_open_over_t1_open": 1.0,
+      "loading_on_same_day_return": 0.055,
+      "loading_on_next_day_return": -0.001
+    },
+    "momentum_120_5_longshort": {
+      "timing_bonus_same_bar_minus_t1_close": 0.07,
+      "fill_optimism_t1_close_minus_t1_open": 0.02,
+      "fill_optimism_pct_of_t1_close": 1.5,
+      "t2_open_over_t1_open": 1.05,
+      "loading_on_same_day_return": 0.003,
+      "loading_on_next_day_return": 0.003
+    },
+    "reversal_5d_longshort": {
+      "timing_bonus_same_bar_minus_t1_close": -54.21,
+      "fill_optimism_t1_close_minus_t1_open": 0.39,
+      "fill_optimism_pct_of_t1_close": 37.1,
+      "t2_open_over_t1_open": 0.77,
+      "loading_on_same_day_return": -0.316,
+      "loading_on_next_day_return": 0.007
+    }
+  }
+}

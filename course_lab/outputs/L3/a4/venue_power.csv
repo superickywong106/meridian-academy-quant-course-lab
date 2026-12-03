@@ -1,0 +1,8 @@
+children_per_venue,power_to_detect_1bp_analytic_pct,power_bootstrap_pct
+300,11.7058,
+600,18.6627,
+1200,32.5209,36.5
+5000,86.7421,
+20000,99.9986,100
+100000,100,100
+400000,100,

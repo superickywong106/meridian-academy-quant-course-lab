@@ -1,0 +1,16 @@
+trial,strategy,role,model,prompt,hold_days,net_sharpe,gross_sharpe,net_sharpe_2x,turnover_x_per_year,gross_before_cutoff,gross_after_cutoff,net_before_cutoff,net_after_cutoff,se_after,ic_before,ic_after,inference_passes
+1,llm_hosted_masked_p1_h20,A,hosted_masked,p1,20,1.1200,1.8800,0.3600,72.6000,2.3600,0.7200,1.6400,-0.1400,0.5000,0.0743,0.0252,1
+2,llm_hosted_masked_p2_h20,A,hosted_masked,p2,20,0.9900,1.7500,0.2300,72.9000,2.3300,0.4200,1.5900,-0.4000,0.5200,0.0742,0.0261,1
+3,llm_hosted_masked_p3_h20,A,hosted_masked,p3,20,0.7200,1.4800,-0.0400,72.8000,2.0800,0.0800,1.3500,-0.7600,0.5700,0.0680,0.0244,1
+4,llm_hosted_masked_avg3_h10,A,hosted_masked,avg3,10,1.3300,2.3900,0.2600,141.0000,3.1400,0.6200,2.1100,-0.5600,0.5400,0.0778,0.0272,3
+5,llm_hosted_masked_avg3_h20,A,hosted_masked,avg3,20,1.0100,1.7800,0.2400,72.7000,2.3600,0.3900,1.6200,-0.4800,0.5300,0.0778,0.0272,3
+6,llm_hosted_masked_avg3_h40,A,hosted_masked,avg3,40,0.8000,1.3200,0.2800,37.7000,1.5500,0.7500,1.0600,0.1500,0.5000,0.0778,0.0272,3
+7,llm_time_restricted_p1_h20,B,time_restricted,p1,20,0.4800,1.2400,-0.2900,72.9000,1.4500,0.7400,0.7200,-0.1300,0.5000,0.0452,0.0252,1
+8,llm_time_restricted_p2_h20,B,time_restricted,p2,20,0.4600,1.2200,-0.3000,72.9000,1.5600,0.4200,0.8300,-0.4000,0.5200,0.0452,0.0261,1
+9,llm_time_restricted_p3_h20,B,time_restricted,p3,20,0.2600,1.0100,-0.5000,72.7000,1.3900,0.1400,0.6600,-0.7000,0.5600,0.0389,0.0244,1
+10,llm_time_restricted_avg3_h10,B,time_restricted,avg3,10,0.5300,1.6000,-0.5500,140.9000,2.0200,0.6000,0.9800,-0.5900,0.5400,0.0466,0.0272,3
+11,llm_time_restricted_avg3_h20,B,time_restricted,avg3,20,0.4100,1.1800,-0.3600,72.6000,1.5000,0.3900,0.7700,-0.4800,0.5300,0.0466,0.0272,3
+12,llm_time_restricted_avg3_h40,B,time_restricted,avg3,40,0.4400,0.9600,-0.0700,37.7000,1.0400,0.7600,0.5500,0.1600,0.5000,0.0466,0.0272,3
+13,lexicon_h20,base,lexicon,lex,20,0.0300,0.8800,-0.8300,77.1000,0.8600,0.9600,0.0400,-0.0100,0.5000,0.0143,0.0273,0
+14,llm_hosted_visible_avg3_h20,draft,hosted_visible,avg3,20,2.7700,3.5300,2.0200,72.9000,4.8600,0.4100,4.1300,-0.4400,0.5200,0.1694,0.0272,3
+15,llm_hosted_masked_avg3_h20_DATEJOIN,leak,hosted_masked,avg3,20,1.3500,2.1200,0.5700,72.6000,2.6100,0.9600,1.8700,0.0900,0.5000,0.0778,0.0272,3

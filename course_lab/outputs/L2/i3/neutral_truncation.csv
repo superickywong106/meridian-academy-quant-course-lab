@@ -1,0 +1,2 @@
+pipeline,max_abs_weight_difference,passed
+V6: universe filter -> group rank -> decile weights,0.00000,True

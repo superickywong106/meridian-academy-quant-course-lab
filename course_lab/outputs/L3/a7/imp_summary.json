@@ -1,0 +1,58 @@
+{
+  "closed_form_checks": [
+    {
+      "break_even_closed": 308.56641653351033,
+      "break_even_numeric": 308.0139505073467,
+      "dollar_max_closed": 137.14062957044905,
+      "dollar_max_numeric": 137.03604772945639,
+      "y": 0.5
+    },
+    {
+      "break_even_closed": 77.14160413337758,
+      "break_even_numeric": 77.17602100422782,
+      "dollar_max_closed": 34.28515739261226,
+      "dollar_max_numeric": 34.33577239110352,
+      "y": 1.0
+    }
+  ],
+  "coimpact_check": {
+    "M": 5,
+    "break_even_musd": 79.67150616221242,
+    "multiplier": 3.872983346207417,
+    "net_mean_pct_at_break_even": 2.1973164029039554e-15,
+    "rho": 0.5
+  },
+  "fixed_clock": "2026-11-04T00:00:00Z",
+  "live": {
+    "gross_pct": 12.499018364509888,
+    "gross_sharpe": 1.3921679675147458,
+    "held_adv": 25.317538833756483,
+    "k": {
+      "0.5": 0.630627237584395,
+      "1.0": 1.26125447516879
+    },
+    "label": "live candidate (21d, buffer 1.0)",
+    "median_pct_adv_per_musd": 0.10716076990574118,
+    "net_sharpe_spread_only": 1.2312258687222764,
+    "p95_pct_adv_per_musd": 1.7207042307825364,
+    "spread_pct": 1.421383322127958,
+    "turnover_x": 7.5385616010203025
+  },
+  "seed": 3,
+  "weekly": {
+    "gross_pct": 12.372822889125707,
+    "gross_sharpe": 1.322497234691877,
+    "held_adv": 25.304607164400824,
+    "k": {
+      "0.5": 2.915361605116281,
+      "1.0": 5.830723210232562
+    },
+    "label": "Course 1 weekly decile",
+    "median_pct_adv_per_musd": 0.1846691290191178,
+    "net_sharpe_spread_only": 0.542814934076234,
+    "p95_pct_adv_per_musd": 2.063452734529782,
+    "spread_pct": 7.273803078173333,
+    "turnover_x": 38.705967103924515
+  },
+  "y3_power06": 0.7924465962305567
+}

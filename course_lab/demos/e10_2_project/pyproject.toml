@@ -1,0 +1,18 @@
+[project]
+name = "quant-lab-repro-demo"
+version = "0.1.0"
+description = "E10.2 demo: the smallest project that can be cloned and reproduced with one command."
+requires-python = ">=3.13,<3.14"          # one Python for everyone (lesson E1.5)
+dependencies = [
+    "numpy==2.5.4",                         # the versions every [SIM] and [DEMO] number in the course was produced with
+    "pandas==3.0.5",                        # (in your own lab you may use ranges: uv.lock still records exactly what you got)
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9",
+    "hypothesis>=6.170",
+]
+
+[tool.pytest.ini_options]
+filterwarnings = ["error"]                  # warnings fail the build (lesson E1.5)

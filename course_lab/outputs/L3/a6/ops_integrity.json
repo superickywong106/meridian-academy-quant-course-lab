@@ -1,0 +1,30 @@
+{
+  "anchor_head": "1bcdcc9463c2",
+  "anchor_n": 300,
+  "cut_the_last_20_rows": {
+    "head_matches_anchor": false,
+    "verify_alone": true,
+    "verify_message": "280 rows, chain intact",
+    "with_outside_anchor": false
+  },
+  "delete_and_rechain": {
+    "head_matches_anchor": false,
+    "verify_alone": true,
+    "verify_message": "198 rows, chain intact",
+    "with_outside_anchor": false
+  },
+  "edit_one_row": {
+    "head_matches_anchor": true,
+    "verify_alone": false,
+    "verify_message": "row 151: contents do not match their hash (the row was edited)",
+    "with_outside_anchor": false
+  },
+  "rows": 300,
+  "rows_deleted_and_rechained": 102,
+  "untouched": {
+    "head_matches_anchor": true,
+    "verify_alone": true,
+    "verify_message": "300 rows, chain intact",
+    "with_outside_anchor": true
+  }
+}

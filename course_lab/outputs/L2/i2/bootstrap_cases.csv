@@ -1,0 +1,5 @@
+case,point,lo,hi,se,block_len,p_boot_sharpe_below_zero,years,t_stat
+"Momentum 120/5, net",0.5428,-0.0160,1.0826,0.2793,14,0.0286,12.0000,1.8804
+"Strategy Zero (20/10), point-in-time, net",0.0129,-0.5590,0.5769,0.2883,14,0.4858,12.0000,0.0445
+Market buy-and-hold,0.5004,-0.0783,1.0618,0.2918,14,0.0434,12.0000,1.7334
+Best momentum cell 200/0 (picked from 28),0.7754,0.1659,1.3788,0.3134,14,0.0048,12.0000,2.6862

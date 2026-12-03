@@ -1,0 +1,41 @@
+{
+  "prob_losing_year_pct_by_sharpe": {
+    "0.25": 40.1,
+    "0.5": 30.9,
+    "0.75": 22.7,
+    "1.0": 15.9,
+    "1.5": 6.7,
+    "2.0": 2.3,
+    "3.0": 0.1
+  },
+  "years_of_data_for_t_stat_2": {
+    "0.25": 64.0,
+    "0.5": 16.0,
+    "0.75": 7.1,
+    "1.0": 4.0,
+    "1.5": 1.8,
+    "2.0": 1.0,
+    "3.0": 0.4
+  },
+  "monte_carlo_10y_vol15": {
+    "0.5": {
+      "median_max_dd_pct": -30.4,
+      "p90_worst_max_dd_pct": -44.7,
+      "median_longest_underwater_days": 855,
+      "prob_at_least_one_20pct_drawdown_pct": 94.0
+    },
+    "1.0": {
+      "median_max_dd_pct": -23.0,
+      "p90_worst_max_dd_pct": -32.6,
+      "median_longest_underwater_days": 471,
+      "prob_at_least_one_20pct_drawdown_pct": 69.8
+    },
+    "2.0": {
+      "median_max_dd_pct": -15.6,
+      "p90_worst_max_dd_pct": -21.4,
+      "median_longest_underwater_days": 208,
+      "prob_at_least_one_20pct_drawdown_pct": 15.8
+    }
+  },
+  "assumptions": "normal returns, 15% vol, 10 years daily, 2,000 paths each"
+}

@@ -1,0 +1,11 @@
+gate,check,severity,cells_before,first_example,cells_after_quarantine
+G0,gap rule from E2.4 (> 4 calendar days),warn,0,,8
+G1,completeness vs dates found in the file,block,30,stock 21 on 2017-03-07,0
+G2,completeness vs reference calendar,block,529,stock 0 on 2016-09-22,0
+G3,date not on the reference calendar,block,0,,0
+G4,"key (date, stock) unique",block,48,stock 410 on 2012-03-16,0
+G5,dates increase in file order,block,48,stock 604 on 2018-12-11,0
+G6,price present and > 0,block,25,stock 5 on 2012-06-06,0
+G7,stale run >= 5 identical closes,block,40,stock 199 on 2013-02-25,0
+G8,one-day move beyond 35%,warn,361,stock 0 on 2017-03-06,341
+G9,V-shaped spike (move undone next day),block,10,stock 62 on 2012-08-08,0

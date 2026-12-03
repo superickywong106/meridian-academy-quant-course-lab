@@ -1,0 +1,41 @@
+{
+  "strategy": "momentum_120_5",
+  "data_version": "d-b9b72efed345",
+  "notebooks": [
+    {
+      "notebook": "notebook 1: the Course 1 notebook",
+      "edit": "none",
+      "net_sharpe": 0.54,
+      "cagr_pct": 4.8,
+      "config_hash": "1ae1d3ab9ba7",
+      "fields_that_differ_from_notebook_1": {}
+    },
+    {
+      "notebook": "notebook 2: copy of 1, warm-up slice deleted",
+      "edit": {
+        "start": 0
+      },
+      "net_sharpe": 0.5,
+      "cagr_pct": 4.3,
+      "config_hash": "4c516081b150",
+      "fields_that_differ_from_notebook_1": {
+        "start": 0
+      }
+    },
+    {
+      "notebook": "notebook 3: copy of 2, costs switched off",
+      "edit": {
+        "start": 0,
+        "cost_mult": 0.0
+      },
+      "net_sharpe": 1.27,
+      "cagr_pct": 11.9,
+      "config_hash": "80d719c77bfa",
+      "fields_that_differ_from_notebook_1": {
+        "cost_mult": 0.0,
+        "start": 0
+      }
+    }
+  ],
+  "note": "Same strategy, same market, same code. Three different Sharpe ratios; the harness names the difference."
+}

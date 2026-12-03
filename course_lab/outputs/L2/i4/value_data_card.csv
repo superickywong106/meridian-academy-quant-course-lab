@@ -1,0 +1,5 @@
+input,known_when,value_proxy,main_limit
+"prices and returns (free, adjusted)",close of day t,price-only 'cheap = fell' (504d),a proxy for a proxy; no book value in it
+SEC filings via edgartools (free),filing acceptance time,B/P from the latest filed book value,"stale by 35-60+ days; join on known_at, not period end"
+vendor fundamentals (paid),depends: as-first-reported or restated?,"B/P, E/P, etc.",'latest value' fields are restated: look-ahead if used as history
+dividend yield from filings or prices,declaration / filing,carry (yield),"yield is not the whole carry; buybacks, taxes and borrow are missing"

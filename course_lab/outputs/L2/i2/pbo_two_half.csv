@@ -1,0 +1,7 @@
+grid,n_configs,direction,winner,winner_in_sample_sharpe,winner_out_of_sample_sharpe,out_of_sample_rank_1_is_best
+ma,50,"train Y01-Y06, rank on Y07-Y12",ma40_200,0.8254,0.7279,12
+ma,50,"train Y07-Y12, rank on Y01-Y06",ma15_20,0.9007,0.3402,26
+breakout,60,"train Y01-Y06, rank on Y07-Y12",high120_hold20,0.1701,0.3628,8
+breakout,60,"train Y07-Y12, rank on Y01-Y06",high10_hold20,0.5340,0.1351,3
+momentum,28,"train Y01-Y06, rank on Y07-Y12",mom200_skip0,1.2193,0.2597,8
+momentum,28,"train Y07-Y12, rank on Y01-Y06",mom120_skip10,0.4502,0.6681,12

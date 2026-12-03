@@ -1,0 +1,64 @@
+{
+  "n_strategies": 1000,
+  "true_skill": 0,
+  "years_per_strategy": 4.996,
+  "days_per_strategy": 1259,
+  "best_sharpe": 1.69,
+  "best_t": 3.77,
+  "best_p_two_sided": 0.00016427567964766507,
+  "best_one_in": 6087,
+  "sharpe_sd_across_strategies": 0.497,
+  "one_over_sqrt_years": 0.447,
+  "count_abs_t_above_1p96": 74,
+  "count_t_above_1p96_positive_side": 35,
+  "share_abs_t_above_1p96_pct": 7.4,
+  "count_sharpe_above_1": 16,
+  "count_sharpe_above_0_5": 155,
+  "hurdle_t_for_1000_tries": 4.06,
+  "hurdle_sharpe_for_1000_tries_5y": 1.81,
+  "strategies_clearing_1000_try_hurdle": 0,
+  "first_20_best_sharpe": 1.28,
+  "first_20_best_t": 2.85,
+  "first_20_best_p_two_sided": 0.0043,
+  "first_20_best_index": 1,
+  "random_20_best_sharpe_median": 0.88,
+  "t_equal_3_two_sided_p": 0.0027,
+  "t_equal_3_is_bonferroni_n": 18.5,
+  "false_discovery_table_alpha5_power80": [
+    {
+      "share_of_ideas_that_are_real": 0.01,
+      "share_of_significant_results_that_are_real": 0.139
+    },
+    {
+      "share_of_ideas_that_are_real": 0.05,
+      "share_of_significant_results_that_are_real": 0.457
+    },
+    {
+      "share_of_ideas_that_are_real": 0.1,
+      "share_of_significant_results_that_are_real": 0.64
+    },
+    {
+      "share_of_ideas_that_are_real": 0.25,
+      "share_of_significant_results_that_are_real": 0.842
+    }
+  ],
+  "planted_books_t_stats_12y": {
+    "reversal_5d": {
+      "gross_sharpe": 0.66,
+      "gross_t": 2.29,
+      "gross_p_two_sided": 0.0222,
+      "net_sharpe": -8.37,
+      "net_t": -28.99,
+      "net_p_two_sided": 0.0
+    },
+    "momentum_120_5": {
+      "gross_sharpe": 1.32,
+      "gross_t": 4.57,
+      "gross_p_two_sided": 0.0,
+      "net_sharpe": 0.54,
+      "net_t": 1.87,
+      "net_p_two_sided": 0.0614
+    }
+  },
+  "note": "Zero-skill strategies by construction. [SIM] + [MATH]. Base rates in false_discovery_table are illustrative assumptions."
+}

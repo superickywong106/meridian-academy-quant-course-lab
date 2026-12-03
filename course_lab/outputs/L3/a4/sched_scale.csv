@@ -1,0 +1,6 @@
+account_musd,dollar_weighted_median_order_pct_adv,dollar_weighted_p95_order_pct_adv,share_dollars_above_1pct_adv,share_dollars_above_10pct_adv,impact_bps_whole_day
+0.05,0.0121881,0.11067,0.3763,0,2.59635
+2,0.487525,4.42679,29.8162,1.44346,16.4208
+5,1.21881,11.067,55.176,5.89773,25.9635
+20,4.87525,44.2679,85.5868,29.8162,51.9271
+100,24.3763,221.34,98.3754,72.9368,116.113

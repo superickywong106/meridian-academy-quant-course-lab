@@ -1,0 +1,30 @@
+{
+  "note": "full point-in-time universe unless stated; gross = before costs; net = lab half-spread model at 1x",
+  "books": {
+    "strategy_zero_breakout": {
+      "gross_t+1_close": 0.44,
+      "net_t+1_close": -0.0,
+      "gross_t+1_open": 0.46,
+      "net_t+1_open": 0.01,
+      "gross_edge_lost_by_trading_at_open_pct": -4.5
+    },
+    "momentum_120_5_weekly": {
+      "gross_t+1_close": 1.34,
+      "net_t+1_close": 0.55,
+      "gross_t+1_open": 1.32,
+      "net_t+1_open": 0.54,
+      "gross_edge_lost_by_trading_at_open_pct": 1.5
+    },
+    "reversal_5d_daily": {
+      "gross_t+1_close": 1.05,
+      "net_t+1_close": -7.91,
+      "gross_t+1_open": 0.66,
+      "net_t+1_open": -8.37,
+      "gross_edge_lost_by_trading_at_open_pct": 37.1
+    }
+  },
+  "strategy_zero_survivor_universe_as_in_E1.2_gross": {
+    "t+1_close": 0.58,
+    "t+1_open": 0.6
+  }
+}

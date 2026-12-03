@@ -1,0 +1,39 @@
+{
+  "crash_decision_days_total_in_45_day_crash": 9,
+  "crash_decision_days_with_a_finished_label_at_first_alarm": null,
+  "crash_start_day": 1335,
+  "evidence_gate_first_alarm_day_delayed_vs_oracle": {
+    "S0_stationary": [
+      null,
+      null
+    ],
+    "S1_halve": [
+      null,
+      null
+    ],
+    "S2_dies": [
+      null,
+      null
+    ]
+  },
+  "first_psi_alarm_day": null,
+  "label_delay_days": 22,
+  "last_decision_date_with_a_finished_label_at_first_alarm": null,
+  "max_abs_evidence_z_mom_rev": {
+    "S0_stationary": [
+      1.34,
+      0.63
+    ],
+    "S1_halve": [
+      1.34,
+      0.64
+    ],
+    "S2_dies": [
+      1.61,
+      0.52
+    ]
+  },
+  "tight_threshold_crash_dates_with_finished_label": 1,
+  "tight_threshold_first_alarm_day": 1360,
+  "tight_threshold_last_finished_decision_date": 1335
+}

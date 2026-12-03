@@ -1,0 +1,13 @@
+members_left,dropped_next,enb_raw,enb_resid,ensemble_net_sharpe,ensemble_max_dd_pct,members
+13,ma_50_200,4.2386,5.0196,0.7118,-13.5063,mom_60_5 mom_90_5 mom_120_5 mom_180_5 mom_250_20 trend_200 trend_60 ma_50_200 breakout_20_10 market_ew noise_1 noise_2 noise_3
+12,trend_200,4.6558,5.3217,0.7303,-12.2333,mom_60_5 mom_90_5 mom_120_5 mom_180_5 mom_250_20 trend_200 trend_60 breakout_20_10 market_ew noise_1 noise_2 noise_3
+11,mom_120_5,5.0502,5.5103,0.7865,-10.8169,mom_60_5 mom_90_5 mom_120_5 mom_180_5 mom_250_20 trend_60 breakout_20_10 market_ew noise_1 noise_2 noise_3
+10,trend_60,5.1119,5.6935,0.6349,-12.2502,mom_60_5 mom_90_5 mom_180_5 mom_250_20 trend_60 breakout_20_10 market_ew noise_1 noise_2 noise_3
+9,mom_90_5,5.5514,5.8416,0.7317,-10.6448,mom_60_5 mom_90_5 mom_180_5 mom_250_20 breakout_20_10 market_ew noise_1 noise_2 noise_3
+8,mom_180_5,5.5561,5.9224,0.504,-13.0335,mom_60_5 mom_180_5 mom_250_20 breakout_20_10 market_ew noise_1 noise_2 noise_3
+7,breakout_20_10,5.3494,5.7965,0.3145,-13.8409,mom_60_5 mom_250_20 breakout_20_10 market_ew noise_1 noise_2 noise_3
+6,mom_60_5,5.8188,5.8199,0.3769,-13.2301,mom_60_5 mom_250_20 market_ew noise_1 noise_2 noise_3
+5,market_ew,4.9791,4.9797,0.1958,-15.1219,mom_250_20 market_ew noise_1 noise_2 noise_3
+4,noise_2,3.993,3.9928,0.0243,-17.1772,mom_250_20 noise_1 noise_2 noise_3
+3,noise_1,2.9993,2.9992,0.2849,-16.1244,mom_250_20 noise_1 noise_3
+2,noise_3,2,2,0.5716,-19.1701,mom_250_20 noise_3

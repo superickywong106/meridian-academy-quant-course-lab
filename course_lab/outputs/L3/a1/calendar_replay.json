@@ -1,0 +1,29 @@
+{
+  "desk_replay": {
+    "aware_has_friday_log": false,
+    "aware_thu_end_exposure_error_pct": 0.07,
+    "aware_thu_fill_shares": 55114,
+    "aware_thu_market_closed_rejects": 0,
+    "blind_fri_ghost_day": true,
+    "blind_thu_end_exposure_error_pct": 16.31,
+    "blind_thu_fill_shares": 27529,
+    "blind_thu_market_closed_rejects": 98,
+    "thu_intended_shares": 55225
+  },
+  "digests": {
+    "HK": "724bd101fa35",
+    "US": "0caaa27d8b8f"
+  },
+  "jobs_total": 50,
+  "note": "HK sessions are assumed=True: R6 lists the 2026 holidays with 'include'",
+  "settlement_naive_wrong": 4,
+  "settlement_rows": 8,
+  "wrong_firings_by_job": {
+    "HK close snapshot": 2,
+    "HK end-of-day reconcile": 2,
+    "US MOC submit (NYSE cutoff 15:50)": 2,
+    "US end-of-day reconcile": 2,
+    "US pre-open submit": 1
+  },
+  "wrong_total": 9
+}

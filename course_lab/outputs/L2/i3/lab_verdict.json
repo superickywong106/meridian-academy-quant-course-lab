@@ -1,0 +1,231 @@
+{
+  "candidate": "lab_mom_21d_neutral_tradable",
+  "pre_registered": "yes: fixed before the grid ran (see the docstring)",
+  "headline": "lab_mom_21d_neutral_tradable net Sharpe   0.53  gross   0.88  market  0.50  N=8",
+  "policy": {
+    "name": "policy-v1",
+    "frozen_on": "2026-10-26",
+    "file": "course_lab/demos/i2_6_policy_v1.yaml"
+  },
+  "verdict": "HOLD",
+  "failed_gates": [
+    "DSR >= 0.95 (N from registry)",
+    "95% CI lower bound > 0",
+    "t-statistic >= 3.0"
+  ],
+  "n_gates_passed": 7,
+  "n_gates": 10,
+  "gates": [
+    {
+      "kind": "kill",
+      "gate": "headline net Sharpe >= baseline",
+      "threshold": 0.5,
+      "value": 0.5277,
+      "passed": true
+    },
+    {
+      "kind": "kill",
+      "gate": "CPCV 5th-percentile path Sharpe > 0",
+      "threshold": 0.0,
+      "value": 0.9769,
+      "passed": true
+    },
+    {
+      "kind": "kill",
+      "gate": "lag retention (+1 day) >= 0.75",
+      "threshold": 0.75,
+      "value": 1.1083,
+      "passed": true
+    },
+    {
+      "kind": "promote",
+      "gate": "CPCV median path Sharpe >= baseline",
+      "threshold": 0.5,
+      "value": 0.9769,
+      "passed": true
+    },
+    {
+      "kind": "promote",
+      "gate": "DSR >= 0.95 (N from registry)",
+      "threshold": 0.95,
+      "value": 0.6311,
+      "passed": false
+    },
+    {
+      "kind": "promote",
+      "gate": "PBO <= 0.20",
+      "threshold": 0.2,
+      "value": 0.1014,
+      "passed": true
+    },
+    {
+      "kind": "promote",
+      "gate": "95% CI lower bound > 0",
+      "threshold": 0.0,
+      "value": -0.0426,
+      "passed": false
+    },
+    {
+      "kind": "promote",
+      "gate": "net Sharpe at 2x costs > 0",
+      "threshold": 0.0,
+      "value": 0.1765,
+      "passed": true
+    },
+    {
+      "kind": "promote",
+      "gate": "t-statistic >= 3.0",
+      "threshold": 3.0,
+      "value": 1.828,
+      "passed": false
+    },
+    {
+      "kind": "promote",
+      "gate": "pre-registered confirmation passed",
+      "threshold": 1.0,
+      "value": 1.0,
+      "passed": true
+    }
+  ],
+  "evidence": {
+    "headline_net_sharpe": 0.5277,
+    "ci_lo": -0.0426,
+    "ci_hi": 1.0808,
+    "t_stat": 1.828,
+    "n_trials_registry": 32,
+    "sr0": 0.4311,
+    "dsr": 0.6311,
+    "pbo": 0.1014,
+    "cpcv_paths": 36,
+    "cpcv_median": 0.9769,
+    "cpcv_p5": 0.9769,
+    "cpcv_p95": 0.9769,
+    "net_sharpe_2x_costs": 0.1765,
+    "net_sharpe_lag_plus_1": 0.5849,
+    "lag_retention": 1.1083,
+    "confirmation_median": 0.3989,
+    "confirmation_share_positive": 1.0,
+    "confirmation_passed": true
+  },
+  "bootstrap": {
+    "se": 0.286,
+    "block_len": 14,
+    "n_boot": 5000,
+    "p_below_zero": 0.036
+  },
+  "cpcv_path_sharpes_min_max": [
+    0.977,
+    0.977
+  ],
+  "confirmation_markets": {
+    "seeds": "101-110",
+    "net_sharpes": [
+      0.02,
+      0.42,
+      0.97,
+      0.1,
+      0.38,
+      0.17,
+      1.1,
+      1.19,
+      0.58,
+      0.08
+    ],
+    "market_sharpe_median": 0.45
+  },
+  "gross": {
+    "sharpe": 0.88,
+    "cagr_pct": 7.7,
+    "vol_pct": 8.9,
+    "max_dd_pct": -18.3,
+    "longest_underwater_days": 423,
+    "final_wealth": 2.444
+  },
+  "net": {
+    "sharpe": 0.53,
+    "cagr_pct": 4.4,
+    "vol_pct": 9.0,
+    "max_dd_pct": -19.5,
+    "longest_underwater_days": 533,
+    "final_wealth": 1.68
+  },
+  "market": {
+    "sharpe": 0.5,
+    "cagr_pct": 7.5,
+    "vol_pct": 17.4,
+    "max_dd_pct": -46.9,
+    "longest_underwater_days": 922,
+    "final_wealth": 2.372
+  },
+  "naive_course1_book": {
+    "net_sharpe": 0.54,
+    "gross_sharpe": 1.32,
+    "turnover_x": 38.7
+  },
+  "lab_audits": {
+    "exposures": {
+      "largest_net_sector_bet_pct": 2.2,
+      "beta": 0.098,
+      "size_exposure_z": 0.36,
+      "momentum_exposure_z": 2.9,
+      "threshold": "sector bet < 5.0% and |beta| < 0.15",
+      "passed": true
+    },
+    "leakage": {
+      "feature_perturbation_gap": 0.0,
+      "pipeline_truncation_gap": 0.0,
+      "pipeline_truncation_passed": true,
+      "passed": true
+    },
+    "random_books": {
+      "n": 40,
+      "median": 0.16,
+      "p95": 0.32,
+      "max": 0.45,
+      "share_at_or_above_strategy": 0.0,
+      "candidate_net_sharpe": 0.53,
+      "passed": true
+    }
+  },
+  "audits": {
+    "momentum_120_5": {
+      "feature_perturbation_gap": 0.0,
+      "pipeline_truncation_gap": 0.0,
+      "pipeline_truncation_passed": true
+    },
+    "lab_mom_21d_neutral_tradable": {
+      "feature_perturbation_gap": 0.0,
+      "pipeline_truncation_gap": 0.0,
+      "pipeline_truncation_passed": true
+    },
+    "lab_mom_21d_leaky_neutral_tradable": {
+      "feature_perturbation_gap": 0.0,
+      "pipeline_truncation_gap": 0.027777777777777776,
+      "pipeline_truncation_passed": false
+    }
+  },
+  "trial_counter": {
+    "pre_lab": {
+      "I3.1 rebalance intervals (momentum)": 7,
+      "I3.3 order-of-operations pipelines": 7,
+      "I3.4 score-to-weight mappings": 7
+    },
+    "pre_lab_total": 21,
+    "lab_factory_runs": 11,
+    "n_total": 32,
+    "registry_rows": 11,
+    "registry_verify": "11 rows, chain intact",
+    "rows_anchor": 11
+  },
+  "seeded_leak": {
+    "strategy": "lab_mom_21d_leaky_neutral_tradable",
+    "feature_perturbation_gap": 0.0,
+    "pipeline_truncation_gap": 0.027777777777777776,
+    "pipeline_truncation_passed": false,
+    "gross_sharpe": 1.01,
+    "net_sharpe": 0.7,
+    "clean_twin_gross_sharpe": 0.88,
+    "clean_twin_net_sharpe": 0.53
+  },
+  "ablation_note": "the 2 x 2 x 2 factorial at 5 and 21 days is in lab_ladder.csv"
+}

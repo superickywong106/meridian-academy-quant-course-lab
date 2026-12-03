@@ -1,0 +1,111 @@
+{
+  "rule": "equal-weight the 100 stocks with the highest ADV; long-only; point-in-time universe; gross; T+1 open (the lab's engine)",
+  "lifetime": "score = each stock's mean ADV over its WHOLE listed life (includes the future)",
+  "trailing": "score = mean ADV over the 60 trading days ending at t",
+  "seed3": {
+    "seed": 3,
+    "lifetime_sharpe": 0.71,
+    "lifetime_cagr_pct": 12.3,
+    "trailing_sharpe": 0.5,
+    "trailing_cagr_pct": 7.8,
+    "sharpe_gap": 0.21,
+    "cagr_gap_pct": 4.5
+  },
+  "n_universes": 8,
+  "universes_where_lifetime_beats_trailing": 8,
+  "sharpe_gap_range": [
+    0.19,
+    0.31
+  ],
+  "cagr_gap_range_pct": [
+    3.3,
+    5.8
+  ],
+  "truncation_test": {
+    "cut_day_index": 1000,
+    "lifetime": {
+      "names_picked_at_cut_day": 100,
+      "names_that_differ": 17,
+      "identical": false
+    },
+    "trailing": {
+      "names_picked_at_cut_day": 100,
+      "names_that_differ": 0,
+      "identical": true
+    }
+  },
+  "per_seed": [
+    {
+      "seed": 3,
+      "lifetime_sharpe": 0.71,
+      "lifetime_cagr_pct": 12.3,
+      "trailing_sharpe": 0.5,
+      "trailing_cagr_pct": 7.8,
+      "sharpe_gap": 0.21,
+      "cagr_gap_pct": 4.5
+    },
+    {
+      "seed": 1,
+      "lifetime_sharpe": 0.93,
+      "lifetime_cagr_pct": 17.3,
+      "trailing_sharpe": 0.68,
+      "trailing_cagr_pct": 11.7,
+      "sharpe_gap": 0.25,
+      "cagr_gap_pct": 5.6
+    },
+    {
+      "seed": 2,
+      "lifetime_sharpe": 1.25,
+      "lifetime_cagr_pct": 20.6,
+      "trailing_sharpe": 0.94,
+      "trailing_cagr_pct": 14.8,
+      "sharpe_gap": 0.31,
+      "cagr_gap_pct": 5.8
+    },
+    {
+      "seed": 4,
+      "lifetime_sharpe": 0.69,
+      "lifetime_cagr_pct": 11.3,
+      "trailing_sharpe": 0.48,
+      "trailing_cagr_pct": 7.3,
+      "sharpe_gap": 0.21,
+      "cagr_gap_pct": 4.0
+    },
+    {
+      "seed": 5,
+      "lifetime_sharpe": 0.53,
+      "lifetime_cagr_pct": 8.8,
+      "trailing_sharpe": 0.28,
+      "trailing_cagr_pct": 3.7,
+      "sharpe_gap": 0.25,
+      "cagr_gap_pct": 5.1
+    },
+    {
+      "seed": 6,
+      "lifetime_sharpe": 0.46,
+      "lifetime_cagr_pct": 7.1,
+      "trailing_sharpe": 0.25,
+      "trailing_cagr_pct": 3.0,
+      "sharpe_gap": 0.21,
+      "cagr_gap_pct": 4.1
+    },
+    {
+      "seed": 7,
+      "lifetime_sharpe": 0.52,
+      "lifetime_cagr_pct": 7.6,
+      "trailing_sharpe": 0.31,
+      "trailing_cagr_pct": 3.8,
+      "sharpe_gap": 0.21,
+      "cagr_gap_pct": 3.8
+    },
+    {
+      "seed": 8,
+      "lifetime_sharpe": 0.55,
+      "lifetime_cagr_pct": 8.1,
+      "trailing_sharpe": 0.36,
+      "trailing_cagr_pct": 4.8,
+      "sharpe_gap": 0.19,
+      "cagr_gap_pct": 3.3
+    }
+  ]
+}

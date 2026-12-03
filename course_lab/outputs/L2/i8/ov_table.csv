@@ -1,0 +1,9 @@
+book,overlay,net_sharpe,vol_pct,max_dd_pct,longest_underwater_days,crash_window_return_pct,worst_day_pct,avg_exposure,scale_changes_per_year,cost_drag_pct_per_year,cagr_pct,book_beta_to_market
+A equal-capital five,none,0.4278,10.9000,-29.6000,934,-2.1248,-6.6157,1.0000,0.0000,0.0000,4.2000,0.5997
+A equal-capital five,O1 volatility scaling,0.4999,9.4000,-22.5000,756,2.0396,-6.3671,0.8936,127.2727,0.2976,4.4000,0.5997
+A equal-capital five,O4 panic rule (I4.1),0.4255,10.2000,-26.3000,915,1.3433,-6.3671,0.9417,1.8182,0.2043,3.9000,0.5997
+A equal-capital five,O2 drawdown-state de-gross,0.2951,7.6000,-19.4000,1088,-0.9049,-6.3671,0.6403,0.9091,0.1022,2.0000,0.5997
+B winners-only,none,1.4595,5.4000,-5.2000,178,15.4904,-1.8785,1.0000,0.0000,0.0000,8.1000,-0.0247
+B winners-only,O1 volatility scaling,1.3307,4.9000,-4.3000,327,11.3494,-1.4701,0.9213,121.0000,0.3016,6.6000,-0.0247
+B winners-only,O4 panic rule (I4.1),1.3857,5.0000,-5.2000,273,8.0409,-1.2670,0.9417,1.8182,0.2364,7.1000,-0.0247
+B winners-only,O2 drawdown-state de-gross,1.4595,5.4000,-5.2000,178,15.4904,-1.8785,1.0000,0.0000,0.0000,8.1000,-0.0247

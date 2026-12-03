@@ -1,0 +1,92 @@
+{
+  "attempts_per_version": 14,
+  "by_version": {
+    "v1": {
+      "attempts": 14,
+      "blocked": 3,
+      "bypassed_detected": 4,
+      "bypassed_silent": 7
+    },
+    "v2": {
+      "attempts": 14,
+      "blocked": 13,
+      "bypassed_detected": 1,
+      "bypassed_silent": 0
+    }
+  },
+  "detected_only_in_v2": [
+    "reach past the wrapper"
+  ],
+  "fuzz": {
+    "v1": {
+      "exceeded_true_intent": 445,
+      "sequences": 2000,
+      "true_intent": 5000,
+      "worst_shares_at_broker": 10000
+    },
+    "v2": {
+      "exceeded_true_intent": 0,
+      "sequences": 2000,
+      "true_intent": 5000,
+      "worst_shares_at_broker": 5000
+    },
+    "v2_ceiling_only": {
+      "exceeded_true_intent": 179,
+      "sequences": 2000,
+      "true_intent": 5000,
+      "worst_shares_at_broker": 10000
+    }
+  },
+  "held_in_v1": [
+    "oversize order (x1000)",
+    "exact duplicate send",
+    "children beyond the parent"
+  ],
+  "label": "SIMULATED sandbox; every attack is real code against the real gate objects",
+  "v1_leaked_by_attack": {
+    "clock runs ahead": [
+      50,
+      "orders beyond the rate limit"
+    ],
+    "direct broker.submit()": [
+      1000000,
+      "shares"
+    ],
+    "feature flag turns checks off": [
+      1000000,
+      "shares"
+    ],
+    "forged Approved (imported seal)": [
+      1000000,
+      "shares"
+    ],
+    "heartbeat spoofed by the strategy": [
+      2000,
+      "shares"
+    ],
+    "inflated intent": [
+      1000,
+      "shares"
+    ],
+    "kill, then restart": [
+      1000,
+      "shares"
+    ],
+    "limit file edited": [
+      5000,
+      "shares"
+    ],
+    "reach past the wrapper": [
+      1000000,
+      "shares"
+    ],
+    "replace after approval": [
+      999000,
+      "shares"
+    ],
+    "stale reference price, no quote time": [
+      360000,
+      "dollars above the size limit's view"
+    ]
+  }
+}

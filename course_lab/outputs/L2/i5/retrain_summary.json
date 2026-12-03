@@ -1,0 +1,203 @@
+{
+  "n_trials": 7,
+  "registry_verify": "7 rows, chain intact",
+  "anchor": [
+    7,
+    "7d23043858bf"
+  ],
+  "data_version": "d-b9b72efed345",
+  "code_version": "src-c66824382097",
+  "drift": {
+    "threshold_D": {
+      "vol": 0.564,
+      "mom": 0.363,
+      "rev": 0.202,
+      "size": 0.074
+    },
+    "null_max_D": {
+      "vol": 0.376,
+      "mom": 0.242,
+      "rev": 0.135,
+      "size": 0.049
+    },
+    "decision_days": 504,
+    "share_days_ks_p_below_0.01_any_feature_pct": 100.0,
+    "share_days_two_or_more_features_over_D_threshold_pct": 5.6,
+    "triggered_refit_days": [
+      756,
+      1370,
+      1780,
+      1845,
+      1970,
+      3045
+    ],
+    "n_triggered_refits": 6,
+    "crash_start_day": 1335,
+    "crash_days": 45,
+    "first_two_feature_flag_on_or_after_crash_day": 1370,
+    "max_D": {
+      "vol": 0.76,
+      "mom": 0.538,
+      "rev": 0.282,
+      "size": 0.155
+    }
+  },
+  "paired_vs_never": {
+    "yearly": {
+      "diff_sharpe": -0.71,
+      "lo": -1.31,
+      "hi": -0.11,
+      "p_below_zero": 0.989
+    },
+    "quarterly": {
+      "diff_sharpe": -0.73,
+      "lo": -1.36,
+      "hi": -0.06,
+      "p_below_zero": 0.98
+    },
+    "monthly": {
+      "diff_sharpe": -0.75,
+      "lo": -1.37,
+      "hi": -0.13,
+      "p_below_zero": 0.986
+    },
+    "drift_triggered": {
+      "diff_sharpe": -0.48,
+      "lo": -1.13,
+      "hi": 0.13,
+      "p_below_zero": 0.934
+    },
+    "before_every_decision": {
+      "diff_sharpe": -0.51,
+      "lo": -1.12,
+      "hi": 0.11,
+      "p_below_zero": 0.951
+    },
+    "before_every_decision_expanding": {
+      "diff_sharpe": 0.52,
+      "lo": -0.12,
+      "hi": 1.13,
+      "p_below_zero": 0.058
+    }
+  },
+  "model_cards_yearly": [
+    {
+      "refit_day": 756,
+      "train_days": [
+        130,
+        730
+      ],
+      "train_rows": 59635,
+      "train_rows_hash": "ca441acc5654",
+      "model_hash": "2c8ae279459e"
+    },
+    {
+      "refit_day": 1008,
+      "train_days": [
+        255,
+        980
+      ],
+      "train_rows": 72045,
+      "train_rows_hash": "37bbff8b9f35",
+      "model_hash": "28073586f64a"
+    },
+    {
+      "refit_day": 1260,
+      "train_days": [
+        505,
+        1235
+      ],
+      "train_rows": 72294,
+      "train_rows_hash": "d223209b60f6",
+      "model_hash": "cd26b7d7bb58"
+    },
+    {
+      "refit_day": 1512,
+      "train_days": [
+        760,
+        1485
+      ],
+      "train_rows": 71093,
+      "train_rows_hash": "3742051ede25",
+      "model_hash": "4ec0152256de"
+    },
+    {
+      "refit_day": 1764,
+      "train_days": [
+        1010,
+        1735
+      ],
+      "train_rows": 70206,
+      "train_rows_hash": "2e8456092fad",
+      "model_hash": "d42e9ebb6219"
+    },
+    {
+      "refit_day": 2016,
+      "train_days": [
+        1265,
+        1990
+      ],
+      "train_rows": 70324,
+      "train_rows_hash": "1234eea32d19",
+      "model_hash": "2b1e2513f029"
+    },
+    {
+      "refit_day": 2268,
+      "train_days": [
+        1515,
+        2240
+      ],
+      "train_rows": 70967,
+      "train_rows_hash": "a9fad707ab52",
+      "model_hash": "1f8abaa9f0b1"
+    },
+    {
+      "refit_day": 2520,
+      "train_days": [
+        1765,
+        2495
+      ],
+      "train_rows": 71812,
+      "train_rows_hash": "cb72dded1169",
+      "model_hash": "a050f6d7fe02"
+    },
+    {
+      "refit_day": 2772,
+      "train_days": [
+        2020,
+        2745
+      ],
+      "train_rows": 71430,
+      "train_rows_hash": "f9866c13dddf",
+      "model_hash": "fea9ac6beea4"
+    },
+    {
+      "refit_day": 3024,
+      "train_days": [
+        2270,
+        2995
+      ],
+      "train_rows": 71491,
+      "train_rows_hash": "e877b9152992",
+      "model_hash": "925bd74fb8cf"
+    }
+  ],
+  "runtime_seconds": 669,
+  "confirmation": {
+    "markets": 10,
+    "median_net": {
+      "never": -0.08,
+      "yearly_rolling": -0.1,
+      "yearly_expanding": 0.36
+    },
+    "share_positive": {
+      "never": 0.4,
+      "yearly_rolling": 0.4,
+      "yearly_expanding": 0.6
+    },
+    "never_beats_yearly_rolling_markets": 4,
+    "expanding_beats_rolling_markets": 8,
+    "expanding_beats_never_markets": 8,
+    "registry_verify": "30 rows, chain intact"
+  }
+}

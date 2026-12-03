@@ -1,0 +1,74 @@
+{
+  "rules": "Buy any stock closing at a new 20-day high; hold 10 trading days; equal weight; long-only; cash otherwise.",
+  "stages": {
+    "A_as_built_by_AI": {
+      "sharpe": 2.47,
+      "cagr_pct": 56.8,
+      "vol_pct": 19.0,
+      "max_dd_pct": -19.5,
+      "longest_underwater_days": 159,
+      "final_wealth": 221.427
+    },
+    "B_fix_lookahead_T+1": {
+      "sharpe": 0.6,
+      "cagr_pct": 9.6,
+      "vol_pct": 18.1,
+      "max_dd_pct": -42.0,
+      "longest_underwater_days": 725,
+      "final_wealth": 2.998
+    },
+    "C_fix_survivorship_PIT": {
+      "sharpe": 0.46,
+      "cagr_pct": 6.9,
+      "vol_pct": 18.1,
+      "max_dd_pct": -47.7,
+      "longest_underwater_days": 1050,
+      "final_wealth": 2.219
+    },
+    "D_add_costs": {
+      "sharpe": 0.01,
+      "cagr_pct": -1.4,
+      "vol_pct": 18.1,
+      "max_dd_pct": -58.1,
+      "longest_underwater_days": 2651,
+      "final_wealth": 0.845
+    },
+    "baseline_market_buy_hold": {
+      "sharpe": 0.5,
+      "cagr_pct": 7.5,
+      "vol_pct": 17.4,
+      "max_dd_pct": -46.9,
+      "longest_underwater_days": 922,
+      "final_wealth": 2.372
+    },
+    "baseline_equal_weight_PIT_net": {
+      "sharpe": 0.4,
+      "cagr_pct": 5.8,
+      "vol_pct": 18.1,
+      "max_dd_pct": -50.3,
+      "longest_underwater_days": 1783,
+      "final_wealth": 1.976
+    }
+  },
+  "avg_daily_turnover": 0.171,
+  "annual_turnover_x": 43.1,
+  "annual_cost_drag_pct": 8.04,
+  "lie_ledger_sharpe": [
+    [
+      "As built by AI (same-bar fill, survivors only, no costs)",
+      2.47
+    ],
+    [
+      "Lie #1 removed: trade at next open (T+1)",
+      0.6
+    ],
+    [
+      "Lie #2 removed: include delisted stocks (point-in-time universe)",
+      0.46
+    ],
+    [
+      "Lie #3 removed: pay spreads (half-spread cost model)",
+      0.01
+    ]
+  ]
+}

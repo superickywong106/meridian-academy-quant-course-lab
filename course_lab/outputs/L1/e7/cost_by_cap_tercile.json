@@ -1,0 +1,60 @@
+{
+  "market_cap_tercile_cutoffs_bn": [
+    1.18,
+    3.86
+  ],
+  "note": "Terciles of market cap over all stock-days in the evaluation window. The planted edges do not depend on size, so the books trade all three thirds about equally.",
+  "results": {
+    "Strategy Zero (breakout 20/10)": {
+      "smallest_third": {
+        "share_of_units_traded_pct": 32.5,
+        "share_of_spread_cost_pct": 55.8,
+        "cost_bps_per_unit_traded": 32.0
+      },
+      "middle_third": {
+        "share_of_units_traded_pct": 33.3,
+        "share_of_spread_cost_pct": 28.4,
+        "cost_bps_per_unit_traded": 15.9
+      },
+      "largest_third": {
+        "share_of_units_traded_pct": 34.2,
+        "share_of_spread_cost_pct": 15.8,
+        "cost_bps_per_unit_traded": 8.7
+      }
+    },
+    "Slow momentum 120/5": {
+      "smallest_third": {
+        "share_of_units_traded_pct": 33.1,
+        "share_of_spread_cost_pct": 56.9,
+        "cost_bps_per_unit_traded": 32.3
+      },
+      "middle_third": {
+        "share_of_units_traded_pct": 32.3,
+        "share_of_spread_cost_pct": 27.3,
+        "cost_bps_per_unit_traded": 15.9
+      },
+      "largest_third": {
+        "share_of_units_traded_pct": 34.6,
+        "share_of_spread_cost_pct": 15.8,
+        "cost_bps_per_unit_traded": 8.6
+      }
+    },
+    "5-day reversal": {
+      "smallest_third": {
+        "share_of_units_traded_pct": 34.1,
+        "share_of_spread_cost_pct": 57.5,
+        "cost_bps_per_unit_traded": 32.3
+      },
+      "middle_third": {
+        "share_of_units_traded_pct": 33.0,
+        "share_of_spread_cost_pct": 27.5,
+        "cost_bps_per_unit_traded": 16.0
+      },
+      "largest_third": {
+        "share_of_units_traded_pct": 32.9,
+        "share_of_spread_cost_pct": 14.9,
+        "cost_bps_per_unit_traded": 8.7
+      }
+    }
+  }
+}

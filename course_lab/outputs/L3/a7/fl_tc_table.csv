@@ -1,0 +1,10 @@
+book,label,tc_mean,tc_rel,ir_mean,ir_ratio_to_optimum,ir_ratio_se
+ref,"Unconstrained optimum (alpha / variance), dollar-neutral",0.901958,1,1.00907,1,0
+decile,"Decile long-short, equal weight",0.609169,0.675385,0.995176,0.986232,0.0598412
+decile_buffer,Decile long-short with exit buffer 1.0 (desk rule),0.513599,0.569427,0.917699,0.909451,0.0557776
+turncap50,"Unconstrained, turnover cap 50% of gross per rebalance",0.896945,0.994443,1.02129,1.01211,0.00757783
+turncap25,"Unconstrained, turnover cap 25% of gross per rebalance",0.766252,0.849543,1.03353,1.02424,0.0415749
+turncap10,"Unconstrained, turnover cap 10% of gross per rebalance",0.513191,0.568974,1.02489,1.01567,0.0683209
+longonly0.1,"Long-only vs equal-weight benchmark, active gross 0.1",0.847683,0.939826,0.782038,0.775009,0.0383953
+longonly0.5,"Long-only vs equal-weight benchmark, active gross 0.5",0.896363,0.993797,0.995903,0.986952,0.00834628
+longonly2,"Long-only vs equal-weight benchmark, active gross 2",0.837805,0.928874,1.00203,0.993025,0.0202621

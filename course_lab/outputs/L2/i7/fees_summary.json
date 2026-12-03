@@ -1,0 +1,113 @@
+{
+  "as_of": "2026-10-20",
+  "dated_vs_constant": {
+    "const_10bps_cum_drag_pct": 23.219999999999544,
+    "dated_cum_drag_pct": 25.97967857142786,
+    "span": "2021-01-04 to 2026-10-20 (weekdays)",
+    "stamp_13bps_weekdays": 599,
+    "understated_by_pct_of_capital": 2.759678571428317,
+    "units_per_year": 38.7,
+    "weekdays": 1512,
+    "years": 6.0
+  },
+  "hk_bps_per_unit_traded": {
+    "hk_afrc_levy": 0.015,
+    "hk_ccass_settlement_fee": 0.42,
+    "hk_hkex_trading_fee": 0.565,
+    "hk_sfc_levy": 0.27,
+    "hk_stamp_duty": 10.0
+  },
+  "hk_share_of_statutory_lines_that_is_stamp": 0.8873114463176576,
+  "hk_stamp_drag_pct_per_year_momentum_5d": 3.8705967103924515,
+  "missing_lines": [
+    "broker commission",
+    "platform fees",
+    "FX conversion",
+    "exchange access fees and rebates by venue",
+    "borrow and locate fees",
+    "ADR fees",
+    "mainland Stock Connect charges (R6 1.8 lists them [V]; not used here)"
+  ],
+  "rerank": [
+    {
+      "after_hk_afrc_levy": 0.09509609613668438,
+      "after_hk_ccass_settlement_fee": 0.07788250923211268,
+      "after_hk_hkex_trading_fee": 0.10678288786013564,
+      "after_hk_sfc_levy": 0.09571106754405524,
+      "after_hk_stamp_duty": 0.12996579837828676,
+      "book": "momentum_5d",
+      "break_even_spread_multiple_after_hk_lines": 1.1013028962182365,
+      "break_even_spread_multiple_spread_only": 1.701011528103245,
+      "gross_mean_pct": 12.372822889125707,
+      "hk_five_lines_drag_pct": 4.362162492612293,
+      "plus_hk_stamp": 0.12996579837828676,
+      "plus_us_lines_asof_2026_09_30": 0.5367615648480318,
+      "plus_us_lines_asof_2026_10_26": 0.5385441027272058,
+      "rank_after_hk_ccass_settlement_fee": 2,
+      "rank_plus_hk_stamp": 2,
+      "rank_plus_us_lines_asof_2026_10_26": 2,
+      "rank_spread_only": 2,
+      "spread_drag_pct": 7.273803078173333,
+      "spread_only": 0.542814934076234,
+      "turnover_x": 38.705967103924515
+    },
+    {
+      "after_hk_afrc_levy": 0.7514292327204397,
+      "after_hk_ccass_settlement_fee": 0.7427275790116862,
+      "after_hk_hkex_trading_fee": 0.7573357874116516,
+      "after_hk_sfc_levy": 0.7517400670727968,
+      "after_hk_stamp_duty": 0.7690495248930281,
+      "book": "momentum_21d",
+      "break_even_spread_multiple_after_hk_lines": 2.9678003079896946,
+      "break_even_spread_multiple_spread_only": 3.5637691335370176,
+      "gross_mean_pct": 12.687396437693172,
+      "hk_five_lines_drag_pct": 2.121712285756501,
+      "plus_hk_stamp": 0.7690495248930281,
+      "plus_us_lines_asof_2026_09_30": 0.9738748903261438,
+      "plus_us_lines_asof_2026_10_26": 0.9747871960962866,
+      "rank_after_hk_ccass_settlement_fee": 1,
+      "rank_plus_hk_stamp": 1,
+      "rank_plus_us_lines_asof_2026_10_26": 1,
+      "rank_spread_only": 1,
+      "spread_drag_pct": 3.560106157915177,
+      "spread_only": 0.9769301742504227,
+      "turnover_x": 18.826195969445443
+    },
+    {
+      "after_hk_afrc_levy": -0.24514365308906075,
+      "after_hk_ccass_settlement_fee": -0.2551198382462364,
+      "after_hk_hkex_trading_fee": -0.23837359665270502,
+      "after_hk_sfc_levy": -0.2447873444163696,
+      "after_hk_stamp_duty": -0.22495106878045043,
+      "book": "strategy_zero",
+      "break_even_spread_multiple_after_hk_lines": 0.42562596628660293,
+      "break_even_spread_multiple_spread_only": 1.02891002870347,
+      "gross_mean_pct": 8.277200077936163,
+      "hk_five_lines_drag_pct": 4.853196828829487,
+      "plus_hk_stamp": -0.22495106878045043,
+      "plus_us_lines_asof_2026_09_30": 0.009453307464314829,
+      "plus_us_lines_asof_2026_10_26": 0.01040211199643891,
+      "rank_after_hk_ccass_settlement_fee": 3,
+      "rank_plus_hk_stamp": 3,
+      "rank_plus_us_lines_asof_2026_10_26": 3,
+      "rank_spread_only": 3,
+      "spread_drag_pct": 8.044629605142703,
+      "spread_only": 0.012853574317586094,
+      "turnover_x": 43.06297097452961
+    }
+  ],
+  "table_checks": {
+    "lines": 10,
+    "overlaps": 0,
+    "rows": 20,
+    "rows_V": 12,
+    "rows_V_search": 7,
+    "rows_unverified": 1,
+    "rows_with_unknown_start": 5
+  },
+  "us_sell_side_bps_per_unit_sold": {
+    "finra_taf_at_0.000195_per_share": 0.08600626463892368,
+    "section31": 0.20600000000000002
+  },
+  "us_two_lines_drag_pct_per_year_momentum_5d_asof_2026_09_30": 0.05651192436627028
+}

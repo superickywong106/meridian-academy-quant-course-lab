@@ -1,0 +1,9 @@
+drill,flag_write_sim_time,first_gate_refusal_sim_time,minutes_flag_to_first_refusal,supervisor_cancel_sim_time,minutes_flag_to_cancel_all,cancels_requested,orders_cancelled_in_run,refused_by_code,refused_total,gross_shares_before_kill,gross_shares_at_end,days_to_flat,nav_end,children_sent,fills,vetoed_name_days,recon_break_days
+D0_no_kill,,,,,,0,18,{},0,91418,109383,,931088,1715,6724,24,0
+D1_halt,2017-12-18T14:50:00+00:00,2017-12-18T16:06:30+00:00,76.5,2017-12-18T14:54:00+00:00,4,14,24,"{""KILL_FLAG_HALT"": 10478}",10478,91418,92815,,930133,972,4454,17,0
+D2_reduce_only,2017-12-18T14:50:00+00:00,2017-12-18T16:06:30+00:00,76.5,2017-12-18T14:54:00+00:00,4,14,41,"{""KILL_FLAG_REDUCE_ONLY"": 149}",149,91418,0,2,953582,1533,7499,17,0
+D3_reduce_only_book_ignores_flag,2017-12-18T14:50:00+00:00,2017-12-18T16:06:30+00:00,76.5,2017-12-18T14:54:00+00:00,4,14,24,"{""KILL_FLAG_REDUCE_ONLY"": 5074}",5074,91418,64900,,936658,1280,5307,24,0
+D4_flag_file_deleted,2017-12-18T14:50:00+00:00,2017-12-18T16:06:30+00:00,76.5,2017-12-18T14:54:00+00:00,4,14,24,"{""FLAG_MISSING"": 10182}",10182,91418,92815,,930133,972,4454,17,0
+D5_flag_file_corrupted,2017-12-18T14:50:00+00:00,2017-12-18T16:06:30+00:00,76.5,2017-12-18T14:54:00+00:00,4,14,24,"{""FLAG_UNREADABLE"": 10182}",10182,91418,92815,,930133,972,4454,17,0
+D6_model_hash_mismatch,2017-12-18T14:50:00+00:00,2017-12-18T16:06:30+00:00,76.5,2017-12-18T14:54:00+00:00,4,14,24,"{""MODEL_HASH"": 10208}",10208,91418,92815,,930133,972,4454,24,0
+D7_llm_off_only,2017-12-18T14:50:00+00:00,,,,,0,18,{},0,91418,110860,,927096,1697,6577,17,0

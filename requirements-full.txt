@@ -1,0 +1,38 @@
+# OPTIONAL / BEST-EFFORT later-lesson libraries.
+#
+# This is NOT a locked "one environment for Courses 1–3". Many packages below
+# are unpinned (you get whatever is latest-compatible at install time). It also
+# does not satisfy lesson run comments that pin a different version — in
+# particular, installing this file plus `python3 course_lab/...` does NOT
+# satisfy Course 1 DuckDB scripts that ask for duckdb==1.5.6 (see README).
+#
+# Prefer a lesson's own `uv run --with ...` comment or a separate venv when
+# a run comment specifies versions. Keep requirements.txt for the core
+# Course 1 / l1_experiments.py path.
+#
+# Core pins (same as requirements.txt):
+numpy==2.5.4
+pandas==3.0.5
+#
+# Pins taken from I9 / later-lesson run comments (DuckDB recipe B = 2.0.0):
+duckdb==2.0.0
+pyarrow==26.0.0
+pandera==0.34.1
+pydantic==2.14.1
+#
+# Commonly required, unpinned in many run comments:
+scipy
+scikit-learn
+statsmodels
+pyyaml
+pytest
+hypothesis
+polars
+quantstats
+arch
+pytz
+#
+# Heavier extras (torch, lightgbm, cvxpy, arcticdb, and similar) are NOT in
+# this file. If a later lesson needs them, install them in a separate step
+# from requirements-extras-heavy.txt (opt-in) or follow that lesson's
+# `uv run --with ...` comment.

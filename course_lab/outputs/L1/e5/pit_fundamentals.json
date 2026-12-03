@@ -1,0 +1,102 @@
+{
+  "label": "SYNTHETIC earnings extension built inside e5_pit_fundamentals.py; the Ground-Truth Market has no fundamentals",
+  "parameters": {
+    "quarter_days": 63,
+    "lag_lo": 20,
+    "lag_hi": 35,
+    "p_restate": 0.12,
+    "restate_lo": 40,
+    "restate_hi": 120,
+    "jump_per_sigma": 0.02,
+    "report_time": "16:30"
+  },
+  "canonical_earnings_seed": 2,
+  "seed_rule": "the world (of seeds 1-20) whose honest first-reported Sharpe is closest to the 20-world mean",
+  "table": {
+    "stock_quarters": 25283,
+    "stocks": 769,
+    "restated_quarters": 2879,
+    "restated_share_pct": 11.4,
+    "report_lag_trading_days": {
+      "min": 20,
+      "median": 27,
+      "max": 35
+    }
+  },
+  "canonical_world_gross_results_t1_open_decile_long_short": {
+    "honest_first_reported": {
+      "sharpe": -0.03,
+      "cagr_pct": -0.5,
+      "vol_pct": 7.1,
+      "max_dd_pct": -37.5,
+      "longest_underwater_days": 1826,
+      "final_wealth": 0.943,
+      "annual_turnover_x": 15.0
+    },
+    "honest_latest_vintage": {
+      "sharpe": 0.0,
+      "cagr_pct": -0.2,
+      "vol_pct": 7.1,
+      "max_dd_pct": -37.4,
+      "longest_underwater_days": 1826,
+      "final_wealth": 0.973,
+      "annual_turnover_x": 15.3
+    },
+    "join_on_period_end": {
+      "sharpe": 3.31,
+      "cagr_pct": 28.8,
+      "vol_pct": 7.7,
+      "max_dd_pct": -8.4,
+      "longest_underwater_days": 118,
+      "final_wealth": 20.799,
+      "annual_turnover_x": 14.6
+    },
+    "join_latest_value": {
+      "sharpe": 0.22,
+      "cagr_pct": 1.3,
+      "vol_pct": 6.9,
+      "max_dd_pct": -25.9,
+      "longest_underwater_days": 2054,
+      "final_wealth": 1.168,
+      "annual_turnover_x": 14.9
+    }
+  },
+  "twenty_worlds_gross_sharpe_summary": {
+    "honest_first_reported": {
+      "mean": -0.0,
+      "sd": 0.35,
+      "min": -0.56,
+      "max": 0.83
+    },
+    "honest_latest_vintage": {
+      "mean": 0.01,
+      "sd": 0.34,
+      "min": -0.5,
+      "max": 0.9
+    },
+    "join_on_period_end": {
+      "mean": 3.67,
+      "sd": 0.3,
+      "min": 3.22,
+      "max": 4.23
+    },
+    "join_latest_value": {
+      "mean": 0.27,
+      "sd": 0.35,
+      "min": -0.35,
+      "max": 1.21
+    }
+  },
+  "as_of_trap": {
+    "stock_days_with_a_value": 1490469,
+    "stock_days_where_latest_published_row_is_not_latest_quarter": 69319,
+    "share_pct": 4.65,
+    "old_quarters_restated_after_the_next_quarter_was_published": 2052
+  },
+  "event_study_peak": {
+    "day_after_report": 1,
+    "bps": 563.5,
+    "high_bps": 284.6,
+    "low_bps": -279.0
+  }
+}

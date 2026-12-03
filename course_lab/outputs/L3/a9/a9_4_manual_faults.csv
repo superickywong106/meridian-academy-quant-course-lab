@@ -1,0 +1,4 @@
+fault,control_removed_in_naive,injected_events,desk_peak_exposure_error_pct,desk_end_exposure_error_pct,what_the_runbook_says
+duplicate_fill_new_exec_id,auto_resync,338,1.73,0.07,"a duplicate fill arrives under a NEW execution id: reconcile against the broker's file, adjust by a logged correction, do not trade until the books agree"
+lost_ack_new_id_retry_BUG,none,97,0.09,0,"a retry went out under a new client id after a lost ack: stop the retry loop, cancel the twin, count what was sent versus intended"
+short_recall_buy_in,auto_resync,1,4.42,4.42,"the lender recalled a short: cover or locate a replacement at the next session, log the forced buy-in, check the borrow list"

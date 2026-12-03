@@ -1,0 +1,145 @@
+{
+  "book": {
+    "rule": "Rank stocks on return from t-125 to t-5; long top 10%, short bottom 10%; rebalance weekly; trade next open.",
+    "gross": {
+      "sharpe": 1.32,
+      "cagr_pct": 12.7,
+      "vol_pct": 9.4,
+      "max_dd_pct": -10.8,
+      "longest_underwater_days": 273,
+      "final_wealth": 4.187
+    },
+    "net": {
+      "sharpe": 0.54,
+      "cagr_pct": 4.8,
+      "vol_pct": 9.4,
+      "max_dd_pct": -16.0,
+      "longest_underwater_days": 724,
+      "final_wealth": 1.749
+    },
+    "annual_turnover_x": 38.7,
+    "cost_drag_pct_per_year_1x": 7.27
+  },
+  "deciles": {
+    "annualised_return_pct": [
+      -2.13,
+      4.9,
+      9.86,
+      9.95,
+      7.57,
+      6.84,
+      9.33,
+      7.78,
+      10.57,
+      11.69
+    ],
+    "standard_error_pct": [
+      5.89,
+      5.7,
+      5.64,
+      5.63,
+      5.5,
+      5.61,
+      5.56,
+      5.66,
+      5.63,
+      5.76
+    ],
+    "n_weeks": 604,
+    "all_stock_average_pct": 7.64,
+    "top_minus_bottom_pct": 13.82,
+    "top_above_average_pct": 4.05,
+    "bottom_below_average_pct": 9.77,
+    "share_of_spread_from_short_side_pct": 70.7,
+    "deciles_2_to_9_range_pct": [
+      4.9,
+      10.57
+    ]
+  },
+  "absolute_vs_relative": {
+    "absolute_up_over_120_days_long_only_gross": {
+      "sharpe": 0.49,
+      "cagr_pct": 7.6,
+      "max_dd_pct": -43.8,
+      "corr_with_market": 0.972,
+      "beta": 1.01
+    },
+    "absolute_net": {
+      "sharpe": 0.16,
+      "cagr_pct": 1.3,
+      "max_dd_pct": -54.2,
+      "corr_with_market": 0.972,
+      "beta": 1.01
+    },
+    "ranking_long_short_gross": {
+      "sharpe": 1.32,
+      "cagr_pct": 12.7,
+      "max_dd_pct": -10.8,
+      "corr_with_market": 0.035,
+      "beta": 0.019
+    },
+    "ranking_long_short_net": {
+      "sharpe": 0.54,
+      "cagr_pct": 4.8,
+      "max_dd_pct": -16.0,
+      "corr_with_market": 0.035,
+      "beta": 0.019
+    },
+    "long_leg_only_gross": {
+      "sharpe": 0.55,
+      "cagr_pct": 9.0,
+      "max_dd_pct": -40.6,
+      "corr_with_market": 0.942,
+      "beta": 1.031
+    },
+    "short_leg_only_gross": {
+      "sharpe": 0.1,
+      "cagr_pct": 0.1,
+      "max_dd_pct": -46.1,
+      "corr_with_market": -0.921,
+      "beta": -1.012
+    }
+  },
+  "concentration": {
+    "names_per_side_avg": [
+      48.5,
+      48.5
+    ],
+    "gross_exposure": 2.0,
+    "net_dollar_exposure": 0.001,
+    "effective_number_of_long_names": 48.5,
+    "largest_sector_share_of_long_leg_avg_pct": 23.1,
+    "largest_sector_share_of_long_leg_max_pct": 54.2,
+    "largest_universe_sector_share_avg_pct": 13.1,
+    "largest_net_sector_bet_avg_pct_of_capital": 22.8,
+    "largest_net_sector_bet_max_pct_of_capital": 54.2,
+    "most_concentrated_date": {
+      "year": "Y05",
+      "day_of_year": 96,
+      "sector_with_most": 4,
+      "share_pct": 54.2,
+      "universe_share_of_that_sector_pct": 10.4
+    }
+  },
+  "hidden_beta": {
+    "full_sample_beta_ls_gross": 0.019,
+    "full_sample_corr_ls_gross": 0.035,
+    "rolling_252d_beta_min": -0.26,
+    "rolling_252d_beta_max": 0.3,
+    "beta_in_the_252_days_before_the_crash": -0.2,
+    "crash_window_return_pct": {
+      "ranking_long_short_gross": 23.5,
+      "absolute_long_only_gross": -9.6,
+      "market": -12.3
+    },
+    "note": "One crash is one observation. Real momentum books are known to suffer in sharp rebounds after crashes (R5 F050, FACT-TBC); this simulator's crash has no rebound."
+  },
+  "alignment_trap": {
+    "hurried_factor_spread_honest_pct_per_year": 12.2,
+    "hurried_factor_spread_misaligned_pct_per_year": 169.8,
+    "proper_factor_spread_honest_pct_per_year": 13.8,
+    "proper_factor_spread_misaligned_pct_per_year": 7.3,
+    "meaning": "misaligned = the factor at close t is joined to the 5 days ENDING at t instead of the 5 days after t"
+  },
+  "n_variants_tried": 1
+}

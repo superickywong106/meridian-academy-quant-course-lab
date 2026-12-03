@@ -1,0 +1,27 @@
+{
+  "fixed_clock": "2026-11-04T00:00:00Z",
+  "honest_net_sharpe_1x": {
+    "gru_window": -0.15,
+    "lightgbm_4_named_features": 0.08,
+    "lightgbm_window": -0.86,
+    "ridge_window": -0.24
+  },
+  "label": "Ground-Truth Market seed 3, SIMULATED",
+  "label_days": 21,
+  "registry_anchor": [
+    19,
+    "f9a05663e5aa"
+  ],
+  "registry_verify": "19 rows, chain intact",
+  "scored_rows": 243335,
+  "trials_registered": 19,
+  "versions": {
+    "device": "cpu",
+    "numpy": "2.5.4",
+    "python": "3.12.3",
+    "scikit_learn": "1.9.1",
+    "threads": 1,
+    "torch": "2.15.0"
+  },
+  "window_days": 60
+}

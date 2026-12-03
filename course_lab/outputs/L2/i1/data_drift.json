@@ -1,0 +1,49 @@
+{
+  "scenario": "simulated vendor restatement: final-day return of distress delistings -50% -> -30%",
+  "cells_restated": 151,
+  "cells_changed_in_r": 151,
+  "cells_total": 1638000,
+  "runs": [
+    {
+      "strategy": "breakout_20_10",
+      "config_hash_monday": "1ae1d3ab9ba7",
+      "config_hash_friday": "1ae1d3ab9ba7",
+      "data_version_monday": "d-b9b72efed345",
+      "data_version_friday": "d-5657d910f5c8",
+      "net_sharpe_monday": 0.01,
+      "net_sharpe_friday": 0.01,
+      "gross_sharpe_monday": 0.46,
+      "gross_sharpe_friday": 0.46
+    },
+    {
+      "strategy": "momentum_120_5",
+      "config_hash_monday": "1ae1d3ab9ba7",
+      "config_hash_friday": "1ae1d3ab9ba7",
+      "data_version_monday": "d-b9b72efed345",
+      "data_version_friday": "d-5657d910f5c8",
+      "net_sharpe_monday": 0.54,
+      "net_sharpe_friday": 0.25,
+      "gross_sharpe_monday": 1.32,
+      "gross_sharpe_friday": 1.05
+    }
+  ],
+  "book_side_in_restated_cells": {
+    "breakout_20_10": {
+      "short": 0,
+      "long": 7,
+      "not_held": 144
+    },
+    "momentum_120_5": {
+      "short": 85,
+      "long": 0,
+      "not_held": 66
+    }
+  },
+  "manifest_arrays_that_changed": [
+    "r",
+    "r_id"
+  ],
+  "registry_rows": 4,
+  "same_config_hash_both_runs": true,
+  "data_version_changed": true
+}

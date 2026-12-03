@@ -1,0 +1,5 @@
+fault,day,monitors_fired,first_ticket,first_page,idempotent_store,pnl_error_bps,context_bps,context
+duplicate day (a retry re-loaded one day),2015-11-11,completeness+duplicate_keys,2015-11-11,2015-11-11,retry skipped,-1.1,2.2,"the book's own P&L that day, bps"
+stale quotes (6 days frozen on a held name),2015-11-13,stale_quote,2015-11-16,2015-11-18,"unchanged: bad data, not a pipeline fault",8.36,238,largest cumulative mark error; weight held in bps of NAV
+"+10 sigma bad print on a held name (+23%), then normal",2015-11-24,spike,2015-11-24,none: ticket level,"unchanged: bad data, not a pipeline fault",-55.4,238,one-day P&L error; weight held in bps of NAV
+"x10 bad print on a held name, then normal",2015-11-26,spike,2015-11-26,2015-11-26,"unchanged: bad data, not a pipeline fault",2161.3,238,one-day P&L error; weight held in bps of NAV

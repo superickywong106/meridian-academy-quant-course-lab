@@ -1,0 +1,44 @@
+{
+  "n_events": 25728,
+  "share_post_close_pct": 50.0,
+  "period_end_to_announcement_days": [
+    30,
+    50
+  ],
+  "events_per_stock_per_year": 3.96,
+  "control_shuffled_surprises": {
+    "net_sharpe": -0.29,
+    "gross_sharpe": 0.4
+  },
+  "study": {
+    "reaction_day_0_bps": 416.4,
+    "reaction_day_plus1_bps": 2.5,
+    "avg_after_day_plus1_to_20_bps_per_day": 5.5,
+    "announce_date_day_0_bps": 207.5,
+    "announce_date_day_plus1_bps": 210.7,
+    "period_end_day_0_bps": 1.0,
+    "period_end_max_abs_bps_days_0_to_5": 3.3,
+    "events_used": 8124
+  },
+  "calendar_null": {
+    "n_tests": 18,
+    "best_bucket": "month_06",
+    "best_t": -2.23,
+    "best_mean_bps_vs_rest": -16.1,
+    "naive_p_value": 0.0257,
+    "share_of_shuffles_with_a_best_bucket_at_least_this_good_pct": 36.5,
+    "median_best_t_under_the_null": 2.06,
+    "buckets_with_abs_t_over_2": 1,
+    "expected_over_2_by_chance": 0.9
+  },
+  "feature_perturbation_gap": 0.0,
+  "trial_counter": {
+    "registry_rows": 10,
+    "verify": "10 rows, chain intact",
+    "anchor": [
+      10,
+      "4d5f15f0e471"
+    ]
+  },
+  "finalist": "event_timestamp_hold20_thr1.28"
+}

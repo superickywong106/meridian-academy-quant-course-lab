@@ -1,0 +1,55 @@
+{
+  "biggest_sector": 6,
+  "book_date_index": 3255,
+  "book_gross": {
+    "momentum_book": 2.0,
+    "three_sleeve_book": 1.267
+  },
+  "book_net": {
+    "momentum_book": -0.0,
+    "three_sleeve_book": 0.667
+  },
+  "crash_window_measured_shocks": {
+    "market_beta_coefficient_M": -0.1041,
+    "market_window_return": -0.1232,
+    "momentum_factor_F": -0.001,
+    "names_in_regression": 467,
+    "r2": 0.188
+  },
+  "historical_vs_hypothetical_worst_momentum_book": {
+    "worst_non_replay_all_in_pct": -4.73,
+    "worst_replay_all_in_pct": -5.66
+  },
+  "label": "SIMULATED; synthetic dollars; first-order (delta) P&L; templates, not replays",
+  "market_daily_sigma_calm_years": 0.011442515551208614,
+  "momentum_factor_daily_mean": 0.0001383250963443413,
+  "momentum_factor_daily_sigma_per_unit_z": 0.0014211933997957983,
+  "nav_usd": 50000000.0,
+  "replay_validation_window_start_book": {
+    "momentum_book": {
+      "gap_pts": -5.66,
+      "predicted_pct": 2.7,
+      "realised_pct": 8.36
+    },
+    "three_sleeve_book": {
+      "gap_pts": -0.44,
+      "predicted_pct": -7.16,
+      "realised_pct": -6.72
+    }
+  },
+  "scenarios_over_limit": {
+    "momentum_book": 0,
+    "three_sleeve_book": 0
+  },
+  "stress_limit_pct_nav": 20.0,
+  "worst_scenario": {
+    "momentum_book": {
+      "all_in_pct": -5.66,
+      "scenario": "Worst 10 days of the sample (Course 1 E8.3)"
+    },
+    "three_sleeve_book": {
+      "all_in_pct": -12.41,
+      "scenario": "Worst 10 days of the sample (Course 1 E8.3)"
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "alpha": {
+    "live": 53033.27498935622,
+    "live_fix": 52951.64855423099,
+    "paper": 54163.98816392857
+  },
+  "alpha_pct_of_equity_live": 1.0606654997871243,
+  "as_of": "2026-11-04T00:00:00Z",
+  "beta": {
+    "live": 3554.9135720166487,
+    "live_fix": 3550.043876218895,
+    "paper": 3632.1200285753803
+  },
+  "budget": {
+    "not_filled_pct_of_intended": 5.0,
+    "shortfall_bps_of_traded": 30.0
+  },
+  "equity": 5000000.0,
+  "fix_minus_live_pnl": 1389.352245730348,
+  "live": {
+    "delay_bps": 2.090326047305701,
+    "fill_rate": 0.863134283344643,
+    "filled_shares": 228955,
+    "intended_shares": 265260,
+    "n_fills": 4072,
+    "not_filled_pct_of_intended": 13.686571665535697,
+    "not_filled_usd": -2773.8218493685335,
+    "shortfall_bps_of_traded": 12.003034069451276,
+    "spread_bps": 16.880150706892564,
+    "timing_bps": -6.96744268474699,
+    "traded_notional": 5105675.88927912,
+    "within_budget": false
+  },
+  "live_fix": {
+    "delay_bps": -0.9228803795373651,
+    "fill_rate": 0.9728282928006494,
+    "filled_shares": 266052,
+    "intended_shares": 273483,
+    "n_fills": 9313,
+    "not_filled_pct_of_intended": 2.717170719935058,
+    "not_filled_usd": -2478.4654232293856,
+    "shortfall_bps_of_traded": 8.34017001676061,
+    "spread_bps": 16.969825763589203,
+    "timing_bps": -7.706775367291226,
+    "traded_notional": 5932574.760729456,
+    "within_budget": true
+  },
+  "max_abs_residual": 2.6171619538217783e-08,
+  "noise_band_5d_pct": {
+    "p05": -1.83,
+    "p95": 2.4
+  },
+  "paper": {
+    "delay_bps": 1.3652289136036588,
+    "fill_rate": 1.0,
+    "filled_shares": 238671,
+    "intended_shares": 238671,
+    "n_fills": 684,
+    "not_filled_pct_of_intended": 0.0,
+    "not_filled_usd": 0.0,
+    "shortfall_bps_of_traded": -3.2234983210517694,
+    "spread_bps": -0.0,
+    "timing_bps": -4.588727234655428,
+    "traded_notional": 5266831.512745109
+  },
+  "paper_minus_live_pnl": 11807.86389902141,
+  "pnl": {
+    "live": 47686.00654734019,
+    "live_fix": 49075.35879307054,
+    "paper": 59493.8704463616
+  },
+  "pnl_pct_of_equity_live": 0.9537201309468039,
+  "week": "sessions 442-446 (Y02, synthetic dates)"
+}

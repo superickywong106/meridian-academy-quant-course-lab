@@ -1,0 +1,5 @@
+recipe,avg_weight_change_per_rebalance,avg_range_of_a_weight_pct,largest_weight_pct_ever,smallest_weight_pct_ever,share_of_weights_negative_pct,cond_number_median,cond_number_max,rebalances
+min-variance shorts allowed,0.353,52.695,55.144,-38.111,23.172,38.485,65.981,145
+inverse volatility,0.012,1.766,11.554,8.856,0.000,38.485,65.981,145
+ERC,0.013,2.041,12.058,8.675,0.000,38.485,65.981,145
+HRP,0.213,8.606,16.207,5.039,0.000,38.485,65.981,145

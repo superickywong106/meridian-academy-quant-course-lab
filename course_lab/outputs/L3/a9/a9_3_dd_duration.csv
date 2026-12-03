@@ -1,0 +1,4 @@
+method,paths,median_max_dd_pct,bad_luck_p90_dd_pct,prob_dd_10,prob_dd_15,prob_dd_20,median_longest_underwater_days,p90_longest_underwater_days
+normal MC (E4.4 method),2000,-14.7495,-21.0327,95.1,47.7,14.25,432,859
+block bootstrap of the desk's daily returns (21-day blocks),2000,-14.7485,-20.7689,94.6,47.75,12.7,436.5,827
+the one actual desk path (12 years),1,-14.6154,,,,,469,

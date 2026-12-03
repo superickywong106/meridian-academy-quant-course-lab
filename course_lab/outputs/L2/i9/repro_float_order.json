@@ -1,0 +1,41 @@
+{
+  "_panel_4M_cells": {
+    "distinct_sums": 4,
+    "largest_gap_between_orders": 2.9416469260468148e-12,
+    "math.fsum": "-6.143707555219197",
+    "sums": {
+      "as generated": "-6.143707555219201",
+      "reversed": "-6.143707555219194",
+      "seeded shuffle": "-6.143707555219199",
+      "sorted ascending": "-6.143707555222136"
+    }
+  },
+  "_summary": {
+    "all_orders_equal_to_9_digits": true,
+    "days": 3024,
+    "distinct_numpy_sums": 2,
+    "largest_gap_between_orders": 2.220446049250313e-16,
+    "largest_gap_vs_fsum": 2.220446049250313e-16,
+    "sharpe_changes_in_digit": "the 14th or later",
+    "sharpe_spread_from_order": 2.2887772562083733e-16
+  },
+  "as the days happened": {
+    "python_loop_sum": "0.5669530731245092",
+    "sum": "0.5669530731245092"
+  },
+  "math.fsum (exactly rounded)": {
+    "sum": "0.5669530731245092"
+  },
+  "reversed": {
+    "python_loop_sum": "0.5669530731245092",
+    "sum": "0.5669530731245092"
+  },
+  "seeded shuffle": {
+    "python_loop_sum": "0.5669530731245092",
+    "sum": "0.5669530731245092"
+  },
+  "sorted ascending": {
+    "python_loop_sum": "0.5669530731245092",
+    "sum": "0.5669530731245089"
+  }
+}

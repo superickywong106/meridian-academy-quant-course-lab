@@ -1,0 +1,21 @@
+{
+  "counterfactual_no_dedupe": {
+    "extra_shares_total": 925765,
+    "trials_with_wrong_position": 1929
+  },
+  "deliveries": 47091,
+  "duplicate_deliveries": 23572,
+  "facts": 23519,
+  "fill_before_ack": 10428,
+  "fill_raced_cancel": 2082,
+  "orders": 5981,
+  "out_of_order_pairs": 21157,
+  "trials": 2000,
+  "violations": {
+    "cum_qty_vs_reference": 0,
+    "open_gap": 0,
+    "overfill": 0,
+    "position_vs_unique_fills": 0,
+    "state_vs_reference": 0
+  }
+}

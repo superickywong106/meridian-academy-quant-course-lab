@@ -1,0 +1,6 @@
+step,sharpe,cagr_pct,max_dd_pct,final_wealth,d_sharpe,d_cagr_pct
+"1 vectorised factory: constant weights, free daily rebalance",1.23,11.3,-12.5,3.599,,
+"2 share-count simulator: hold shares between rebalances (US$1bn, no rounding)",1.12,10.1,-13.5,3.157,-0.11,-1.2
+3 + whole shares at US$5m,1.12,10.1,-13.5,3.157,0,0
+"4 desk, ideal fills at US$5m (the broker simulation with the frictions off)",1.12,10.1,-13.5,3.157,0,0
+"5 desk, realistic fills at US$5m (latency, partial fills, 10% cap, late job; 3 seeds)",1.11,9.96667,-13.9,3.122,-0.01,-0.133333

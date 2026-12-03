@@ -1,0 +1,121 @@
+{
+  "arms": {
+    "five_knobs_all_logged": {
+      "all_claims": 616,
+      "bar_annual_sharpe": 1.132,
+      "claim_rate_in_null_worlds": 0.0032,
+      "claim_rate_se": 0.0011,
+      "false_share_of_claims": 0.0146,
+      "n_judged": 50,
+      "null_sprints": 2824,
+      "power_real_and_correct": 0.5162,
+      "real_sprints": 1176
+    },
+    "five_knobs_as_practised": {
+      "all_claims": 1049,
+      "bar_annual_sharpe": 0.9294,
+      "claim_rate_in_null_worlds": 0.028,
+      "claim_rate_se": 0.0031,
+      "false_share_of_claims": 0.0763,
+      "n_judged": 10,
+      "null_sprints": 2824,
+      "power_real_and_correct": 0.824,
+      "real_sprints": 1176
+    },
+    "five_knobs_naive_t2": {
+      "all_claims": 2427,
+      "bar_annual_sharpe": 0.5774,
+      "claim_rate_in_null_worlds": 0.4451,
+      "claim_rate_se": 0.0094,
+      "false_share_of_claims": 0.5192,
+      "n_judged": 1,
+      "null_sprints": 2824,
+      "power_real_and_correct": 0.9923,
+      "real_sprints": 1176
+    },
+    "one_change_no_count": {
+      "all_claims": 3367,
+      "bar_annual_sharpe": 0.5774,
+      "claim_rate_in_null_worlds": 0.7797,
+      "claim_rate_se": 0.0078,
+      "false_share_of_claims": 0.6662,
+      "n_judged": 1,
+      "null_sprints": 2824,
+      "power_real_and_correct": 0.9558,
+      "real_sprints": 1176
+    },
+    "one_change_registry": {
+      "all_claims": 1061,
+      "bar_annual_sharpe": 1.132,
+      "claim_rate_in_null_worlds": 0.0276,
+      "claim_rate_se": 0.0031,
+      "false_share_of_claims": 0.0754,
+      "n_judged": 50,
+      "null_sprints": 2824,
+      "power_real_and_correct": 0.8342,
+      "real_sprints": 1176
+    }
+  },
+  "bars": {
+    "N=1": 0.475,
+    "N=10": 0.929,
+    "N=50": 1.132
+  },
+  "exemplar": {
+    "five_knobs": {
+      "anchor": [
+        50,
+        "d63bc3aecb81"
+      ],
+      "bar_at_n10": 0.929,
+      "bar_at_n50": 1.132,
+      "best_run": 17,
+      "best_sr_hat": 1.01,
+      "claim_with_n10": true,
+      "claim_with_n50": false,
+      "n_registry_rows": 50,
+      "n_remembered_by_notebook": 10,
+      "runs_that_changed_more_than_one_knob": 49,
+      "verify": "50 rows, chain intact"
+    },
+    "one_change": {
+      "accepted_run": 32,
+      "accepted_sr_hat": 1.092,
+      "accepted_steps": 9,
+      "anchor": [
+        50,
+        "bb04da82e958"
+      ],
+      "claim_with_n50": false,
+      "n_registry_rows": 50,
+      "runs_that_changed_more_than_one_knob": 0,
+      "verify": "50 rows, chain intact"
+    },
+    "world_is_null": true,
+    "world_seed": 24
+  },
+  "freeze": {
+    "code_version": "src-c66824382097",
+    "data_sha256_12": "670aa61fd553",
+    "days": 3276,
+    "evaluation_start_index": 252,
+    "frozen_on": "2026-11-04",
+    "market_seed": 3,
+    "names_ever_listed": 500,
+    "policy_file": "course_lab/demos/i10_2_policy_v1_1.yaml",
+    "policy_sha256_12": "5b5be545b1ff"
+  },
+  "n_sprints": 4000,
+  "naive_bar_annual_sharpe": 0.577,
+  "world": {
+    "edge_annual_sharpe": 0.8,
+    "knobs": 5,
+    "label": "SIMULATED research process, ILLUSTRATIVE parameters",
+    "nights": 10,
+    "p_real": 0.3,
+    "runs_per_sprint": 50,
+    "sr_se": 0.2887,
+    "values": 5,
+    "years": 12.0
+  }
+}

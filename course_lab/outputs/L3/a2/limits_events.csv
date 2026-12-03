@@ -1,0 +1,5 @@
+day_in_Y05,time,metric,kind,severity,value,line,owner,action,executed
+82,09:30,book.daily_loss,OPEN,red,-0.05608,-0.04,system,"strategy scope: strategy kill, flat at the next open. book scope: book kill. restart only by signed amendment",True
+82,09:30,strategy.trend.daily_loss,OPEN,red,-0.02999,-0.02,system,"strategy scope: strategy kill, flat at the next open. book scope: book kill. restart only by signed amendment",True
+82,09:30,strategy.market.daily_loss,OPEN,red,-0.0301,-0.02,system,"strategy scope: strategy kill, flat at the next open. book scope: book kill. restart only by signed amendment",True
+83,09:30,book.daily_loss,CLEAR,red,0,-0.04,,,

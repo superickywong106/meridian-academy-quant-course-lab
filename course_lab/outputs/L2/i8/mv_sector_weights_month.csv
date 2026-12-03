@@ -1,0 +1,31 @@
+month,rebalance_day,sector,raw_optimiser_weight,equal_weight
+a calm month (Y03),755,1,-0.04304,0.10000
+a calm month (Y03),755,2,0.46588,0.10000
+a calm month (Y03),755,3,-0.17242,0.10000
+a calm month (Y03),755,4,-0.21829,0.10000
+a calm month (Y03),755,5,0.07821,0.10000
+a calm month (Y03),755,6,-0.08667,0.10000
+a calm month (Y03),755,7,0.26705,0.10000
+a calm month (Y03),755,8,0.29716,0.10000
+a calm month (Y03),755,9,-0.44508,0.10000
+a calm month (Y03),755,10,-0.07670,0.10000
+the Y05 crash month,1301,1,0.01287,0.10000
+the Y05 crash month,1301,2,-0.29568,0.10000
+the Y05 crash month,1301,3,-0.13984,0.10000
+the Y05 crash month,1301,4,0.08682,0.10000
+the Y05 crash month,1301,5,0.17781,0.10000
+the Y05 crash month,1301,6,-0.11546,0.10000
+the Y05 crash month,1301,7,0.58634,0.10000
+the Y05 crash month,1301,8,0.05070,0.10000
+the Y05 crash month,1301,9,-0.16388,0.10000
+the Y05 crash month,1301,10,0.20970,0.10000
+the last month,3275,1,-0.16328,0.10000
+the last month,3275,2,0.31657,0.10000
+the last month,3275,3,0.68966,0.10000
+the last month,3275,4,-0.06950,0.10000
+the last month,3275,5,-0.02704,0.10000
+the last month,3275,6,-0.31991,0.10000
+the last month,3275,7,-0.03473,0.10000
+the last month,3275,8,-0.42789,0.10000
+the last month,3275,9,0.20534,0.10000
+the last month,3275,10,0.05153,0.10000

@@ -1,0 +1,8 @@
+mapping,gross_sharpe,net_sharpe,net_sharpe_2x_costs,turnover_x_per_year,cost_drag_pct_per_year,gross_exposure,names_held_avg,largest_net_sector_bet_pct_avg,largest_single_weight_pct,tc_corr,ir_ratio_gross_vs_O1,alpha_kept_vs_O1,failed_solves
+"M1 decile long-short (10% / 10%, equal weight)",1.40000,0.43000,-0.52000,42.70000,8.05000,2.00000,96.90000,1.10000,2.17000,0.69000,1.28000,1.35000,0
+"M2 rank weights (linear in rank, every name)",1.09000,-0.13000,-1.30000,27.70000,5.25000,2.00000,488.40000,0.30000,0.84000,1.00000,1.00000,1.00000,0
+"M3 z-score weights (raw score, clipped at +-3, every name)",1.15000,0.07000,-0.98000,28.90000,5.42000,2.00000,488.50000,1.10000,1.90000,0.95000,1.06000,1.06000,0
+O1 optimiser: dollar + sector neutral,1.09000,-0.13000,-1.30000,27.70000,5.25000,2.00000,483.20000,0.00000,0.84000,1.00000,1.00000,1.00000,0
+O2 + name cap 4% of capital,1.09000,-0.13000,-1.30000,27.70000,5.25000,2.00000,483.20000,0.00000,0.84000,1.00000,1.00000,1.00000,0
+O3 + turnover cap 0.5 per week,1.10000,-0.00000,-1.07000,24.90000,4.73000,1.99000,487.50000,0.00000,0.84000,1.00000,1.01000,0.99000,0
+O4 + liquidity cap (5% of ADV at AUM $25m),0.93000,-0.11000,-1.12000,24.00000,3.95000,1.81000,488.50000,0.00000,0.91000,0.97000,0.85000,0.89000,0

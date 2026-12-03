@@ -1,0 +1,8 @@
+session,event,source
+3,"build-parity alert: one server runs a different build (page, freeze new risk)",A1.4 deploy parity; A2.1 Knight map
+8,"one gap day of -6.8%: the drawdown jumps from 0% to 9.7% in one close, so the first TWO lines are crossed together (halve); the PM asks to 'buy the dip' (an override needs a second person)",A9.3 ladder; A2.2 override rule
+11,duplicate fill under a NEW execution id: books disagree (one of the 3 of 14 chaos faults that need a person),A1.6 chaos_matrix.csv
+19,"venue outage: orders rejected, market closed to us (hedge elsewhere or wait; do not improvise)",A9.4 runbook; R5 F046
+27,"lender recalls a short: forced buy-in (log it, check the borrow list)",A1.6 chaos_matrix.csv
+43,drawdown reaches the third line (12%): stop and review for 21 sessions,A9.3 ladder
+45,"month-end: investor note, worst drawdown first; retro",A9.5; A8.6

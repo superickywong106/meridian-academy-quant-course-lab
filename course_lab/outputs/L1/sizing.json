@@ -1,0 +1,88 @@
+{
+  "vol_targeting": {
+    "market_long_only": {
+      "raw": {
+        "sharpe": 0.5,
+        "cagr_pct": 7.5,
+        "vol_pct": 17.4,
+        "max_dd_pct": -46.9,
+        "longest_underwater_days": 922,
+        "final_wealth": 2.372
+      },
+      "vol_targeted_10pct": {
+        "sharpe": 0.63,
+        "cagr_pct": 6.3,
+        "vol_pct": 10.7,
+        "max_dd_pct": -26.7,
+        "longest_underwater_days": 952,
+        "final_wealth": 2.081
+      },
+      "rolling_vol_range_raw_pct": [
+        7.4,
+        38.4
+      ],
+      "rolling_vol_range_targeted_pct": [
+        4.9,
+        17.1
+      ]
+    },
+    "momentum_longshort_net": {
+      "raw": {
+        "sharpe": 0.54,
+        "cagr_pct": 4.8,
+        "vol_pct": 9.4,
+        "max_dd_pct": -16.0,
+        "longest_underwater_days": 724,
+        "final_wealth": 1.749
+      },
+      "vol_targeted_10pct": {
+        "sharpe": 0.53,
+        "cagr_pct": 5.1,
+        "vol_pct": 10.5,
+        "max_dd_pct": -17.2,
+        "longest_underwater_days": 726,
+        "final_wealth": 1.815
+      },
+      "rolling_vol_range_raw_pct": [
+        4.7,
+        17.7
+      ],
+      "rolling_vol_range_targeted_pct": [
+        5.6,
+        14.9
+      ]
+    }
+  },
+  "kelly": {
+    "assumed_sharpe": 0.6,
+    "assumed_vol_pct": 10.0,
+    "full_kelly_leverage": 6.0,
+    "analytic_growth_pct_per_year": {
+      "0.25x_kelly": 7.87,
+      "0.5x_kelly": 13.5,
+      "1.0x_kelly": 18.0,
+      "1.5x_kelly": 13.5,
+      "2.0x_kelly": 0.0,
+      "2.5x_kelly": -22.5
+    },
+    "monte_carlo_10y_fat_tails": {
+      "0.5x_kelly": {
+        "leverage": 3.0,
+        "median_cagr_pct": 14.9,
+        "prob_drawdown_over_50pct": 50.7
+      },
+      "1.0x_kelly": {
+        "leverage": 6.0,
+        "median_cagr_pct": 20.6,
+        "prob_drawdown_over_50pct": 99.6
+      },
+      "2.0x_kelly": {
+        "leverage": 12.0,
+        "median_cagr_pct": -5.7,
+        "prob_drawdown_over_50pct": 100.0
+      }
+    },
+    "lesson": "Full Kelly on a backtested Sharpe implies absurd leverage; at 2x Kelly expected growth is zero."
+  },
+  "carver_crash_cap_example": "If a 23% one-day crash must not cost more than half the account: max leverage = 0.5/0.23 \u2248 2.17x (Carver, cited in addenda)."
+}

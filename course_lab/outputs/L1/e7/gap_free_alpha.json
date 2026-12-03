@@ -1,0 +1,51 @@
+{
+  "rule": "Each day buy (equal weight) every stock that gapped UP by at least X% between yesterday's close and today's open; hold to today's close.",
+  "main_threshold": "gap_up_3pct (fixed before the run); the other thresholds are shown to prove the shape is not a choice",
+  "truth": "The Ground-Truth Market has no gap effect. Whatever the fake backtest earns is the gap itself, paid before you could trade.",
+  "results": {
+    "gap_up_2pct": {
+      "events": 98421,
+      "avg_names_per_day": 32.5,
+      "share_of_days_with_no_signal_pct": 0.0,
+      "mean_gap_bps_per_name": 319.3,
+      "mean_open_to_close_bps_per_name": 1.2,
+      "avg_half_spread_bps": 18.9,
+      "fake_fill_at_prior_close_sharpe": 43.86,
+      "honest_fill_at_open_gross_sharpe": 0.15,
+      "honest_fill_at_open_net_sharpe": -5.91
+    },
+    "gap_up_3pct": {
+      "events": 37770,
+      "avg_names_per_day": 12.5,
+      "share_of_days_with_no_signal_pct": 1.9,
+      "mean_gap_bps_per_name": 444.9,
+      "mean_open_to_close_bps_per_name": 1.2,
+      "avg_half_spread_bps": 18.9,
+      "fake_fill_at_prior_close_sharpe": 40.96,
+      "honest_fill_at_open_gross_sharpe": -0.2,
+      "honest_fill_at_open_net_sharpe": -5.05
+    },
+    "gap_up_4pct": {
+      "events": 16835,
+      "avg_names_per_day": 5.6,
+      "share_of_days_with_no_signal_pct": 11.8,
+      "mean_gap_bps_per_name": 573.0,
+      "mean_open_to_close_bps_per_name": -3.1,
+      "avg_half_spread_bps": 18.9,
+      "fake_fill_at_prior_close_sharpe": 29.1,
+      "honest_fill_at_open_gross_sharpe": -0.24,
+      "honest_fill_at_open_net_sharpe": -3.93
+    },
+    "gap_up_5pct": {
+      "events": 8542,
+      "avg_names_per_day": 2.8,
+      "share_of_days_with_no_signal_pct": 28.1,
+      "mean_gap_bps_per_name": 699.8,
+      "mean_open_to_close_bps_per_name": -6.9,
+      "avg_half_spread_bps": 18.9,
+      "fake_fill_at_prior_close_sharpe": 20.39,
+      "honest_fill_at_open_gross_sharpe": -0.12,
+      "honest_fill_at_open_net_sharpe": -2.87
+    }
+  }
+}

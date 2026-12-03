@@ -1,0 +1,17 @@
+leak,exposure_x_nav,minutes,one_sigma_loss_pct_nav
+no controls (60 s mark),44.8337,5,5.8087
+no controls (60 s mark),44.8337,20,11.6174
+no controls (60 s mark),44.8337,45,17.4261
+no controls (60 s mark),44.8337,120,28.4567
+notional-per-minute cap,1.1371,5,0.147324
+notional-per-minute cap,1.1371,20,0.294648
+notional-per-minute cap,1.1371,45,0.441971
+notional-per-minute cap,1.1371,120,0.721736
+position limits,0.7906,5,0.102431
+position limits,0.7906,20,0.204862
+position limits,0.7906,45,0.307293
+position limits,0.7906,120,0.501807
+heartbeat kill only,0.6515,5,0.084409
+heartbeat kill only,0.6515,20,0.168818
+heartbeat kill only,0.6515,45,0.253227
+heartbeat kill only,0.6515,120,0.413518

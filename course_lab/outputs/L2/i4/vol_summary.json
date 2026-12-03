@@ -1,0 +1,221 @@
+{
+  "sleeve": {
+    "name": "short_var_m1.15_lam0.94 (pre-registered)",
+    "net": {
+      "sharpe": 0.63,
+      "cagr_pct": 3.1,
+      "vol_pct": 5.0,
+      "max_dd_pct": -8.6,
+      "longest_underwater_days": 456,
+      "final_wealth": 1.443
+    },
+    "gross": {
+      "sharpe": 1.01,
+      "cagr_pct": 5.1,
+      "vol_pct": 5.0,
+      "max_dd_pct": -8.5,
+      "longest_underwater_days": 212,
+      "final_wealth": 1.81
+    },
+    "net_sharpe_2x_costs": 0.26,
+    "share_of_days_positive_pct": 78.0,
+    "mean_daily_bps": 1.26,
+    "daily_sd_bps": 31.79,
+    "worst_day_pct": -4.45,
+    "worst_day_in_daily_sds": -14.0,
+    "skew": -7.52,
+    "kurtosis": 82.4,
+    "sharpe_excluding_crash_window_plus_10_before_60_after": 0.69,
+    "sharpe_before_the_crash_Y01_to_Y04": 0.58,
+    "crash_window_45d_return_pct": -5.8,
+    "market_crash_window_pct": -12.3,
+    "drawdown_start_to_trough_days": null,
+    "variance_ratio_mean_in_crash": 1.82,
+    "variance_ratio_mean_elsewhere": 0.86,
+    "five_worst_days": [
+      {
+        "eval_day": 1083,
+        "year": "Y05",
+        "pct": -4.45,
+        "market_pct": 5.42
+      },
+      {
+        "eval_day": 20,
+        "year": "Y01",
+        "pct": -4.44,
+        "market_pct": -4.12
+      },
+      {
+        "eval_day": 2451,
+        "year": "Y10",
+        "pct": -4.4,
+        "market_pct": -4.57
+      },
+      {
+        "eval_day": 262,
+        "year": "Y02",
+        "pct": -4.37,
+        "market_pct": -10.83
+      },
+      {
+        "eval_day": 217,
+        "year": "Y01",
+        "pct": -4.19,
+        "market_pct": 6.99
+      }
+    ],
+    "peak_day": 1334,
+    "trough_day": 1342,
+    "days_peak_to_trough": 8,
+    "days_to_regain_peak": 126
+  },
+  "toy": {
+    "rules": "earn +0.05%/day with 0.15% noise; each day a claim of -6% with probability 1/750",
+    "paths": 10000,
+    "years": 10,
+    "true_long_run_sharpe": 2.49,
+    "expected_claims_in_10_years": 3.36,
+    "claim_in_quiet_sigmas": 40,
+    "normal_chance_of_a_day_this_bad": "effectively zero: 40 sigma",
+    "ruin_table": [
+      {
+        "leverage": 1,
+        "fat_tail_p_dd_worse_than_50": 0.0,
+        "normal_p_dd_worse_than_50": 0.0,
+        "fat_tail_p_dd_worse_than_30": 0.0,
+        "normal_p_dd_worse_than_30": 0.0,
+        "fat_tail_median_end_wealth": 2.8639582955487537,
+        "normal_median_end_wealth": 2.851059173835634,
+        "fat_tail_p_wiped_out": 0.0
+      },
+      {
+        "leverage": 3,
+        "fat_tail_p_dd_worse_than_50": 0.0017,
+        "normal_p_dd_worse_than_50": 0.0,
+        "fat_tail_p_dd_worse_than_30": 0.1616,
+        "normal_p_dd_worse_than_30": 0.0,
+        "fat_tail_median_end_wealth": 22.583381171635608,
+        "normal_median_end_wealth": 21.976556005234485,
+        "fat_tail_p_wiped_out": 0.0
+      },
+      {
+        "leverage": 5,
+        "fat_tail_p_dd_worse_than_50": 0.1166,
+        "normal_p_dd_worse_than_50": 0.0,
+        "fat_tail_p_dd_worse_than_30": 0.9654,
+        "normal_p_dd_worse_than_30": 0.0265,
+        "fat_tail_median_end_wealth": 157.83191268711778,
+        "normal_median_end_wealth": 154.4844035659308,
+        "fat_tail_p_wiped_out": 0.0
+      },
+      {
+        "leverage": 8,
+        "fat_tail_p_dd_worse_than_50": 0.6659,
+        "normal_p_dd_worse_than_50": 0.0062,
+        "fat_tail_p_dd_worse_than_30": 0.9654,
+        "normal_p_dd_worse_than_30": 0.4483,
+        "fat_tail_median_end_wealth": 2368.793223634609,
+        "normal_median_end_wealth": 2560.0762259400926,
+        "fat_tail_p_wiped_out": 0.0
+      },
+      {
+        "leverage": 10,
+        "fat_tail_p_dd_worse_than_50": 0.9657,
+        "normal_p_dd_worse_than_50": 0.0403,
+        "fat_tail_p_dd_worse_than_30": 0.9657,
+        "normal_p_dd_worse_than_30": 0.8213,
+        "fat_tail_median_end_wealth": 11047.58832684638,
+        "normal_median_end_wealth": 15567.020639587387,
+        "fat_tail_p_wiped_out": 0.0
+      }
+    ]
+  },
+  "trial_counter": {
+    "registry_rows": 6,
+    "verify": "6 rows, chain intact",
+    "anchor": [
+      6,
+      "9b6ac59ebcbd"
+    ]
+  },
+  "variants": [
+    {
+      "strategy": "short_var_m1.05_lam0.94",
+      "trial": 1,
+      "m": 1.05,
+      "lam": 0.94,
+      "net_sharpe": -0.55,
+      "gross_sharpe": -0.24,
+      "net_sharpe_2x": -0.86,
+      "max_dd_pct": -36.9,
+      "longest_underwater_days": 3004,
+      "worst_day_pct": -5.36,
+      "cagr_pct": -3.5
+    },
+    {
+      "strategy": "short_var_m1.05_lam0.97",
+      "trial": 2,
+      "m": 1.05,
+      "lam": 0.97,
+      "net_sharpe": -0.17,
+      "gross_sharpe": 0.16,
+      "net_sharpe_2x": -0.5,
+      "max_dd_pct": -19.1,
+      "longest_underwater_days": 3004,
+      "worst_day_pct": -5.73,
+      "cagr_pct": -1.1
+    },
+    {
+      "strategy": "short_var_m1.15_lam0.94",
+      "trial": 3,
+      "m": 1.15,
+      "lam": 0.94,
+      "net_sharpe": 0.63,
+      "gross_sharpe": 1.01,
+      "net_sharpe_2x": 0.26,
+      "max_dd_pct": -8.6,
+      "longest_underwater_days": 456,
+      "worst_day_pct": -4.45,
+      "cagr_pct": 3.1
+    },
+    {
+      "strategy": "short_var_m1.15_lam0.97",
+      "trial": 4,
+      "m": 1.15,
+      "lam": 0.97,
+      "net_sharpe": 1.07,
+      "gross_sharpe": 1.47,
+      "net_sharpe_2x": 0.68,
+      "max_dd_pct": -10.3,
+      "longest_underwater_days": 289,
+      "worst_day_pct": -4.75,
+      "cagr_pct": 5.2
+    },
+    {
+      "strategy": "short_var_m1.25_lam0.94",
+      "trial": 5,
+      "m": 1.25,
+      "lam": 0.94,
+      "net_sharpe": 1.92,
+      "gross_sharpe": 2.36,
+      "net_sharpe_2x": 1.48,
+      "max_dd_pct": -7.1,
+      "longest_underwater_days": 110,
+      "worst_day_pct": -3.74,
+      "cagr_pct": 8.5
+    },
+    {
+      "strategy": "short_var_m1.25_lam0.97",
+      "trial": 6,
+      "m": 1.25,
+      "lam": 0.97,
+      "net_sharpe": 2.43,
+      "gross_sharpe": 2.9,
+      "net_sharpe_2x": 1.97,
+      "max_dd_pct": -8.6,
+      "longest_underwater_days": 200,
+      "worst_day_pct": -4.0,
+      "cagr_pct": 10.3
+    }
+  ]
+}

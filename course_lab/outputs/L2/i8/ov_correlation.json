@@ -1,0 +1,76 @@
+{
+  "avg_pairwise_correlation_outside_crash": 0.2878122415142398,
+  "avg_pairwise_correlation_inside_crash_window_45d": 0.15051663853483904,
+  "pairs_outside_inside": {
+    "breakout 20/10 / trend 50/200": [
+      0.98,
+      0.99
+    ],
+    "breakout 20/10 / trend 60d": [
+      0.99,
+      0.99
+    ],
+    "breakout 20/10 / momentum 120/5": [
+      0.1,
+      -0.31
+    ],
+    "breakout 20/10 / event drift": [
+      -0.14,
+      -0.17
+    ],
+    "trend 50/200 / trend 60d": [
+      0.99,
+      1.0
+    ],
+    "trend 50/200 / momentum 120/5": [
+      0.14,
+      -0.3
+    ],
+    "trend 50/200 / event drift": [
+      -0.13,
+      -0.25
+    ],
+    "trend 60d / momentum 120/5": [
+      0.12,
+      -0.3
+    ],
+    "trend 60d / event drift": [
+      -0.14,
+      -0.21
+    ],
+    "momentum 120/5 / event drift": [
+      -0.02,
+      0.08
+    ]
+  },
+  "crash_window_days": 45,
+  "stress_correlation_to_0.9": {
+    "A equal-capital five": {
+      "avg_weights": {
+        "breakout 20/10": 0.2,
+        "trend 50/200": 0.2,
+        "trend 60d": 0.2,
+        "momentum 120/5": 0.2,
+        "event drift": 0.2
+      },
+      "vol_pct_normal": 11.010122105139143,
+      "vol_pct_correlations_0.9": 13.49151188261126,
+      "ratio": 1.2253735021080183
+    },
+    "B winners-only": {
+      "avg_weights": {
+        "breakout 20/10": 0.0,
+        "trend 50/200": 0.0,
+        "trend 60d": 0.0,
+        "momentum 120/5": 0.41,
+        "event drift": 0.59
+      },
+      "vol_pct_normal": 5.436469983442011,
+      "vol_pct_correlations_0.9": 7.520857388890552,
+      "ratio": 1.3834082431793076
+    }
+  },
+  "five_strategy_set_effective_bets_outside_crash": 2.2691814192986555,
+  "five_strategy_set_effective_bets_inside_crash": 2.130887602309548,
+  "market_crash_window_return_pct": -12.322072266077711
+}

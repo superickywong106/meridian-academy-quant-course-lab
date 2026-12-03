@@ -1,0 +1,267 @@
+{
+  "design": "expanding window: train Y01-Y03 then grow, test one year at a time (Y04-Y12); choose on TRAINING net Sharpe at 1x costs; T+1 open; point-in-time universe; switching cost paid",
+  "grid": {
+    "lookback_L": [
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120
+    ],
+    "hold_H": [
+      1,
+      2,
+      5,
+      10,
+      20
+    ],
+    "as_built": [
+      20,
+      10
+    ],
+    "n_variants": 60
+  },
+  "market_buy_hold_sharpe_full_sample": 0.5,
+  "fixed_20_10_net_sharpe_full_sample": 0.01,
+  "folds": [
+    {
+      "test_year": "Y04",
+      "train_years": "Y01-Y03",
+      "chosen_params": [
+        110,
+        20
+      ],
+      "run_id": "2aeaf322",
+      "in_sample_net_sharpe": 0.52,
+      "out_of_sample_net_sharpe": -1.23,
+      "median_in_sample_net_sharpe_of_all_variants": -0.09,
+      "market_sharpe_in_test_year": -1.98
+    },
+    {
+      "test_year": "Y05",
+      "train_years": "Y01-Y04",
+      "chosen_params": [
+        120,
+        20
+      ],
+      "run_id": "80bae610",
+      "in_sample_net_sharpe": 0.14,
+      "out_of_sample_net_sharpe": -0.78,
+      "median_in_sample_net_sharpe_of_all_variants": -0.63,
+      "market_sharpe_in_test_year": -0.42
+    },
+    {
+      "test_year": "Y06",
+      "train_years": "Y01-Y05",
+      "chosen_params": [
+        120,
+        20
+      ],
+      "run_id": "80bae610",
+      "in_sample_net_sharpe": -0.08,
+      "out_of_sample_net_sharpe": 1.31,
+      "median_in_sample_net_sharpe_of_all_variants": -0.87,
+      "market_sharpe_in_test_year": 1.81
+    },
+    {
+      "test_year": "Y07",
+      "train_years": "Y01-Y06",
+      "chosen_params": [
+        120,
+        20
+      ],
+      "run_id": "80bae610",
+      "in_sample_net_sharpe": 0.17,
+      "out_of_sample_net_sharpe": 1.04,
+      "median_in_sample_net_sharpe_of_all_variants": -0.54,
+      "market_sharpe_in_test_year": 1.51
+    },
+    {
+      "test_year": "Y08",
+      "train_years": "Y01-Y07",
+      "chosen_params": [
+        120,
+        20
+      ],
+      "run_id": "80bae610",
+      "in_sample_net_sharpe": 0.24,
+      "out_of_sample_net_sharpe": -1.61,
+      "median_in_sample_net_sharpe_of_all_variants": -0.49,
+      "market_sharpe_in_test_year": -1.02
+    },
+    {
+      "test_year": "Y09",
+      "train_years": "Y01-Y08",
+      "chosen_params": [
+        10,
+        20
+      ],
+      "run_id": "8e17a9f3",
+      "in_sample_net_sharpe": -0.01,
+      "out_of_sample_net_sharpe": 1.19,
+      "median_in_sample_net_sharpe_of_all_variants": -0.78,
+      "market_sharpe_in_test_year": 1.8
+    },
+    {
+      "test_year": "Y10",
+      "train_years": "Y01-Y09",
+      "chosen_params": [
+        10,
+        20
+      ],
+      "run_id": "8e17a9f3",
+      "in_sample_net_sharpe": 0.07,
+      "out_of_sample_net_sharpe": 1.0,
+      "median_in_sample_net_sharpe_of_all_variants": -0.69,
+      "market_sharpe_in_test_year": 1.04
+    },
+    {
+      "test_year": "Y11",
+      "train_years": "Y01-Y10",
+      "chosen_params": [
+        10,
+        20
+      ],
+      "run_id": "8e17a9f3",
+      "in_sample_net_sharpe": 0.13,
+      "out_of_sample_net_sharpe": 1.97,
+      "median_in_sample_net_sharpe_of_all_variants": -0.63,
+      "market_sharpe_in_test_year": 2.04
+    },
+    {
+      "test_year": "Y12",
+      "train_years": "Y01-Y11",
+      "chosen_params": [
+        10,
+        20
+      ],
+      "run_id": "8e17a9f3",
+      "in_sample_net_sharpe": 0.28,
+      "out_of_sample_net_sharpe": 0.64,
+      "median_in_sample_net_sharpe_of_all_variants": -0.48,
+      "market_sharpe_in_test_year": 0.62
+    }
+  ],
+  "summary": {
+    "oos_window": "Y04-Y12 (2268 days)",
+    "stitched_net_sharpe_1x": 0.21,
+    "stitched_net_sharpe_2x": 0.0,
+    "stitched_gross_sharpe": 0.41,
+    "stitched_net_cagr_pct_1x": 2.1,
+    "stitched_net_max_dd_pct_1x": -50.2,
+    "mean_in_sample_net_sharpe_of_chosen": 0.16,
+    "mean_one_year_out_of_sample_sharpe": 0.39,
+    "folds_with_positive_out_of_sample_sharpe": 6,
+    "distinct_parameter_sets_chosen": 3,
+    "market_buy_hold_sharpe_same_window": 0.43,
+    "median_variant_net_sharpe_same_window": -0.6,
+    "best_variant_in_hindsight_same_window": {
+      "net_sharpe": 0.24,
+      "params": [
+        10,
+        20
+      ]
+    },
+    "switching_cost_pct_of_capital_per_year": 0.06,
+    "market_mean_one_year_sharpe_over_the_nine_folds": 0.6,
+    "fixed_20_10_net_sharpe_1x_same_window": -0.06,
+    "fixed_20_10_net_sharpe_2x_same_window": -0.53
+  },
+  "family_gates": {
+    "W_out_of_sample_positive": true,
+    "W_beats_market_same_dates": false,
+    "A_survives_2x_out_of_sample": false,
+    "verdict": "KILL",
+    "reason": "does not beat buy-and-hold on the same dates; fails 2x costs out of sample"
+  },
+  "single_splits_3_year_tests": [
+    {
+      "train_years": "Y01-Y03",
+      "test_years": "Y04-Y06",
+      "chosen_params": [
+        110,
+        20
+      ],
+      "in_sample_net_sharpe": 0.52,
+      "out_of_sample_net_sharpe": -0.18,
+      "market_sharpe_same_test_years": -0.02
+    },
+    {
+      "train_years": "Y01-Y04",
+      "test_years": "Y05-Y07",
+      "chosen_params": [
+        120,
+        20
+      ],
+      "in_sample_net_sharpe": 0.14,
+      "out_of_sample_net_sharpe": 0.38,
+      "market_sharpe_same_test_years": 0.82
+    },
+    {
+      "train_years": "Y01-Y05",
+      "test_years": "Y06-Y08",
+      "chosen_params": [
+        120,
+        20
+      ],
+      "in_sample_net_sharpe": -0.08,
+      "out_of_sample_net_sharpe": 0.08,
+      "market_sharpe_same_test_years": 0.55
+    },
+    {
+      "train_years": "Y01-Y06",
+      "test_years": "Y07-Y09",
+      "chosen_params": [
+        120,
+        20
+      ],
+      "in_sample_net_sharpe": 0.17,
+      "out_of_sample_net_sharpe": -0.2,
+      "market_sharpe_same_test_years": 0.26
+    },
+    {
+      "train_years": "Y01-Y07",
+      "test_years": "Y08-Y10",
+      "chosen_params": [
+        120,
+        20
+      ],
+      "in_sample_net_sharpe": 0.24,
+      "out_of_sample_net_sharpe": -0.29,
+      "market_sharpe_same_test_years": 0.16
+    },
+    {
+      "train_years": "Y01-Y08",
+      "test_years": "Y09-Y11",
+      "chosen_params": [
+        10,
+        20
+      ],
+      "in_sample_net_sharpe": -0.01,
+      "out_of_sample_net_sharpe": 1.44,
+      "market_sharpe_same_test_years": 1.65
+    },
+    {
+      "train_years": "Y01-Y09",
+      "test_years": "Y10-Y12",
+      "chosen_params": [
+        10,
+        20
+      ],
+      "in_sample_net_sharpe": 0.07,
+      "out_of_sample_net_sharpe": 1.25,
+      "market_sharpe_same_test_years": 1.28
+    }
+  ],
+  "single_split_oos_range": [
+    -0.29,
+    1.44
+  ]
+}

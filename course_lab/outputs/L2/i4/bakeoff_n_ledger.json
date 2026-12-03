@@ -1,0 +1,14 @@
+{
+  "n_true": 236,
+  "parts": {
+    "Course 1 capstone registry (E10): 60 breakout + 28 momentum + 1 reversal": 89,
+    "I3 momentum lineage (21 earlier variants + 11 lab runs)": 32,
+    "I4.1 momentum (registry rows, chain verified)": 60,
+    "I4.2 value and carry (registry rows, chain verified)": 15,
+    "I4.3 stat arb (registry rows, chain verified)": 13,
+    "I4.4 volatility (registry rows, chain verified)": 6,
+    "I4.5 events (registry rows, chain verified)": 10,
+    "I4.6 this lab (registry rows)": 11
+  },
+  "note": "upper bound: a re-run of one configuration counts again"
+}

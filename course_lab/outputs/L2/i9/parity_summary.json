@@ -1,0 +1,15 @@
+{
+  "momentum_research_gross_net": [
+    1.32,
+    0.54
+  ],
+  "reversal_research_gross_net": [
+    0.66,
+    -8.37
+  ],
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.0.5",
+    "python": "3.12.3"
+  }
+}

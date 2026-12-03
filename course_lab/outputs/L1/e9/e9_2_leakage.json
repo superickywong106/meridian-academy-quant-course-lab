@@ -1,0 +1,155 @@
+{
+  "ceiling_rank_ic": 0.0089,
+  "scaler": {
+    "full_sample_scaler": {
+      "ic": 0.0044,
+      "ic_t": 1.66,
+      "icir_weekly": 0.074,
+      "n_weeks": 502
+    },
+    "train_only_scaler_pipeline": {
+      "ic": 0.0044,
+      "ic_t": 1.66,
+      "icir_weekly": 0.074,
+      "n_weeks": 502
+    },
+    "ic_difference": 0.0,
+    "paired_t_of_difference": 0.18,
+    "mean_scaler_shift_in_sd_by_feature": {
+      "mom": 0.067,
+      "rev": 0.015,
+      "vol": 0.153,
+      "size": 0.037
+    },
+    "note": "features NOT cross-sectionally standardised here, so the scaler really matters; ridge and trees are nearly scale-blind",
+    "numbers_the_scaler_knows": 8
+  },
+  "shared_day_label": {
+    "claimed_ic_vs_leaky_label": 0.1755,
+    "claimed_ic_t": 64.57,
+    "true_ic_vs_honest_label": -0.0039,
+    "coef_bps_per_sd": {
+      "mom": 4.18,
+      "rev": 103.33,
+      "vol": -1.49,
+      "size": 3.15
+    },
+    "true_gross_sharpe": 0.52,
+    "true_net_sharpe": -3.11,
+    "true_net_sharpe_2x_costs": -5.24,
+    "true_net_cagr_pct": -25.6,
+    "true_net_max_dd_pct": -94.8,
+    "true_turnover_x_per_year": 175.2,
+    "true_edge_bps_per_unit_traded": 2.5,
+    "true_cost_bps_per_unit_traded": 19.1,
+    "true_break_even_cost_multiple": 0.13
+  },
+  "centered_window_feature": {
+    "claimed_ic_vs_leaky_label": 0.293,
+    "claimed_ic_t": 111.05,
+    "true_ic_vs_honest_label": 0.293,
+    "coef_bps_per_sd": {
+      "mom": 4.12,
+      "rev": 160.09,
+      "vol": -4.42,
+      "size": -1.29
+    },
+    "true_gross_sharpe": 10.53,
+    "true_net_sharpe": 9.47,
+    "true_net_sharpe_2x_costs": 8.02,
+    "true_net_cagr_pct": 708.4,
+    "true_net_max_dd_pct": -3.5,
+    "true_turnover_x_per_year": 176.5,
+    "true_edge_bps_per_unit_traded": 139.4,
+    "true_cost_bps_per_unit_traded": 19.1,
+    "true_break_even_cost_multiple": 7.31,
+    "gross_sharpe_by_execution": {
+      "t+1_open": 10.53,
+      "t+2_open": 5.86
+    },
+    "truncation_test_cells_changed": 1500
+  },
+  "honest_reference": {
+    "true_ic": 0.0056,
+    "gross_sharpe": 0.97,
+    "net_sharpe": -1.29,
+    "coef_bps_per_sd_last_fold": {
+      "mom": 3.09,
+      "rev": -1.67,
+      "vol": -0.84,
+      "size": 0.59
+    }
+  },
+  "dropna_on_label": {
+    "rows_dropped_pct": 0.12,
+    "momentum_rule_all_rows": {
+      "gross_sharpe": 1.32,
+      "net_sharpe": 0.51,
+      "net_sharpe_2x_costs": -0.29,
+      "net_cagr_pct": 4.4,
+      "net_max_dd_pct": -13.8,
+      "turnover_x_per_year": 39.2,
+      "edge_bps_per_unit_traded": 30.7,
+      "cost_bps_per_unit_traded": 18.8,
+      "break_even_cost_multiple": 1.64
+    },
+    "momentum_rule_after_dropna_on_label": {
+      "gross_sharpe": 0.43,
+      "net_sharpe": -0.44,
+      "net_sharpe_2x_costs": -1.28,
+      "net_cagr_pct": -4.0,
+      "net_max_dd_pct": -34.4,
+      "turnover_x_per_year": 39.1,
+      "edge_bps_per_unit_traded": 9.2,
+      "cost_bps_per_unit_traded": 18.8,
+      "break_even_cost_multiple": 0.49
+    },
+    "share_of_stock_weeks_that_delist_next_week_by_decile_pct": {
+      "momentum": [
+        0.38,
+        0.16,
+        0.11,
+        0.09,
+        0.07,
+        0.11,
+        0.07,
+        0.05,
+        0.06,
+        0.05
+      ],
+      "volatility": [
+        0.07,
+        0.05,
+        0.06,
+        0.08,
+        0.1,
+        0.12,
+        0.08,
+        0.12,
+        0.1,
+        0.37
+      ],
+      "size": [
+        0.33,
+        0.18,
+        0.12,
+        0.09,
+        0.09,
+        0.08,
+        0.08,
+        0.07,
+        0.05,
+        0.06
+      ]
+    },
+    "note": "decile 1 = lowest value of the feature. The label of a stock that delists next week is its delisting return, never NaN."
+  },
+  "index_shuffled_fold_result_from_ml_shuffle_leak_json": {
+    "data": "synthetic market index, zero true predictability of 20-day returns from these features",
+    "model": "k-nearest-neighbours (k=10) on vol20, mom60, ret5; label = next 20-day return (overlapping)",
+    "shuffled_5fold_corr": 0.369,
+    "chronological_holdout_corr": -0.015,
+    "shuffled_r2_pct": 12.5,
+    "chronological_r2_pct": -16.5
+  }
+}

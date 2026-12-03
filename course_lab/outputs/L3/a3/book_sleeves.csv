@@ -1,0 +1,4 @@
+sleeve,vol_budget_pct,avg_multiplier,avg_gross_x_nav,avg_risk_share_pct,stand_alone_unit_net_sharpe,contribution_to_sum_of_returns_pct
+mom,6,0.7191,1.4332,50.158,1.2312,90.7376
+trend,3,0.1998,0.1996,25.8338,0.4076,19.6803
+mkt,3,0.2004,0.2001,24.0083,0.4052,20.991

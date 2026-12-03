@@ -1,0 +1,33 @@
+# policy-v1.1: a DATED AMENDMENT to policy-v1 (lesson I10.2).
+# ADOPTED and FROZEN 2026-10-27, before the capstone dossier was scored. policy-v1 (course_lab/demos/i2_6_policy_v1.yaml) is NOT edited: its file hash is recorded
+# in outputs/L2/i10/preregistration.json before the first candidate is scored, and checked again after the last one.
+# What v1.1 adds: two lines that policy-v1 was missing, both proposed in earlier lessons and adopted here.
+#   cutoff gate  proposed in I6.6: policy-v1 promoted a signal that remembered the future (ten gates out of ten)
+#   tail gate    proposed in I4.4 / I4.6: policy-v1 has no line for the worst day, so a short-variance seller passes the Sharpe lines for years
+# Applies to every dossier dated 2026-10-27 or later. Verdicts issued under policy-v1 before this date stay on record unchanged.
+# The verdict rule is unchanged: KILL if any kill line trips; PROMOTE only if every promote line passes; otherwise HOLD.
+# A line that cannot be computed is OPEN, and an OPEN line counts as not passed.
+policy: policy-v1.1
+amends: policy-v1
+frozen_on: 2026-10-27
+applies_from: 2026-10-27
+verdict_rule_unchanged: true
+open_line_counts_as: not passed
+past_verdicts: stay on record unchanged
+cutoff_gate:
+  origin: lesson I6.6
+  kind: kill
+  applies_if_lineage_uses_a_language_model: true
+  evidence_window: only the dates after the model's training cutoff, or a time-restricted model on all dates
+  kill_if_ic_gap_standard_errors_above: 3.0
+  ic_gap_definition: (rank IC before the cutoff minus rank IC after it) divided by the standard error of one IC estimate, as in I6.6
+  not_applicable_needs: a lineage scan that finds no language-model component, written into the dossier
+tail_gate:
+  origin: lessons I4.4 and I4.6
+  kind: promote
+  metric: worst single day's loss divided by the mean daily net return, in days of average earnings
+  promote_only_if_tail_ratio_at_most: 150
+  series: net daily returns at 1x costs, the same days as the Sharpe
+  undefined_if_mean_daily_return_not_positive: fail
+  where_150_comes_from: a round number between two reference points known before any capstone candidate was scored, a Gaussian book at the market's Sharpe 0.50 over 3,024 days (about 110) and the short-variance seller of I4.4 (353)
+  not_validated_on: real books; a better-grounded value is a policy-v1.2 job and applies to the next dossier

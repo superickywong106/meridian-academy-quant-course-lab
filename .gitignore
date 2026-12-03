@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.hypothesis/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.nox/
+*.whl
+
+# Secrets — never commit these.
+# This .gitignore is not a secret scanner. It does not filter a zip built
+# from the filesystem, and it cannot guarantee a file was never added.
+# Patterns are narrow so teaching files are not hidden by a broad glob.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa
+id_ed25519
+# Not using credentials* / secrets* globs: those could hide lesson files
+# whose names happen to contain those words.
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local scratch (canonical [SIM] fixtures under course_lab/outputs/ are tracked)
+*.tmp
+.cache/

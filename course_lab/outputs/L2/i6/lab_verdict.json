@@ -1,0 +1,438 @@
+{
+  "policy": {
+    "name": "policy-v1",
+    "frozen_on": "2026-10-26",
+    "file": "course_lab/demos/i2_6_policy_v1.yaml"
+  },
+  "N": {
+    "lab_runs": 15,
+    "earlier_variants": {
+      "I6.2 scorers": 6,
+      "I6.3 model variants": 5
+    },
+    "n_for_deflation": 26,
+    "registry_verify": "15 rows, chain intact",
+    "anchor": [
+      15,
+      "ac8891e418a7"
+    ]
+  },
+  "candidates": {
+    "draft": {
+      "candidate": "First draft: hosted, names visible, all years",
+      "verdict": "PROMOTE",
+      "failed_gates": [],
+      "n_gates_passed": 10,
+      "n_gates": 10,
+      "evidence": {
+        "headline_net_sharpe": 2.7748,
+        "ci_lo": 2.0629,
+        "ci_hi": 3.4753,
+        "t_stat": 9.6122,
+        "n_trials_registry": 26,
+        "sr0": 1.7947,
+        "dsr": 0.9998,
+        "pbo": 0.0,
+        "cpcv_paths": 36,
+        "cpcv_median": 2.7748,
+        "cpcv_p5": 2.7748,
+        "cpcv_p95": 2.7748,
+        "net_sharpe_2x_costs": 2.0202,
+        "net_sharpe_lag_plus_1": 2.4737,
+        "lag_retention": 0.8915,
+        "confirmation_median": 0.1741,
+        "confirmation_share_positive": 0.7,
+        "confirmation_passed": true
+      },
+      "window": {
+        "window": "Y01-Y12",
+        "years": 12.0,
+        "years_needed_for_t3_at_this_sharpe": 1.2,
+        "se_of_sharpe": 0.64
+      },
+      "gates": [
+        {
+          "kind": "kill",
+          "gate": "headline net Sharpe >= baseline",
+          "threshold": 0.5,
+          "value": 2.7748,
+          "passed": true
+        },
+        {
+          "kind": "kill",
+          "gate": "CPCV 5th-percentile path Sharpe > 0",
+          "threshold": 0.0,
+          "value": 2.7748,
+          "passed": true
+        },
+        {
+          "kind": "kill",
+          "gate": "lag retention (+1 day) >= 0.75",
+          "threshold": 0.75,
+          "value": 0.8915,
+          "passed": true
+        },
+        {
+          "kind": "promote",
+          "gate": "CPCV median path Sharpe >= baseline",
+          "threshold": 0.5,
+          "value": 2.7748,
+          "passed": true
+        },
+        {
+          "kind": "promote",
+          "gate": "DSR >= 0.95 (N from registry)",
+          "threshold": 0.95,
+          "value": 0.9998,
+          "passed": true
+        },
+        {
+          "kind": "promote",
+          "gate": "PBO <= 0.20",
+          "threshold": 0.2,
+          "value": 0.0,
+          "passed": true
+        },
+        {
+          "kind": "promote",
+          "gate": "95% CI lower bound > 0",
+          "threshold": 0.0,
+          "value": 2.0629,
+          "passed": true
+        },
+        {
+          "kind": "promote",
+          "gate": "net Sharpe at 2x costs > 0",
+          "threshold": 0.0,
+          "value": 2.0202,
+          "passed": true
+        },
+        {
+          "kind": "promote",
+          "gate": "t-statistic >= 3.0",
+          "threshold": 3.0,
+          "value": 9.6122,
+          "passed": true
+        },
+        {
+          "kind": "promote",
+          "gate": "pre-registered confirmation passed",
+          "threshold": 1,
+          "value": 1.0,
+          "passed": true
+        }
+      ]
+    },
+    "A": {
+      "candidate": "Candidate A: hosted, masked, post-cutoff years",
+      "verdict": "KILL",
+      "failed_gates": [
+        "headline net Sharpe >= baseline",
+        "CPCV 5th-percentile path Sharpe > 0",
+        "lag retention (+1 day) >= 0.75",
+        "CPCV median path Sharpe >= baseline",
+        "DSR >= 0.95 (N from registry)",
+        "PBO <= 0.20",
+        "95% CI lower bound > 0",
+        "net Sharpe at 2x costs > 0",
+        "t-statistic >= 3.0",
+        "pre-registered confirmation passed"
+      ],
+      "n_gates_passed": 0,
+      "n_gates": 10,
+      "evidence": {
+        "headline_net_sharpe": -0.482,
+        "ci_lo": -1.408,
+        "ci_hi": 0.447,
+        "t_stat": -0.964,
+        "n_trials_registry": 26,
+        "sr0": 0.6502,
+        "dsr": 0.0119,
+        "pbo": 0.3376,
+        "cpcv_paths": 36,
+        "cpcv_median": -0.1504,
+        "cpcv_p5": -0.8803,
+        "cpcv_p95": 0.1463,
+        "net_sharpe_2x_costs": -1.3531,
+        "net_sharpe_lag_plus_1": -0.4269,
+        "lag_retention": null,
+        "confirmation_median": 0.2394,
+        "confirmation_share_positive": 0.6,
+        "confirmation_passed": false
+      },
+      "window": {
+        "window": "Y09-Y12 (after the cutoff)",
+        "years": 4.0,
+        "years_needed_for_t3_at_this_sharpe": null,
+        "se_of_sharpe": 0.53
+      },
+      "gates": [
+        {
+          "kind": "kill",
+          "gate": "headline net Sharpe >= baseline",
+          "threshold": 0.5,
+          "value": -0.482,
+          "passed": false
+        },
+        {
+          "kind": "kill",
+          "gate": "CPCV 5th-percentile path Sharpe > 0",
+          "threshold": 0.0,
+          "value": -0.8803,
+          "passed": false
+        },
+        {
+          "kind": "kill",
+          "gate": "lag retention (+1 day) >= 0.75",
+          "threshold": 0.75,
+          "value": null,
+          "passed": false
+        },
+        {
+          "kind": "promote",
+          "gate": "CPCV median path Sharpe >= baseline",
+          "threshold": 0.5,
+          "value": -0.1504,
+          "passed": false
+        },
+        {
+          "kind": "promote",
+          "gate": "DSR >= 0.95 (N from registry)",
+          "threshold": 0.95,
+          "value": 0.0119,
+          "passed": false
+        },
+        {
+          "kind": "promote",
+          "gate": "PBO <= 0.20",
+          "threshold": 0.2,
+          "value": 0.3376,
+          "passed": false
+        },
+        {
+          "kind": "promote",
+          "gate": "95% CI lower bound > 0",
+          "threshold": 0.0,
+          "value": -1.408,
+          "passed": false
+        },
+        {
+          "kind": "promote",
+          "gate": "net Sharpe at 2x costs > 0",
+          "threshold": 0.0,
+          "value": -1.3531,
+          "passed": false
+        },
+        {
+          "kind": "promote",
+          "gate": "t-statistic >= 3.0",
+          "threshold": 3.0,
+          "value": -0.964,
+          "passed": false
+        },
+        {
+          "kind": "promote",
+          "gate": "pre-registered confirmation passed",
+          "threshold": 1,
+          "value": 0.0,
+          "passed": false
+        }
+      ]
+    },
+    "B": {
+      "candidate": "Candidate B: time-restricted, all years",
+      "verdict": "KILL",
+      "failed_gates": [
+        "headline net Sharpe >= baseline",
+        "CPCV 5th-percentile path Sharpe > 0",
+        "CPCV median path Sharpe >= baseline",
+        "DSR >= 0.95 (N from registry)",
+        "PBO <= 0.20",
+        "95% CI lower bound > 0",
+        "net Sharpe at 2x costs > 0",
+        "t-statistic >= 3.0"
+      ],
+      "n_gates_passed": 2,
+      "n_gates": 10,
+      "evidence": {
+        "headline_net_sharpe": 0.4068,
+        "ci_lo": -0.17,
+        "ci_hi": 0.9865,
+        "t_stat": 1.4091,
+        "n_trials_registry": 26,
+        "sr0": 0.1872,
+        "dsr": 0.7772,
+        "pbo": 0.9035,
+        "cpcv_paths": 36,
+        "cpcv_median": 0.0694,
+        "cpcv_p5": -0.2984,
+        "cpcv_p95": 0.5252,
+        "net_sharpe_2x_costs": -0.3634,
+        "net_sharpe_lag_plus_1": 0.4026,
+        "lag_retention": 0.9897,
+        "confirmation_median": 0.1741,
+        "confirmation_share_positive": 0.7,
+        "confirmation_passed": true
+      },
+      "window": {
+        "window": "Y01-Y12",
+        "years": 12.0,
+        "years_needed_for_t3_at_this_sharpe": 54.4,
+        "se_of_sharpe": 0.3
+      },
+      "gates": [
+        {
+          "kind": "kill",
+          "gate": "headline net Sharpe >= baseline",
+          "threshold": 0.5,
+          "value": 0.4068,
+          "passed": false
+        },
+        {
+          "kind": "kill",
+          "gate": "CPCV 5th-percentile path Sharpe > 0",
+          "threshold": 0.0,
+          "value": -0.2984,
+          "passed": false
+        },
+        {
+          "kind": "kill",
+          "gate": "lag retention (+1 day) >= 0.75",
+          "threshold": 0.75,
+          "value": 0.9897,
+          "passed": true
+        },
+        {
+          "kind": "promote",
+          "gate": "CPCV median path Sharpe >= baseline",
+          "threshold": 0.5,
+          "value": 0.0694,
+          "passed": false
+        },
+        {
+          "kind": "promote",
+          "gate": "DSR >= 0.95 (N from registry)",
+          "threshold": 0.95,
+          "value": 0.7772,
+          "passed": false
+        },
+        {
+          "kind": "promote",
+          "gate": "PBO <= 0.20",
+          "threshold": 0.2,
+          "value": 0.9035,
+          "passed": false
+        },
+        {
+          "kind": "promote",
+          "gate": "95% CI lower bound > 0",
+          "threshold": 0.0,
+          "value": -0.17,
+          "passed": false
+        },
+        {
+          "kind": "promote",
+          "gate": "net Sharpe at 2x costs > 0",
+          "threshold": 0.0,
+          "value": -0.3634,
+          "passed": false
+        },
+        {
+          "kind": "promote",
+          "gate": "t-statistic >= 3.0",
+          "threshold": 3.0,
+          "value": 1.4091,
+          "passed": false
+        },
+        {
+          "kind": "promote",
+          "gate": "pre-registered confirmation passed",
+          "threshold": 1,
+          "value": 1.0,
+          "passed": true
+        }
+      ]
+    }
+  },
+  "cutoff_audit": {
+    "first_draft": {
+      "net_sharpe_before": 4.13,
+      "net_sharpe_after": -0.44,
+      "ic_before": 0.1694,
+      "ic_after": 0.0272
+    },
+    "candidate_A": {
+      "net_sharpe_before": 1.62,
+      "net_sharpe_after": -0.48,
+      "ic_before": 0.0778,
+      "ic_after": 0.0272
+    },
+    "candidate_B": {
+      "net_sharpe_before": 0.77,
+      "net_sharpe_after": -0.48,
+      "ic_before": 0.0466,
+      "ic_after": 0.0272
+    },
+    "ic_standard_error": 0.0099
+  },
+  "audits": {
+    "harness_parity_max_abs_diff_net_returns": 0.0,
+    "llm_hosted_masked_avg3_h20": {
+      "feature_perturbation_gap": 0.0,
+      "feed_truncation_gap": 0.0,
+      "feed_truncation_passed": true
+    },
+    "llm_hosted_masked_avg3_h20_DATEJOIN": {
+      "feature_perturbation_gap": 0.0,
+      "feed_truncation_gap": 2.868491676645162,
+      "feed_truncation_passed": false
+    },
+    "cache": {
+      "key": "sha256(text)[:12] + model id + prompt version",
+      "duplicate_text_share_pct": 66.0
+    }
+  },
+  "inference_bill": [
+    {
+      "candidate": "draft",
+      "passes": 3,
+      "tokens_per_item": 598.0,
+      "million_tokens_per_year": 1.46,
+      "net_return_pct_per_year": 25.3,
+      "net_pnl_usd_per_year_at_50k": 12641.0,
+      "breakeven_usd_per_1000_items_at_50k": 5160.0,
+      "breakeven_usd_per_million_tokens_at_50k": 8635.0
+    },
+    {
+      "candidate": "A",
+      "passes": 3,
+      "tokens_per_item": 598.0,
+      "million_tokens_per_year": 1.46,
+      "net_return_pct_per_year": -3.7,
+      "net_pnl_usd_per_year_at_50k": -1840.0,
+      "breakeven_usd_per_1000_items_at_50k": null,
+      "breakeven_usd_per_million_tokens_at_50k": null
+    },
+    {
+      "candidate": "B",
+      "passes": 3,
+      "tokens_per_item": 598.0,
+      "million_tokens_per_year": 1.46,
+      "net_return_pct_per_year": 3.6,
+      "net_pnl_usd_per_year_at_50k": 1811.0,
+      "breakeven_usd_per_1000_items_at_50k": 739.0,
+      "breakeven_usd_per_million_tokens_at_50k": 1237.0
+    }
+  ],
+  "confirmation": {
+    "seeds": "101-110",
+    "market_sharpe_median": 0.45,
+    "note": "new histories: the simulated model has no memory of them"
+  },
+  "full_sample_net_sharpe": {
+    "first_draft": 2.77,
+    "candidate_A_all_years": 1.01,
+    "candidate_B": 0.41
+  },
+  "seconds": 64
+}

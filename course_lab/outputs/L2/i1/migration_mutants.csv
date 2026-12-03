@@ -1,0 +1,11 @@
+mutant,edit,target,net_sharpe,clean_net_sharpe,golden,weights,contract,perturb,caught_by
+M1,"hold loop runs 9 days, not 10",zero,-0.05,0.0100,True,True,False,False,"golden, weights"
+M2,'tidy' >= to > in the breakout test,zero,0.01,0.0100,False,False,False,False,NOTHING
+M3,rolling max made centred 'for symmetry',zero,-7.36,0.0100,True,True,False,True,"golden, weights, perturb"
+M4,drop the +5 age margin on momentum,momentum,0.54,0.5400,True,True,False,False,"golden, weights"
+M5,fill NaN scores with 0 'to avoid NaNs',momentum,0.54,0.5400,False,False,False,False,NOTHING
+M6,"rebalance every 7 days, not 5",momentum,0.8,0.5400,True,True,False,False,"golden, weights"
+M7,default fill moved to the close ('cleaner'),momentum,0.55,0.5400,True,False,False,False,golden
+M8,universe switched to today's survivors,momentum,-0.68,0.5400,True,True,False,False,"golden, weights"
+M9,costs off 'for a cleaner chart',momentum,1.32,0.5400,True,False,False,False,golden
+M10,annualise with 365 'like the crypto tutorial',momentum,,0.5400,False,False,True,False,contract

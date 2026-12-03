@@ -1,0 +1,4 @@
+line,factor,sharpe
+"baseline (vectorised, Y01-Y12)",1,1.231
+after the 26% haircut,0.74,0.911
+after the 58% haircut,0.42,0.517

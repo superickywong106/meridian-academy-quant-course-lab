@@ -1,0 +1,46 @@
+{
+  "alarm_after_publication_null": {
+    "hit_rate": 1,
+    "ic_cusum": 2,
+    "ic_cusum_x": 3,
+    "ic_roll252": 1,
+    "sharpe_gap": 2,
+    "sharpe_gap_x": 6
+  },
+  "baseline_seed3": {
+    "hit0": 0.5238095238095238,
+    "ic_mu": 0.004726762677668072,
+    "ic_sd": 0.0642176283710402,
+    "sr0": 0.6042201786237448,
+    "sr0_x": 0.023788783094280987
+  },
+  "calibration_seeds": [
+    401,
+    410
+  ],
+  "decay_days": 504,
+  "false_alarms_on_test_null": {
+    "hit_rate": 1,
+    "ic_cusum": 0,
+    "ic_cusum_x": 0,
+    "ic_roll252": 0,
+    "sharpe_gap": 1,
+    "sharpe_gap_x": 1
+  },
+  "fixed_clock": "2026-11-04T00:00:00Z",
+  "label": "SIMULATED EXTENSION: planted momentum coefficient decays after an illustrative publication date; Ground-Truth Market, synthetic dollars",
+  "publication_day": 1764,
+  "test_seeds": [
+    301,
+    320
+  ],
+  "thresholds": {
+    "hit_rate": 3.3459194013887963,
+    "ic_cusum": 117.72687335906025,
+    "ic_cusum_x": 117.98909721711023,
+    "ic_roll252": 3.4517281570018192,
+    "sharpe_gap": 1.960314406424089,
+    "sharpe_gap_x": 2.2514519890376197
+  },
+  "vectorised_net_sharpe_seed3_y01_y12": 1.2312258687222764
+}

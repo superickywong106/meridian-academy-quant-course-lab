@@ -1,0 +1,200 @@
+{
+  "market": {
+    "sharpe": 0.5,
+    "years": 12.0,
+    "standard_error": 0.31,
+    "ci95": [
+      -0.1,
+      1.1
+    ],
+    "sortino": 0.73,
+    "annual_returns_pct": [
+      -5.0,
+      33.6,
+      11.2,
+      -27.8,
+      -11.1,
+      45.0,
+      17.0,
+      -23.2,
+      21.1,
+      12.0,
+      37.7,
+      7.7
+    ],
+    "losing_years": [
+      "Y01",
+      "Y04",
+      "Y05",
+      "Y08"
+    ],
+    "losing_years_count": 4
+  },
+  "p_losing_year_pct_by_sharpe": {
+    "0.25": 40.1,
+    "0.5": 30.9,
+    "0.75": 22.7,
+    "1.0": 15.9,
+    "1.5": 6.7,
+    "2.0": 2.3,
+    "3.0": 0.1
+  },
+  "lie1_error_bars": [
+    {
+      "true_sharpe": 0.5,
+      "years": 1,
+      "standard_error": 1.06,
+      "ci95_low": -1.58,
+      "ci95_high": 2.58
+    },
+    {
+      "true_sharpe": 0.5,
+      "years": 3,
+      "standard_error": 0.61,
+      "ci95_low": -0.7,
+      "ci95_high": 1.7
+    },
+    {
+      "true_sharpe": 0.5,
+      "years": 5,
+      "standard_error": 0.47,
+      "ci95_low": -0.43,
+      "ci95_high": 1.43
+    },
+    {
+      "true_sharpe": 0.5,
+      "years": 12,
+      "standard_error": 0.31,
+      "ci95_low": -0.1,
+      "ci95_high": 1.1
+    },
+    {
+      "true_sharpe": 1.0,
+      "years": 1,
+      "standard_error": 1.22,
+      "ci95_low": -1.4,
+      "ci95_high": 3.4
+    },
+    {
+      "true_sharpe": 1.0,
+      "years": 3,
+      "standard_error": 0.71,
+      "ci95_low": -0.39,
+      "ci95_high": 2.39
+    },
+    {
+      "true_sharpe": 1.0,
+      "years": 5,
+      "standard_error": 0.55,
+      "ci95_low": -0.07,
+      "ci95_high": 2.07
+    },
+    {
+      "true_sharpe": 1.0,
+      "years": 12,
+      "standard_error": 0.35,
+      "ci95_low": 0.31,
+      "ci95_high": 1.69
+    }
+  ],
+  "lie2_wrong_clock": [
+    {
+      "series": "raw daily returns",
+      "sharpe_daily_clock": 0.5,
+      "sharpe_5day_clock": 0.48,
+      "sharpe_21day_clock": 0.49,
+      "lag1_autocorr": 0.0,
+      "sortino": 0.73
+    },
+    {
+      "series": "5-day average marks",
+      "sharpe_daily_clock": 1.11,
+      "sharpe_5day_clock": 0.64,
+      "sharpe_21day_clock": 0.58,
+      "lag1_autocorr": 0.81,
+      "sortino": 1.65
+    },
+    {
+      "series": "21-day average marks",
+      "sharpe_daily_clock": 2.29,
+      "sharpe_5day_clock": 1.09,
+      "sharpe_21day_clock": 0.69,
+      "lag1_autocorr": 0.95,
+      "sortino": 3.52
+    }
+  ],
+  "lie3_toy_option_seller": {
+    "toy_rules": "earn +0.05%/day +- 0.15% noise; with probability 1/750 per day a claim of -6%",
+    "true_long_run_sharpe": 2.49,
+    "records": 10000,
+    "record_length_years": 3,
+    "share_of_records_with_no_claim_day": 0.368,
+    "median_sharpe_of_claim_free_records": 5.29,
+    "median_sharpe_of_records_with_a_claim": 2.15,
+    "median_sharpe_all_records": 2.62,
+    "share_of_claim_free_records_with_zero_down_months": 0.09,
+    "claim_day_in_quiet_sigmas": 40.0,
+    "median_max_drawdown_pct_3y": -6.1,
+    "sortino_of_a_claim_free_record_median": 9.9,
+    "avg_down_months_in_claim_free_36": 2.32
+  },
+  "lie4_same_sharpe_other_path": {
+    "sharpe_real_order": 0.5,
+    "max_dd_real_order_pct": -46.9,
+    "longest_underwater_real_order_days": 922,
+    "shuffles": 1000,
+    "sharpe_every_shuffle": "identical (same numbers, different order)",
+    "max_dd_shuffled_median_pct": -35.0,
+    "max_dd_shuffled_p5_p95_pct": [
+      -48.8,
+      -25.9
+    ],
+    "longest_underwater_shuffled_median_days": 971,
+    "longest_underwater_shuffled_p5_p95_days": [
+      505,
+      1782
+    ],
+    "share_of_shuffles_with_dd_at_least_as_deep_as_real_pct": 7.3,
+    "shuffle_1": {
+      "sharpe": 0.5,
+      "max_dd_pct": -23.7,
+      "longest_underwater_days": 555
+    },
+    "shuffle_2": {
+      "sharpe": 0.5,
+      "max_dd_pct": -36.1,
+      "longest_underwater_days": 1317
+    },
+    "leverage": {
+      "1x": {
+        "sharpe": 0.5,
+        "max_dd_pct": -46.9
+      },
+      "2x": {
+        "sharpe": 0.5,
+        "max_dd_pct": -74.0
+      },
+      "3x": {
+        "sharpe": 0.5,
+        "max_dd_pct": -88.3
+      }
+    }
+  },
+  "lie5_gross_vs_net": {
+    "strategy_zero_breakout": {
+      "gross_sharpe": 0.46,
+      "net_sharpe": 0.01,
+      "turnover_x_per_year": 43.1
+    },
+    "momentum_120_5_weekly": {
+      "gross_sharpe": 1.32,
+      "net_sharpe": 0.54,
+      "turnover_x_per_year": 38.7
+    },
+    "reversal_5d_daily": {
+      "gross_sharpe": 0.66,
+      "net_sharpe": -8.37,
+      "turnover_x_per_year": 410.8
+    }
+  }
+}

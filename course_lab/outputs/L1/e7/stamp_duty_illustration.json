@@ -1,0 +1,34 @@
+{
+  "what": "ILLUSTRATION. The simulation charges spread only. This adds ONE real-world line (stamp duty on every bought and every sold note) to show how large a dated fee table entry can be. Other HK lines (exchange fee, SFC and AFRC levies, settlement fee) and broker commission are NOT added; no blended fee is claimed.",
+  "inputs": {
+    "stamp_duty_rates_bps_per_unit_traded": {
+      "0.10% (since 17 Nov 2023)": 10.0,
+      "0.13% (1 Aug 2021 to 16 Nov 2023)": 13.0
+    },
+    "source": "research/quant/R6_market_structure_venues.md section 1.6 (tag [V])"
+  },
+  "formula": "annual drag = annual turnover (units traded per year) x rate per unit traded",
+  "results": {
+    "Strategy Zero (breakout 20/10)": {
+      "annual_turnover_x": 43.1,
+      "net_sharpe_spread_only_1x": 0.01,
+      "stamp_drag_pct_per_year_at_0.10% (since 17 Nov 2023)": 4.31,
+      "stamp_drag_pct_per_year_at_0.13% (1 Aug 2021 to 16 Nov 2023)": 5.6,
+      "net_sharpe_with_stamp_duty_0.10pct": -0.22
+    },
+    "Slow momentum 120/5": {
+      "annual_turnover_x": 38.7,
+      "net_sharpe_spread_only_1x": 0.54,
+      "stamp_drag_pct_per_year_at_0.10% (since 17 Nov 2023)": 3.87,
+      "stamp_drag_pct_per_year_at_0.13% (1 Aug 2021 to 16 Nov 2023)": 5.03,
+      "net_sharpe_with_stamp_duty_0.10pct": 0.13
+    },
+    "5-day reversal": {
+      "annual_turnover_x": 410.8,
+      "net_sharpe_spread_only_1x": -8.37,
+      "stamp_drag_pct_per_year_at_0.10% (since 17 Nov 2023)": 41.08,
+      "stamp_drag_pct_per_year_at_0.13% (1 Aug 2021 to 16 Nov 2023)": 53.4,
+      "net_sharpe_with_stamp_duty_0.10pct": -13.06
+    }
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "n_universes": 40,
+  "realised_sharpe_mean": 0.5,
+  "realised_sharpe_sd": 0.3,
+  "min": -0.24,
+  "max": 1.06,
+  "formula_standard_error_12y_at_sharpe_0p5": 0.306,
+  "best_universe": {
+    "seed": 22,
+    "sharpe": 1.06,
+    "final_wealth": 6.75
+  },
+  "worst_universe": {
+    "seed": 34,
+    "sharpe": -0.24,
+    "final_wealth": 0.55
+  },
+  "final_wealth_range": [
+    0.55,
+    6.75
+  ],
+  "universes_with_final_wealth_below_1": 3,
+  "canonical_seed_3": {
+    "sharpe": 0.5,
+    "final_wealth": 2.37
+  },
+  "windows": {
+    "1y": {
+      "windows": 480,
+      "share_sharpe_at_least_1_pct": 35.2,
+      "share_sharpe_at_least_1p5_pct": 19.6,
+      "share_negative_pct": 29.2,
+      "median": 0.62,
+      "p5": -1.24,
+      "p95": 2.36
+    },
+    "3y": {
+      "windows": 160,
+      "share_sharpe_at_least_1_pct": 21.2,
+      "share_sharpe_at_least_1p5_pct": 5.0,
+      "share_negative_pct": 20.0,
+      "median": 0.6,
+      "p5": -0.53,
+      "p95": 1.46
+    }
+  },
+  "ci_coverage": {
+    "truth_used": 0.503,
+    "formula_interval_covers": 38,
+    "of": 40,
+    "naive_1_over_sqrt_years_covers": 38
+  },
+  "worst_day_across_universes_pct": {
+    "median": -8.63,
+    "min": -18.42,
+    "max": -5.34,
+    "universes_with_a_day_worse_than_minus_8pct": 21
+  },
+  "reseeded_strategies": {
+    "momentum_net": {
+      "mean": 0.37,
+      "sd": 0.4,
+      "min": -0.89,
+      "max": 1.17,
+      "universes_with_net_sharpe_below_0_2": 10,
+      "universes_with_net_sharpe_negative": 5,
+      "universes_with_t_at_least_1p96": 12,
+      "universes_with_t_at_least_1p96_or_more_pct": 30.0
+    },
+    "coin_flip_zero_skill": {
+      "mean": -0.02,
+      "sd": 0.28,
+      "min": -0.52,
+      "max": 0.64,
+      "universes_with_sharpe_at_least_0_5": 2,
+      "universes_with_sharpe_at_least_0_3": 4,
+      "universes_with_t_at_least_1p96": 2
+    }
+  },
+  "years_for_t2": {
+    "0.25": 64.0,
+    "0.5": 16.0,
+    "0.75": 7.1,
+    "1.0": 4.0,
+    "1.5": 1.8,
+    "2.0": 1.0,
+    "3.0": 0.4
+  },
+  "sharpe_needed_for_t2_by_years": {
+    "1": 2.0,
+    "2": 1.41,
+    "3": 1.15,
+    "4": 1.0,
+    "5": 0.89,
+    "10": 0.63,
+    "16": 0.5
+  },
+  "luck_checks": {
+    "A_alex_best_of_20": {
+      "sharpe": 1.28,
+      "years": 5.0,
+      "ci95": [
+        0.09,
+        2.46
+      ],
+      "t": 2.85,
+      "n_tries": 20,
+      "t_needed": 3.02,
+      "sharpe_needed": 1.35,
+      "years_to_prove": 5.62,
+      "luck_best_of_n": [
+        0.49,
+        0.82,
+        1.25
+      ],
+      "verdict": "UNPROVEN"
+    },
+    "B_analyst_best_of_1000": {
+      "sharpe": 1.69,
+      "years": 5.0,
+      "ci95": [
+        0.32,
+        3.05
+      ],
+      "t": 3.77,
+      "n_tries": 1000,
+      "t_needed": 4.06,
+      "sharpe_needed": 1.81,
+      "years_to_prove": 5.79,
+      "luck_best_of_n": [
+        1.23,
+        1.43,
+        1.73
+      ],
+      "verdict": "UNPROVEN"
+    },
+    "C_planted_momentum_net": {
+      "sharpe": 0.54,
+      "years": 12.0,
+      "ci95": [
+        -0.06,
+        1.15
+      ],
+      "t": 1.88,
+      "n_tries": 1,
+      "t_needed": 1.96,
+      "sharpe_needed": 0.57,
+      "years_to_prove": 13.04,
+      "luck_best_of_n": [
+        -0.47,
+        -0.01,
+        0.48
+      ],
+      "verdict": "UNPROVEN"
+    }
+  },
+  "note": "Truth for the coverage test is the 40-universe mean, a slightly circular stand-in. Planted crash is in Y05 of every universe."
+}

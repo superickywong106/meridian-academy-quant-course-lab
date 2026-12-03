@@ -1,0 +1,197 @@
+{
+  "setup": {
+    "universe": "pit & age >= 130 (eligible for the 120/5 momentum), delisted names included until their last trade",
+    "label": "return from the OPEN of t+1 (T+1 rule); same stock only; after a delisting the money sits in cash (no dropna)",
+    "eval_dates": 3024,
+    "n_stocks_per_date_avg": 489.0
+  },
+  "ic_by_lag_binned": {
+    "1-3": {
+      "mom": 0.00297,
+      "rev": 0.00515,
+      "noise": -0.00054,
+      "oracle_mom": 0.00105,
+      "oracle_rev": 0.00673,
+      "se_one_lag": 0.00119
+    },
+    "4-6": {
+      "mom": 0.00258,
+      "rev": -0.00044,
+      "noise": 0.00102,
+      "oracle_mom": 0.00103,
+      "oracle_rev": 0.00088,
+      "se_one_lag": 0.00118
+    },
+    "7-10": {
+      "mom": 0.00253,
+      "rev": -0.00098,
+      "noise": 0.00043,
+      "oracle_mom": 0.001,
+      "oracle_rev": -0.00018,
+      "se_one_lag": 0.00118
+    },
+    "11-20": {
+      "mom": 0.00222,
+      "rev": -0.00099,
+      "noise": -8e-05,
+      "oracle_mom": 0.00074,
+      "oracle_rev": -0.00053,
+      "se_one_lag": 0.00117
+    },
+    "21-40": {
+      "mom": 0.00212,
+      "rev": 8e-05,
+      "noise": 0.00031,
+      "oracle_mom": 0.00047,
+      "oracle_rev": 1e-05,
+      "se_one_lag": 0.00118
+    },
+    "41-60": {
+      "mom": 0.00201,
+      "rev": -0.00099,
+      "noise": 0.0001,
+      "oracle_mom": 8e-05,
+      "oracle_rev": -0.00075,
+      "se_one_lag": 0.00118
+    }
+  },
+  "reversal_ic_half_life_days": 4,
+  "reversal_ic_lag1_to_lag5": [
+    0.00555,
+    0.00574,
+    0.00416,
+    0.00269,
+    -0.0009,
+    -0.00311,
+    -0.00101
+  ],
+  "momentum_ic_lag1": 0.00342,
+  "momentum_ic_lag_1_to_60_mean": 0.00219,
+  "horizon_trap": {
+    "momentum_ic_h1": 0.0034,
+    "momentum_ic_h20": 0.01034,
+    "momentum_ic_h60": 0.01666,
+    "momentum_t_h1": 2.84,
+    "momentum_t_h20": 1.93,
+    "momentum_t_h60": 1.71,
+    "momentum_naive_t_h20": 8.65,
+    "momentum_naive_t_h60": 13.26,
+    "momentum_ic_per_sqrt_h_h1": 0.0034,
+    "momentum_ic_per_sqrt_h_h20": 0.00231,
+    "momentum_ic_per_sqrt_h_h60": 0.00215,
+    "reversal_best_horizon_days": 3,
+    "reversal_ic_at_best": 0.00787,
+    "reversal_ic_h20": -0.00116,
+    "noise_ic_h60": 0.00161,
+    "noise_naive_t_h60": 1.96,
+    "reversal_t_h1_raw_vs_neutral_target": [
+      4.89,
+      7.33
+    ],
+    "momentum_best_ic_horizon_days": 60
+  },
+  "persistence": {
+    "1": {
+      "rank_autocorr_mom": 0.9896,
+      "rank_autocorr_rev": 0.7729
+    },
+    "2": {
+      "rank_autocorr_mom": 0.9796,
+      "rank_autocorr_rev": 0.5648
+    },
+    "3": {
+      "rank_autocorr_mom": 0.9698,
+      "rank_autocorr_rev": 0.3677
+    },
+    "5": {
+      "rank_autocorr_mom": 0.9506,
+      "rank_autocorr_rev": -0.0085
+    },
+    "10": {
+      "rank_autocorr_mom": 0.9039,
+      "rank_autocorr_rev": 0.0025
+    },
+    "21": {
+      "rank_autocorr_mom": 0.8041,
+      "rank_autocorr_rev": 0.0019
+    },
+    "42": {
+      "rank_autocorr_mom": 0.6247,
+      "rank_autocorr_rev": 0.0015
+    },
+    "63": {
+      "rank_autocorr_mom": 0.4525,
+      "rank_autocorr_rev": 0.0042
+    }
+  },
+  "pain_point_case": {
+    "feature": "120/5 momentum",
+    "label_horizon_days": 20,
+    "ic_h20": 0.01034,
+    "naive_t_h20": 8.65,
+    "honest_t_h20": 1.93,
+    "rebalance_every_2_days": {
+      "gross_sharpe": 1.48,
+      "net_sharpe": 0.25,
+      "net_sharpe_2x_costs": -0.98,
+      "turnover_x_per_year": 61.4,
+      "cost_drag_pct_per_year": 11.52
+    },
+    "rebalance_every_3_days": {
+      "gross_sharpe": 1.38,
+      "net_sharpe": 0.37,
+      "net_sharpe_2x_costs": -0.62,
+      "turnover_x_per_year": 50.1,
+      "cost_drag_pct_per_year": 9.41
+    },
+    "rebalance_every_1_day": {
+      "gross_sharpe": 1.42,
+      "net_sharpe": -0.32,
+      "turnover_x_per_year": 86.6,
+      "cost_drag_pct_per_year": 16.29
+    },
+    "rebalance_every_21_days": {
+      "gross_sharpe": 1.37,
+      "net_sharpe": 0.98,
+      "net_sharpe_2x_costs": 0.59,
+      "turnover_x_per_year": 18.8,
+      "cost_drag_pct_per_year": 3.56
+    },
+    "rebalance_every_5_days_course1_book": {
+      "gross_sharpe": 1.32,
+      "net_sharpe": 0.54,
+      "turnover_x_per_year": 38.7,
+      "cost_drag_pct_per_year": 7.27
+    }
+  },
+  "reversal_cannot_be_rescued": {
+    "best_net_sharpe_over_intervals": -0.94,
+    "best_gross_sharpe_over_intervals": 0.65,
+    "gross_sharpe_daily": 0.62,
+    "gross_sharpe_every_5_days": -0.27,
+    "gross_sharpe_every_21_days": -0.44
+  },
+  "truth_alignment": {
+    "momentum_feature_vs_oracle": 0.903,
+    "reversal_feature_vs_oracle": 0.91,
+    "noise_vs_oracle_mom": -0.001,
+    "noise_vs_oracle_rev": -0.0
+  },
+  "trial_counter": {
+    "n_pnl_variants": 14,
+    "per_signal": 7,
+    "note": "2 signals x 7 rebalance intervals; every Sharpe from the sweep carries N=14 (7 within its signal)"
+  },
+  "cross_checks": {
+    "course1_momentum_weekly": {
+      "gross": 1.32,
+      "net": 0.54,
+      "turnover_x": 38.7
+    },
+    "course1_reversal_daily": {
+      "gross": 0.66,
+      "net": -8.37,
+      "turnover_x": 410.8
+    }
+  }
+}

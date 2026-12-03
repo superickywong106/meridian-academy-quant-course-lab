@@ -1,0 +1,149 @@
+{
+  "volatility_vs_return": {
+    "target_a_next_week_log_volatility": {
+      "model": "ridge on log vol20, log vol60, log|5d return|, log cap; walk-forward",
+      "oos_r2_pct": 22.1,
+      "baseline_carry_vol20_forward_r2_pct": 9.2,
+      "rank_ic": 0.3969,
+      "rank_ic_t": 186.09,
+      "rank_icir_weekly": 8.306,
+      "rank_n_weeks": 502
+    },
+    "target_b_next_week_return": {
+      "oracle_r2_pct": 0.0048,
+      "ridge_oos_r2_pct": -0.0064,
+      "oracle_rank_ic": 0.0089,
+      "ridge_rank_ic": 0.0056
+    }
+  },
+  "label_definitions": {
+    "raw_return": {
+      "model": "raw_return",
+      "ic": 0.0044,
+      "ic_t": 1.63,
+      "icir_weekly": 0.073,
+      "n_weeks": 502,
+      "truth_alignment": 0.5,
+      "accuracy_vs_median_pct": 50.09,
+      "accuracy_traded_deciles_pct": 50.76,
+      "gross_sharpe": 1.03,
+      "net_sharpe": -1.29,
+      "net_sharpe_2x_costs": -3.17,
+      "net_cagr_pct": -11.1,
+      "net_max_dd_pct": -70.2,
+      "turnover_x_per_year": 100.6,
+      "edge_bps_per_unit_traded": 8.6,
+      "cost_bps_per_unit_traded": 19.8,
+      "break_even_cost_multiple": 0.43,
+      "standardised_coef_share_pct": {
+        "mom": 32.9,
+        "rev": -28.0,
+        "vol": -11.4,
+        "size": 27.7
+      }
+    },
+    "demeaned_return": {
+      "model": "demeaned_return",
+      "ic": 0.0056,
+      "ic_t": 2.1,
+      "icir_weekly": 0.094,
+      "n_weeks": 502,
+      "truth_alignment": 0.491,
+      "accuracy_vs_median_pct": 50.14,
+      "accuracy_traded_deciles_pct": 50.79,
+      "gross_sharpe": 0.97,
+      "net_sharpe": -1.29,
+      "net_sharpe_2x_costs": -3.14,
+      "net_cagr_pct": -11.1,
+      "net_max_dd_pct": -69.7,
+      "turnover_x_per_year": 102.3,
+      "edge_bps_per_unit_traded": 7.9,
+      "cost_bps_per_unit_traded": 19.0,
+      "break_even_cost_multiple": 0.42,
+      "standardised_coef_share_pct": {
+        "mom": 29.9,
+        "rev": -23.8,
+        "vol": -20.6,
+        "size": 25.7
+      }
+    },
+    "rank_label": {
+      "model": "rank_label",
+      "ic": 0.007,
+      "ic_t": 2.66,
+      "icir_weekly": 0.119,
+      "n_weeks": 502,
+      "truth_alignment": 0.427,
+      "accuracy_vs_median_pct": 50.18,
+      "accuracy_traded_deciles_pct": 50.85,
+      "gross_sharpe": 0.88,
+      "net_sharpe": -1.18,
+      "net_sharpe_2x_costs": -2.9,
+      "net_cagr_pct": -10.3,
+      "net_max_dd_pct": -66.7,
+      "turnover_x_per_year": 99.5,
+      "edge_bps_per_unit_traded": 7.5,
+      "cost_bps_per_unit_traded": 18.0,
+      "break_even_cost_multiple": 0.42,
+      "standardised_coef_share_pct": {
+        "mom": 18.5,
+        "rev": -22.3,
+        "vol": -31.3,
+        "size": 27.9
+      }
+    },
+    "up_down_label_logistic": {
+      "ic": 0.0072,
+      "ic_t": 2.69,
+      "icir_weekly": 0.12,
+      "n_weeks": 502,
+      "truth_alignment": 0.376,
+      "accuracy_vs_median_pct": 50.15,
+      "accuracy_traded_deciles_pct": 50.71,
+      "gross_sharpe": 0.87,
+      "net_sharpe": -0.99,
+      "net_sharpe_2x_costs": -2.6,
+      "net_cagr_pct": -8.8,
+      "net_max_dd_pct": -62.9,
+      "turnover_x_per_year": 89.5,
+      "edge_bps_per_unit_traded": 8.4,
+      "cost_bps_per_unit_traded": 18.2,
+      "break_even_cost_multiple": 0.46,
+      "paired_ic_t_vs_ridge": 1.2,
+      "paired_ic_t_vs_ridge_neutral": -0.75,
+      "standardised_coef_share_pct": {
+        "mom": 21.9,
+        "rev": -16.6,
+        "vol": -30.7,
+        "size": 30.8
+      }
+    }
+  },
+  "ridge_lag_table_gross_sharpe": {
+    "t+1_close": 1.13,
+    "t+1_open": 0.97,
+    "t+2_open": 0.73
+  },
+  "momentum_rule_lag_table_gross_sharpe": {
+    "t+1_close": 1.31,
+    "t+1_open": 1.32,
+    "t+2_open": 1.41
+  },
+  "sample_sizes": {
+    "index_weekly_observations_12y": 624,
+    "oos_weeks": 502,
+    "stock_weeks_total": 306905,
+    "stock_weeks_oos": 244799,
+    "avg_stocks_per_week": 488.7
+  },
+  "index_direction_classifier": {
+    "model": "logistic on index 5d return, 60d return, 20d vol; scaler inside a Pipeline; walk-forward",
+    "oos_weeks": 502,
+    "accuracy_pct": 50.2,
+    "always_up_accuracy_pct": 53.6,
+    "share_of_weeks_model_says_up_pct": 76.3,
+    "timing_sharpe_long_or_cash": 0.36,
+    "buy_and_hold_sharpe": 0.46,
+    "note": "weekly close-to-close index returns, no trading costs modelled; the base rate is the benchmark for accuracy"
+  }
+}

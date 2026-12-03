@@ -1,0 +1,43 @@
+{
+  "units": "simulated US$ millions per day; adv_musd = 0.4% of market cap in gtm.py (a lab simplification)",
+  "adv_musd_quantiles": {
+    "p1": 0.35,
+    "p5": 0.92,
+    "p25": 3.42,
+    "p50": 8.38,
+    "p75": 22.13,
+    "p95": 94.33,
+    "p99": 248.49
+  },
+  "adv_p99_over_p1": 710,
+  "median_stock_daily_vol_pct": 2.32,
+  "sqrt_law_overlay": {
+    "formula": "impact_bps = Y * daily_vol * sqrt(order / ADV) * 1e4   (square-root law, E1.4; Y of order one)",
+    "inputs": {
+      "adv_musd": 8.38,
+      "daily_vol_pct": 2.32,
+      "Y": [
+        0.5,
+        1.0
+      ]
+    },
+    "orders": [
+      {
+        "who": "Alex: $50k over 20 names = $2,500",
+        "order_musd": 0.0025,
+        "order_pct_of_adv": 0.03,
+        "impact_bps_Y0.5": 2.0,
+        "impact_bps_Y1.0": 4.0,
+        "inside_validated_window_0.1pct_to_10pct_of_adv": false
+      },
+      {
+        "who": "Morgan: $3bn over 100 names = $30m",
+        "order_musd": 30.0,
+        "order_pct_of_adv": 357.995,
+        "impact_bps_Y0.5": 219.4,
+        "impact_bps_Y1.0": 438.8,
+        "inside_validated_window_0.1pct_to_10pct_of_adv": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+paper,code,result,replication,why_it_differs
+"Course 2 I3/I4: momentum 120/5 long-short, point-in-time universe","course_lab/experiments (momentum family), seed 3",net Sharpe 0.54 (gross 1.32),"same rule on 10 fresh markets (seeds 201-210): median net 0.13, 6 of 10 positive, 3 above 0.50",the rule was picked on seed 3 from a grid; one 12-year path is one draw; the fresh median is the honest size of the edge
+"same claim, original recipe vs strict screen",mom_universes.csv,"original recipe (all names, gross) 1.32","strict screen: large-cap half, net of costs 0.20",microcaps and costs: the profit sits in names that are expensive or impossible to trade
+"same claim, where the profit sits",mom_delist_attribution.json,64.2% of gross profit is delisting-day shorts,net Sharpe if delisting day returns 0%: -0.23; at -30%: 0.25,"a short held into a delisting is a position you could rarely have borrowed; the simulator pays it, the world may not"

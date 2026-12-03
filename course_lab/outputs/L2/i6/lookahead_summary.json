@@ -1,0 +1,107 @@
+{
+  "label": "SIMULATED; no model is called",
+  "mask_leak_assumption": 0.25,
+  "memory_strength": 0.15,
+  "distraction_strength": 1.0,
+  "part1_course1_model": {
+    "sharpe_before": 1.43,
+    "se_before": 0.5,
+    "sharpe_after": 0.38,
+    "se_after": 0.52,
+    "years_before": 8.0,
+    "years_after": 4.0,
+    "matches_outputs_L1_llm_lookahead_sim_json": true,
+    "course1_before_sharpe": 1.43,
+    "course1_after_sharpe": 0.38,
+    "after_over_se": 0.73,
+    "gap": 1.05
+  },
+  "part2_sensitivity": [
+    {
+      "memory_that_survives_masking": 0.0,
+      "sharpe_before": -0.12,
+      "se_before": 0.35,
+      "sharpe_after": 0.38,
+      "se_after": 0.52
+    },
+    {
+      "memory_that_survives_masking": 0.25,
+      "sharpe_before": 0.26,
+      "se_before": 0.36,
+      "sharpe_after": 0.38,
+      "se_after": 0.52
+    },
+    {
+      "memory_that_survives_masking": 0.5,
+      "sharpe_before": 0.62,
+      "se_before": 0.39,
+      "sharpe_after": 0.38,
+      "se_after": 0.52
+    },
+    {
+      "memory_that_survives_masking": 1.0,
+      "sharpe_before": 1.43,
+      "se_before": 0.5,
+      "sharpe_after": 0.38,
+      "se_after": 0.52
+    }
+  ],
+  "part3": {
+    "hosted_names_visible": {
+      "sharpe_before": 4.86,
+      "sharpe_after": 0.41,
+      "ic_before": 0.1694,
+      "ic_after": 0.0272
+    },
+    "hosted_entity_masked": {
+      "sharpe_before": 2.36,
+      "sharpe_after": 0.39,
+      "ic_before": 0.0778,
+      "ic_after": 0.0272
+    },
+    "time_restricted": {
+      "sharpe_before": 1.5,
+      "sharpe_after": 0.39,
+      "ic_before": 0.0466,
+      "ic_after": 0.0272
+    },
+    "ic_standard_error": 0.0099
+  },
+  "part3b_twelve_draws": {
+    "hosted_entity_masked": {
+      "median_sharpe_gap": 1.18,
+      "min_sharpe_gap": -0.33,
+      "max_sharpe_gap": 1.97,
+      "share_of_draws_sharpe_gap_over_1": 0.67,
+      "median_ic_gap": 0.0382,
+      "min_ic_gap": 0.025,
+      "max_ic_gap": 0.0632
+    },
+    "hosted_names_visible": {
+      "median_sharpe_gap": 3.65,
+      "min_sharpe_gap": 2.47,
+      "max_sharpe_gap": 4.45,
+      "share_of_draws_sharpe_gap_over_1": 1.0,
+      "median_ic_gap": 0.1295,
+      "min_ic_gap": 0.1154,
+      "max_ic_gap": 0.1531
+    },
+    "time_restricted": {
+      "median_sharpe_gap": 0.3,
+      "min_sharpe_gap": -1.17,
+      "max_sharpe_gap": 1.11,
+      "share_of_draws_sharpe_gap_over_1": 0.17,
+      "median_ic_gap": 0.0073,
+      "min_ic_gap": -0.0057,
+      "max_ic_gap": 0.0326
+    }
+  },
+  "calendar": {
+    "training_cutoff": "start of Y09",
+    "clean_years_after_cutoff": 4.0,
+    "standard_error_of_sharpe_over_clean_years": 0.53,
+    "years_needed_for_t2_at_sharpe_0_5": 16.0,
+    "years_needed_for_t2_at_sharpe_1_0": 4.0,
+    "formula": "t = Sharpe x sqrt(years)  ->  years = (t / Sharpe)^2  [MATH]"
+  }
+}

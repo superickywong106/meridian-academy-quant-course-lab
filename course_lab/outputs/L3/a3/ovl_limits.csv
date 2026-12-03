@@ -1,0 +1,5 @@
+book,overlay,days_below_minus_2pct,days_below_minus_3pct,days_below_minus_4pct,worst_day_pct,max_dd_pct,net_sharpe
+equal capital,off,33,7,3,-7.4025,-32.0153,0.5778
+equal capital,market_vol_dial on all sleeves,19,4,1,-4.0966,-27.9159,0.5471
+volatility-budgeted,off,10,0,0,-2.912,-14.8038,1.0348
+volatility-budgeted,market_vol_dial on all sleeves,8,0,0,-2.912,-15.5614,0.9033

@@ -1,0 +1,16 @@
+fault,control_removed_in_naive,injected_events,state_machine_flags,seq_gap_days,recon_break_days,halted_days,gate_refusals,sent_over_intended_days,naive_recon_break_days,naive_book_error_shares,naive_end_gross_pct_of_full_book,naive_peak_exposure_error_pct,naive_end_exposure_error_pct,desk_book_error_shares,desk_end_gross_pct_of_full_book,desk_peak_exposure_error_pct,desk_end_exposure_error_pct,naive_market_closed_rejects,desk_market_closed_rejects,desk_recovered_without_manual_action
+clean,none,0,0,0,0,0,0,0,0,0,100.0,0.0,0.0,0,100.0,0.0,0.0,0,0,True
+duplicate_fill_same_exec_id,dedupe,1802,1802,0,0,0,0,0,4,0,96.0,12.89,3.85,0,100.0,0.0,0.0,0,0,True
+duplicate_fill_new_exec_id,auto_resync,338,732,0,4,0,0,4,4,7518,95.5,4.45,4.43,0,99.9,1.73,0.07,0,0,False
+out_of_order_reports,dedupe,2262,0,0,0,0,0,0,0,0,100.0,0.0,0.0,0,100.0,0.0,0.0,0,0,True
+lost_ack_same_id_retry,replay_gaps+dedupe,76,304,3,0,0,0,0,4,0,100.0,1.2,0.04,0,100.0,0.0,0.0,0,0,True
+lost_ack_new_id_retry_BUG,none,97,0,3,0,0,0,3,0,0,100.0,0.09,0.0,0,100.0,0.09,0.0,0,0,False
+disconnect_with_replay,replay_gaps,1,0,0,0,0,0,0,0,0,100.0,0.0,0.0,0,100.0,0.0,0.0,0,0,True
+disconnect_lossy_seq_gap,auto_resync,222,0,1,1,0,0,0,4,2699,100.0,0.0,0.0,0,100.0,0.0,0.0,0,0,True
+disconnect_lossy_silent,auto_resync,222,0,0,1,0,0,0,4,2699,100.0,0.0,0.0,0,100.0,0.0,0.0,0,0,True
+reject_storm_4h,catch_up_wave,392,0,0,0,0,0,0,0,0,100.1,22.47,0.0,0,100.0,0.39,0.0,0,0,True
+stale_price_3h,stale_gate,0,0,0,0,0,294,0,0,0,100.0,0.0,0.0,0,100.0,0.14,0.0,0,0,True
+clock_skew_95min,preflight,1,0,0,0,1,686,0,0,0,100.0,0.0,0.0,0,100.0,32.51,0.0,98,0,True
+kill_minus_9_at_10_31,broker_first_restart+auto_resync,0,0,0,0,0,0,0,4,0,0.2,5.65,0.0,0,100.0,0.0,0.0,0,0,True
+short_recall_buy_in,auto_resync,1,1,0,0,0,0,0,0,0,95.6,4.42,4.42,0,95.6,4.42,4.42,0,0,False
+half_day_and_holiday,calendar,295,0,0,0,1,686,0,0,0,83.7,32.51,16.31,0,99.9,32.51,0.07,98,0,True

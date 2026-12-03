@@ -1,0 +1,146 @@
+{
+  "aum_musd": 20.0,
+  "caps": [
+    {
+      "book": "momentum_weekly",
+      "cap_pct_adv": 0,
+      "gross_sharpe": 1.3224304918122924,
+      "net_mean_pct": 5.104122586460993,
+      "net_sharpe_spread_only": 0.5431468096039477,
+      "p95_days_to_finish_dollars": 1.0,
+      "share_order_dollars_done_day1": 1.0,
+      "tracking_gap_vs_paper_book": 0.0
+    },
+    {
+      "book": "momentum_weekly",
+      "cap_pct_adv": 20,
+      "gross_sharpe": 1.3619095881730168,
+      "net_mean_pct": 5.489894189983743,
+      "net_sharpe_spread_only": 0.5881052792293598,
+      "p95_days_to_finish_dollars": 3.0,
+      "share_order_dollars_done_day1": 0.8482416113009922,
+      "tracking_gap_vs_paper_book": 0.009957815981571064
+    },
+    {
+      "book": "momentum_weekly",
+      "cap_pct_adv": 10,
+      "gross_sharpe": 1.3806885071214765,
+      "net_mean_pct": 5.732143507591447,
+      "net_sharpe_spread_only": 0.6188077960269142,
+      "p95_days_to_finish_dollars": 5.0,
+      "share_order_dollars_done_day1": 0.7044223185954559,
+      "tracking_gap_vs_paper_book": 0.023785112544273228
+    },
+    {
+      "book": "momentum_weekly",
+      "cap_pct_adv": 5,
+      "gross_sharpe": 1.3873199618107113,
+      "net_mean_pct": 5.983930013433432,
+      "net_sharpe_spread_only": 0.6527204535323281,
+      "p95_days_to_finish_dollars": 10.0,
+      "share_order_dollars_done_day1": 0.5154441651869786,
+      "tracking_gap_vs_paper_book": 0.05134278279809927
+    },
+    {
+      "book": "momentum_weekly",
+      "cap_pct_adv": 2,
+      "gross_sharpe": 1.412064428107204,
+      "net_mean_pct": 6.747799832148884,
+      "net_sharpe_spread_only": 0.7502674895328519,
+      "p95_days_to_finish_dollars": 24.0,
+      "share_order_dollars_done_day1": 0.27946529653119884,
+      "tracking_gap_vs_paper_book": 0.11893096468561275
+    },
+    {
+      "book": "reversal_5d_daily",
+      "cap_pct_adv": 0,
+      "gross_sharpe": 0.6574017910707185,
+      "net_mean_pct": -72.65890453012163,
+      "net_sharpe_spread_only": -8.355209365487646,
+      "p95_days_to_finish_dollars": 1.0,
+      "share_order_dollars_done_day1": 1.0,
+      "tracking_gap_vs_paper_book": 0.0
+    },
+    {
+      "book": "reversal_5d_daily",
+      "cap_pct_adv": 20,
+      "gross_sharpe": 0.5784187309517396,
+      "net_mean_pct": -65.34667777436928,
+      "net_sharpe_spread_only": -7.674758371952607,
+      "p95_days_to_finish_dollars": 3.0,
+      "share_order_dollars_done_day1": 0.8490826820279522,
+      "tracking_gap_vs_paper_book": 0.0508675482802292
+    },
+    {
+      "book": "reversal_5d_daily",
+      "cap_pct_adv": 10,
+      "gross_sharpe": 0.5801889213321337,
+      "net_mean_pct": -57.65931011704921,
+      "net_sharpe_spread_only": -6.959781599359619,
+      "p95_days_to_finish_dollars": 5.0,
+      "share_order_dollars_done_day1": 0.7025161636197217,
+      "tracking_gap_vs_paper_book": 0.11774739192187215
+    },
+    {
+      "book": "reversal_5d_daily",
+      "cap_pct_adv": 5,
+      "gross_sharpe": 0.532741551455636,
+      "net_mean_pct": -47.531288276570564,
+      "net_sharpe_spread_only": -6.024804529374117,
+      "p95_days_to_finish_dollars": 10.0,
+      "share_order_dollars_done_day1": 0.5061021832041669,
+      "tracking_gap_vs_paper_book": 0.23196107223387868
+    },
+    {
+      "book": "reversal_5d_daily",
+      "cap_pct_adv": 2,
+      "gross_sharpe": 0.5818981132961414,
+      "net_mean_pct": -31.495264501150633,
+      "net_sharpe_spread_only": -4.518441052463593,
+      "p95_days_to_finish_dollars": 24.0,
+      "share_order_dollars_done_day1": 0.26448132272136005,
+      "tracking_gap_vs_paper_book": 0.44047551784034916
+    }
+  ],
+  "participation_momentum_book": [
+    {
+      "aum_musd": 5,
+      "dollar_weighted_median_pct_adv": 1.17353,
+      "median_days_to_complete_at_pov": 0.0923346,
+      "median_order_pct_adv": 0.923346,
+      "p95_days_to_complete_at_pov": 1.03173,
+      "p95_order_pct_adv": 10.3173,
+      "share_dollars_above_10pct_adv": 0.0589805,
+      "share_dollars_inside_validity_window": 0.886759
+    },
+    {
+      "aum_musd": 50,
+      "dollar_weighted_median_pct_adv": 11.7353,
+      "median_days_to_complete_at_pov": 0.923346,
+      "median_order_pct_adv": 9.23346,
+      "p95_days_to_complete_at_pov": 10.3173,
+      "p95_order_pct_adv": 103.173,
+      "share_dollars_above_10pct_adv": 0.54097,
+      "share_dollars_inside_validity_window": 0.458269
+    },
+    {
+      "aum_musd": 500,
+      "dollar_weighted_median_pct_adv": 117.353,
+      "median_days_to_complete_at_pov": 9.23346,
+      "median_order_pct_adv": 92.3346,
+      "p95_days_to_complete_at_pov": 103.173,
+      "p95_order_pct_adv": 1031.73,
+      "share_dollars_above_10pct_adv": 0.945739,
+      "share_dollars_inside_validity_window": 0.0542062
+    }
+  ],
+  "schedule": {
+    "bars": 78,
+    "order_pct_of_day_volume": 6.0,
+    "pov10_finishes_at_bar": 53,
+    "pov10_finishes_at_share_of_day": 0.6794871794871795,
+    "volume_in_first_and_last_12_bars_pct": 49.02789518174134,
+    "volume_share_first_bar_pct": 2.531229454306378,
+    "volume_share_mid_bar_pct": 0.6331275562044795
+  }
+}

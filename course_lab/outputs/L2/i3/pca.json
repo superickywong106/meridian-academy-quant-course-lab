@@ -1,0 +1,149 @@
+{
+  "panel": {
+    "rows": 287304,
+    "features": 40,
+    "train_rows": 142190,
+    "test_rows": 144194,
+    "test_weeks": 301,
+    "train_years": "Y01-Y06 (decision days to 10 days before Y07)",
+    "test_years": "Y07-Y12"
+  },
+  "pipelines": [
+    {
+      "pipeline": "raw40: ridge on all 40 features",
+      "ic": 0.00562,
+      "t": 1.71,
+      "n_weeks": 301,
+      "paired_t_vs_pca_train_only": -0.64
+    },
+    {
+      "pipeline": "pca_train_only: PCA(8) fit on training rows, then frozen",
+      "ic": 0.00734,
+      "t": 2.29,
+      "n_weeks": 301,
+      "paired_t_vs_pca_train_only": NaN
+    },
+    {
+      "pipeline": "pca_full_sample: PCA(8) fit on train + test rows",
+      "ic": 0.00727,
+      "t": 2.3,
+      "n_weeks": 301,
+      "paired_t_vs_pca_train_only": -0.12
+    },
+    {
+      "pipeline": "pca_expanding: PCA(8) refit each year on the past only",
+      "ic": 0.00732,
+      "t": 2.33,
+      "n_weeks": 301,
+      "paired_t_vs_pca_train_only": -0.03
+    },
+    {
+      "pipeline": "groupwise_train: PCA(2) inside each family, train only",
+      "ic": 0.00697,
+      "t": 2.2,
+      "n_weeks": 301,
+      "paired_t_vs_pca_train_only": -0.42
+    },
+    {
+      "pipeline": "select_train: top 8 features by |IC| on training rows",
+      "ic": -0.00165,
+      "t": -0.48,
+      "n_weeks": 301,
+      "paired_t_vs_pca_train_only": -3.54
+    },
+    {
+      "pipeline": "select_full: top 8 features by |IC| on ALL rows (test labels seen)",
+      "ic": 0.00033,
+      "t": 0.1,
+      "n_weeks": 301,
+      "paired_t_vs_pca_train_only": -2.6
+    }
+  ],
+  "loadings": {
+    "abs_cosine_train_vs_full": [
+      0.9999,
+      0.9986,
+      0.9986,
+      0.9994,
+      0.998,
+      0.9987,
+      0.998,
+      0.7107
+    ],
+    "min_abs_cosine": 0.7107,
+    "family_purity_global_pc": [
+      0.501,
+      0.883,
+      0.524,
+      0.59,
+      0.463,
+      0.574,
+      0.328,
+      0.563
+    ],
+    "dominant_family": [
+      "distance",
+      "volatility",
+      "reversal",
+      "momentum",
+      "reversal",
+      "volatility",
+      "reversal",
+      "momentum"
+    ],
+    "explained_variance_share_8_pcs_train_only": 0.8914,
+    "group_explained_variance": {
+      "momentum": {
+        "explained_variance_share_pc1": 0.6444025813633334,
+        "explained_variance_share_pc2": 0.16951539977083513
+      },
+      "reversal": {
+        "explained_variance_share_pc1": 0.6979834659255456,
+        "explained_variance_share_pc2": 0.13542617112897623
+      },
+      "volatility": {
+        "explained_variance_share_pc1": 0.7963401143277195,
+        "explained_variance_share_pc2": 0.1018703755423579
+      },
+      "distance": {
+        "explained_variance_share_pc1": 0.7512870470159773,
+        "explained_variance_share_pc2": 0.1442215144114646
+      }
+    }
+  },
+  "noise_control": {
+    "n_seeds": 40,
+    "pca_train_only": {
+      "mean_ic": -9e-05,
+      "sd_ic": 0.00257,
+      "share_of_seeds_with_positive_ic": 0.5
+    },
+    "pca_full_sample": {
+      "mean_ic": -8e-05,
+      "sd_ic": 0.00267,
+      "share_of_seeds_with_positive_ic": 0.53
+    },
+    "select_train": {
+      "mean_ic": -2e-05,
+      "sd_ic": 0.0028,
+      "share_of_seeds_with_positive_ic": 0.55
+    },
+    "select_full": {
+      "mean_ic": 0.00475,
+      "sd_ic": 0.00226,
+      "share_of_seeds_with_positive_ic": 0.97
+    }
+  },
+  "paired_t_pca_full_minus_train_only": -0.12066833843978803,
+  "paired_t_select_full_minus_train": 1.430770984031024,
+  "trial_counter": {
+    "n_pipelines_scored": 167,
+    "note": "8 pipelines on the real panel (7 distinct + the raw benchmark) + 4 x 40 noise runs; a diagnostic comparison"
+  },
+  "four_leakage_rules": [
+    "fit on train only",
+    "transform with frozen parameters",
+    "never fit on all data together",
+    "for time series use an expanding or rolling fit"
+  ]
+}

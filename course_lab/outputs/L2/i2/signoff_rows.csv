@@ -1,0 +1,3 @@
+strategy,sharpe,ci_lo,ci_hi,n_trials,sr0,dsr,t_stat,pbo
+"Momentum 120/5, net",0.5428,-0.0160,1.0826,89,1.3179,0.0035,1.8804,0.1200
+"Strategy Zero 20/10, point-in-time, net",0.0129,-0.5590,0.5769,89,2.4548,0.0000,0.0445,0.0000

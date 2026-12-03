@@ -1,0 +1,55 @@
+{
+  "note": "Strategy Zero, T+1 open, 20-day-high breakout held 10 days. Universe fix = survivors -> point-in-time; cost fix = gross -> net of the half-spread model.",
+  "corners": {
+    "survivors_gross": {
+      "sharpe": 0.6,
+      "cagr_pct": 9.6,
+      "vol_pct": 18.1,
+      "max_dd_pct": -42.0,
+      "longest_underwater_days": 725,
+      "final_wealth": 2.998
+    },
+    "pit_gross": {
+      "sharpe": 0.46,
+      "cagr_pct": 6.9,
+      "vol_pct": 18.1,
+      "max_dd_pct": -47.7,
+      "longest_underwater_days": 1050,
+      "final_wealth": 2.219
+    },
+    "survivors_net": {
+      "sharpe": 0.16,
+      "cagr_pct": 1.3,
+      "vol_pct": 18.1,
+      "max_dd_pct": -51.3,
+      "longest_underwater_days": 2277,
+      "final_wealth": 1.17
+    },
+    "pit_net": {
+      "sharpe": 0.01,
+      "cagr_pct": -1.4,
+      "vol_pct": 18.1,
+      "max_dd_pct": -58.1,
+      "longest_underwater_days": 2651,
+      "final_wealth": 0.845
+    }
+  },
+  "path_course_order": {
+    "start": 0.6,
+    "after_universe_fix": 0.46,
+    "after_cost_fix": 0.01,
+    "universe_step": -0.14,
+    "cost_step": -0.45
+  },
+  "path_costs_first": {
+    "start": 0.6,
+    "after_cost_fix": 0.16,
+    "after_universe_fix": 0.01,
+    "cost_step": -0.44,
+    "universe_step": -0.15
+  },
+  "end_point_sharpe_both_paths": 0.01,
+  "annual_turnover_x_pit": 43.1,
+  "annual_cost_drag_pct_pit": 8.04,
+  "annual_cost_drag_pct_survivors": 7.84
+}

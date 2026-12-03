@@ -1,0 +1,130 @@
+{
+  "rows": [
+    {
+      "mutant": "M1",
+      "edit": "hold loop runs 9 days, not 10",
+      "target": "zero",
+      "net_sharpe": -0.05,
+      "clean_net_sharpe": 0.01,
+      "golden": true,
+      "weights": true,
+      "contract": false,
+      "perturb": false,
+      "caught_by": "golden, weights"
+    },
+    {
+      "mutant": "M2",
+      "edit": "'tidy' >= to > in the breakout test",
+      "target": "zero",
+      "net_sharpe": 0.01,
+      "clean_net_sharpe": 0.01,
+      "golden": false,
+      "weights": false,
+      "contract": false,
+      "perturb": false,
+      "caught_by": "NOTHING"
+    },
+    {
+      "mutant": "M3",
+      "edit": "rolling max made centred 'for symmetry'",
+      "target": "zero",
+      "net_sharpe": -7.36,
+      "clean_net_sharpe": 0.01,
+      "golden": true,
+      "weights": true,
+      "contract": false,
+      "perturb": true,
+      "caught_by": "golden, weights, perturb"
+    },
+    {
+      "mutant": "M4",
+      "edit": "drop the +5 age margin on momentum",
+      "target": "momentum",
+      "net_sharpe": 0.54,
+      "clean_net_sharpe": 0.54,
+      "golden": true,
+      "weights": true,
+      "contract": false,
+      "perturb": false,
+      "caught_by": "golden, weights"
+    },
+    {
+      "mutant": "M5",
+      "edit": "fill NaN scores with 0 'to avoid NaNs'",
+      "target": "momentum",
+      "net_sharpe": 0.54,
+      "clean_net_sharpe": 0.54,
+      "golden": false,
+      "weights": false,
+      "contract": false,
+      "perturb": false,
+      "caught_by": "NOTHING"
+    },
+    {
+      "mutant": "M6",
+      "edit": "rebalance every 7 days, not 5",
+      "target": "momentum",
+      "net_sharpe": 0.8,
+      "clean_net_sharpe": 0.54,
+      "golden": true,
+      "weights": true,
+      "contract": false,
+      "perturb": false,
+      "caught_by": "golden, weights"
+    },
+    {
+      "mutant": "M7",
+      "edit": "default fill moved to the close ('cleaner')",
+      "target": "momentum",
+      "net_sharpe": 0.55,
+      "clean_net_sharpe": 0.54,
+      "golden": true,
+      "weights": false,
+      "contract": false,
+      "perturb": false,
+      "caught_by": "golden"
+    },
+    {
+      "mutant": "M8",
+      "edit": "universe switched to today's survivors",
+      "target": "momentum",
+      "net_sharpe": -0.68,
+      "clean_net_sharpe": 0.54,
+      "golden": true,
+      "weights": true,
+      "contract": false,
+      "perturb": false,
+      "caught_by": "golden, weights"
+    },
+    {
+      "mutant": "M9",
+      "edit": "costs off 'for a cleaner chart'",
+      "target": "momentum",
+      "net_sharpe": 1.32,
+      "clean_net_sharpe": 0.54,
+      "golden": true,
+      "weights": false,
+      "contract": false,
+      "perturb": false,
+      "caught_by": "golden"
+    },
+    {
+      "mutant": "M10",
+      "edit": "annualise with 365 'like the crypto tutorial'",
+      "target": "momentum",
+      "net_sharpe": "",
+      "clean_net_sharpe": 0.54,
+      "golden": false,
+      "weights": false,
+      "contract": true,
+      "perturb": false,
+      "caught_by": "contract"
+    }
+  ],
+  "n_mutants": 10,
+  "n_caught": 8,
+  "survivors": [
+    "M2",
+    "M5"
+  ]
+}

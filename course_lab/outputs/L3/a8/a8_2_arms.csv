@@ -1,0 +1,5 @@
+arm,override_prob,promoted,false_promotions,false_share_of_promoted,real_promoted,real_found_share,bug_promoted
+founder_alone_bar_after_looking,n/a,2000,1460,0.73,540,1,847
+rules_committee,0,316,21,0.0664557,295,0.546296,12
+solo_memo_override_10,0.1,490,165,0.336735,325,0.601852,95
+solo_memo_override_30,0.3,819,451,0.550672,368,0.681481,259

@@ -1,0 +1,7 @@
+environment,python,pandas,blas_threads_env,book_weights_sha256,book_net_returns_sha256,book_bit_identical_to_E0,net_sharpe_17_digits,max_abs_diff_net_returns,data_version,data_version_same_as_E0,rolling_std_same_as_E0,covariance_sha256,covariance_same_as_E0,dot_product,dot_same_as_E0,top_eigenvalue_same_as_E0
+E0 reference,3.12.3,3.0.5,default,fd24cd38ae14,baffcb3c1305,True,0.5277124246722598,0,d-b9b72efed345,True,True,176fce1f7a46,True,0.02046519794084406,True,True
+E1 pandas 2.2.3,3.12.3,2.2.3,default,fd24cd38ae14,baffcb3c1305,True,0.5277124246722598,0,d-06e88b8b9b8c,False,True,176fce1f7a46,True,0.02046519794084406,True,True
+E2 Python 3.13,3.13.16,3.0.5,default,fd24cd38ae14,baffcb3c1305,True,0.5277124246722598,0,d-b9b72efed345,True,True,176fce1f7a46,True,0.02046519794084406,True,True
+E3 1 BLAS thread,3.12.3,3.0.5,1,fd24cd38ae14,baffcb3c1305,True,0.5277124246722598,0,d-b9b72efed345,True,True,161f388c5d9c,False,0.02046519794084148,False,True
+E4 2 BLAS threads,3.12.3,3.0.5,2,fd24cd38ae14,baffcb3c1305,True,0.5277124246722598,0,d-b9b72efed345,True,True,443e80891a6f,False,0.020465197940839758,False,True
+E5 4 BLAS threads,3.12.3,3.0.5,4,fd24cd38ae14,baffcb3c1305,True,0.5277124246722598,0,d-b9b72efed345,True,True,176fce1f7a46,True,0.02046519794084406,True,True

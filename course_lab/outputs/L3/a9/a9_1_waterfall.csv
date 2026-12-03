@@ -1,0 +1,7 @@
+step,value,total
+"Book profit, no fees (after trading costs)",1.09258e+07,False
+Compounding lost on money paid out,-2.55692e+06,False
+Fund expenses,-900000,False
+Management fee,-790444,False
+Performance fee,-1.33569e+06,False
+Investor profit,5.34275e+06,True

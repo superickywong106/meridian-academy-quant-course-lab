@@ -1,0 +1,9 @@
+{"name": "Strategy Zero (PIT)", "family": "breakout", "execution": "t+1_open", "n_tried": 1, "gross_sharpe": 0.46, "net_sharpe": 0.01}
+{"name": "Trend: 200-day sleeve", "family": "trend", "execution": "t+1_open", "n_tried": 5, "gross_sharpe": 0.59, "net_sharpe": 0.55}
+{"name": "Reversal: 5-day L/S", "family": "reversal", "execution": "t+1_open", "n_tried": 10, "gross_sharpe": 0.66, "net_sharpe": -8.37}
+{"name": "Ranking: 120/5 momentum", "family": "momentum", "execution": "t+1_open", "n_tried": 1, "gross_sharpe": 1.32, "net_sharpe": 0.54}
+{"name": "Strategy Zero as built", "family": "ledger_A", "execution": "same_bar", "n_tried": 1, "gross_sharpe": 2.47, "net_sharpe": 2.07}
+{"name": "Strategy Zero, T+1 open", "family": "ledger_B", "execution": "t+1_open", "n_tried": 1, "gross_sharpe": 0.6, "net_sharpe": 0.16}
+{"name": "Strategy Zero, PIT", "family": "ledger_C", "execution": "t+1_open", "n_tried": 1, "gross_sharpe": 0.46, "net_sharpe": 0.01}
+{"name": "Trend with centred window", "family": "trend_bug", "execution": "t+1_open", "n_tried": 1, "gross_sharpe": -2.1, "net_sharpe": -2.19}
+{"name": "Trend: claims N=1", "family": "trend", "execution": "t+1_open", "n_tried": 1, "gross_sharpe": 0.59, "net_sharpe": 0.55}

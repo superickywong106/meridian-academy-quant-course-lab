@@ -1,0 +1,34 @@
+{
+  "distress_delistings": 151,
+  "book_side_on_delisting_day": {
+    "short": 85,
+    "long": 0,
+    "not_held": 66
+  },
+  "sum_daily_gross_return_pct": 148.5,
+  "sum_daily_net_return_pct": 61.2,
+  "sum_from_delisting_days_pct": 95.4,
+  "share_of_gross_pnl_from_delisting_days_pct": 64.2,
+  "share_of_net_pnl_from_delisting_days_pct": 155.9,
+  "net_pnl_without_delisting_days_pct": -34.2,
+  "y05_gross_sum_pct": 29.6,
+  "y05_from_delisting_days_pct": 22.2,
+  "distress_delistings_inside_crash_window": 14,
+  "crash_window_days": 45,
+  "crash_window_gross_return_pct": 23.5,
+  "crash_window_market_pct": -12.3,
+  "crash_window_gross_sum_pct": 21.5,
+  "crash_window_sum_from_delisting_days_pct": 10.7,
+  "scenario_delisting_return_0pct": {
+    "net_sharpe": -0.23,
+    "gross_sharpe": 0.59
+  },
+  "scenario_delisting_return_minus30pct": {
+    "net_sharpe": 0.25,
+    "gross_sharpe": 1.05
+  },
+  "scenario_delisting_return_minus50pct_as_simulated": {
+    "net_sharpe": 0.54,
+    "gross_sharpe": 1.32
+  }
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "cells": 24000,
+    "cells_changed": 0,
+    "max_abs_change": 0.0,
+    "rows_checked": 400,
+    "scaler": "window"
+  },
+  {
+    "cells": 24000,
+    "cells_changed": 23955,
+    "max_abs_change": 3.709,
+    "rows_checked": 400,
+    "scaler": "full_history"
+  }
+]

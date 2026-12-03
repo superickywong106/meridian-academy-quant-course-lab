@@ -1,0 +1,6 @@
+kpi,definition,value_at_top_of_band,green,amber,red
+AUM divided by median ADV of the universe,"AUM / median ADV (all tradable names, US$m)",0.0447106,at or below the top of the band,up to 1.5x it,"above 1.5x it, or any rise with no review"
+"Median order, % of ADV",median over order name-days,0.0521504,<= 1%,1% to 5%,> 5%
+"95th-percentile order, % of ADV",95th percentile over order name-days,0.369968,<= 5%,5% to 10%,> 10%: outside the validated window
+Realised / modelled cost,realised slippage per unit traded (vs arrival mid) / modelled cost per unit traded,1,<= 1.25,1.25 to 1.6,">= 1.6 (80% of the break-even multiple, 2.0)"
+Tracking gap vs paper book,sum |live weight - paper weight| / sum |paper weight|,0,<= 5%,5% to 15%,> 15%

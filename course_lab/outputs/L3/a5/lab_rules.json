@@ -1,0 +1,15 @@
+{
+  "hold": "otherwise",
+  "not_in_the_rules": [
+    "last month's P&L",
+    "last quarter's P&L"
+  ],
+  "resize": "AUM > tell number OR share of traded dollars above 10% of ADV > 5%  -> size to the tell number",
+  "retire": "ic_cusum_x OR sharpe_gap_x above the A5.1 calibration threshold AND trailing-504d ex-delisting net Sharpe < 0",
+  "would_change_my_mind": [
+    "ex-delisting 504d IC z-score below -2 for two consecutive monthly checks -> retire review",
+    "refit Y outside 0.3-1.4 (the A5.3 bootstrap band) -> redo the capacity memo before any size increase",
+    "p95 order above 10% of ADV after resizing -> resize again, not retire"
+  ],
+  "written_on": "2026-11-04"
+}

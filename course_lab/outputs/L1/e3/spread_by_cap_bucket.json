@@ -1,0 +1,73 @@
+{
+  "formula": "half_spread_bps = clip(2 + 20 / sqrt(cap_bn), 1.5, 60)  (stylised lab model in gtm.py, not measured data)",
+  "universe": "point-in-time universe, Y01-Y12, simulated US$",
+  "n_stock_days": 1511730,
+  "mean_half_spread_bps_all_stock_days": 18.9,
+  "median_half_spread_bps_all_stock_days": 15.8,
+  "share_of_stock_days_at_60bps_cap_pct": 1.86,
+  "round_trip_is_two_half_spreads": true,
+  "buckets": [
+    {
+      "bucket": "< $0.5bn",
+      "share_of_stock_days_pct": 14.31,
+      "median_cap_bn": 0.3,
+      "median_half_spread_bps": 38.72,
+      "median_round_trip_bps": 77.44,
+      "median_adv_musd": 1.19
+    },
+    {
+      "bucket": "$0.5-1bn",
+      "share_of_stock_days_pct": 14.46,
+      "median_cap_bn": 0.73,
+      "median_half_spread_bps": 25.43,
+      "median_round_trip_bps": 50.86,
+      "median_adv_musd": 2.91
+    },
+    {
+      "bucket": "$1-2bn",
+      "share_of_stock_days_pct": 19.84,
+      "median_cap_bn": 1.43,
+      "median_half_spread_bps": 18.74,
+      "median_round_trip_bps": 37.47,
+      "median_adv_musd": 5.71
+    },
+    {
+      "bucket": "$2-5bn",
+      "share_of_stock_days_pct": 24.3,
+      "median_cap_bn": 3.07,
+      "median_half_spread_bps": 13.41,
+      "median_round_trip_bps": 26.82,
+      "median_adv_musd": 12.29
+    },
+    {
+      "bucket": "$5-10bn",
+      "share_of_stock_days_pct": 12.8,
+      "median_cap_bn": 6.9,
+      "median_half_spread_bps": 9.62,
+      "median_round_trip_bps": 19.23,
+      "median_adv_musd": 27.59
+    },
+    {
+      "bucket": "> $10bn",
+      "share_of_stock_days_pct": 14.28,
+      "median_cap_bn": 18.0,
+      "median_half_spread_bps": 6.71,
+      "median_round_trip_bps": 13.43,
+      "median_adv_musd": 71.99
+    }
+  ],
+  "momentum_weekly_large_cap_filter": {
+    "all names": {
+      "gross_sharpe": 1.32,
+      "net_sharpe_1x": 0.54,
+      "turnover_x": 38.7,
+      "cost_bps_per_unit_traded": 18.8
+    },
+    "cap >= $2bn at t": {
+      "gross_sharpe": 0.36,
+      "net_sharpe_1x": -0.06,
+      "turnover_x": 44.2,
+      "cost_bps_per_unit_traded": 10.8
+    }
+  }
+}

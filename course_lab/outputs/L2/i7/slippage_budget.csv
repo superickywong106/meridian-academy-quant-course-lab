@@ -1,0 +1,10 @@
+book,budget_share,gross_pct_per_yr,cost_bps_per_unit,allowed_turnover_x,actual_turnover_x,over_budget_by
+"Slow momentum, weekly",0.25,12.37,18.8,16.4,38.7,2.35
+"Slow momentum, weekly",0.333,12.37,18.8,21.9,38.7,1.76
+"Slow momentum, weekly",0.5,12.37,18.8,32.9,38.7,1.18
+Strategy Zero,0.25,8.28,18.7,11.1,43.1,3.89
+Strategy Zero,0.333,8.28,18.7,14.8,43.1,2.92
+Strategy Zero,0.5,8.28,18.7,22.1,43.1,1.95
+"5-day reversal, daily",0.25,5.71,19.1,7.5,410.8,54.97
+"5-day reversal, daily",0.333,5.71,19.1,10,410.8,41.22
+"5-day reversal, daily",0.5,5.71,19.1,14.9,410.8,27.48

@@ -1,0 +1,84 @@
+{
+  "window": [
+    1335,
+    1380
+  ],
+  "sessions": 45,
+  "k_scale_B": 0.6708831186260609,
+  "sigma_daily_B_pct": 1.8401370354355968,
+  "stress_B_total_pct": -8.1,
+  "A_window_total_pct": 0.6956807682720001,
+  "A_window_peak_to_trough_pct": -5.984310016040073,
+  "B_window_total_pct": -8.099999999999996,
+  "B_hold_worst_dd_pct": 15.578834992843305,
+  "pnl": {
+    "A": {
+      "no rules (hold)": 0.7,
+      "process": 0.32,
+      "hero": 2.17,
+      "panic": 0.7
+    },
+    "B": {
+      "no rules (hold)": -8.1,
+      "process": -4.27,
+      "hero": -14.58,
+      "panic": -1.72
+    }
+  },
+  "worst_dd_B": {
+    "no rules (hold)": 15.58,
+    "process": 12.06,
+    "hero": 21.53,
+    "panic": 9.72
+  },
+  "sizes_B": {
+    "process": [
+      0.0,
+      1.0
+    ],
+    "hero": [
+      1.0,
+      2.0
+    ],
+    "panic": [
+      0.0,
+      1.0
+    ]
+  },
+  "score_of_12": {
+    "process": 12,
+    "hero": 1,
+    "panic": 9
+  },
+  "scripted_lines": 8,
+  "computed_lines": 4,
+  "noise": {
+    "months": 1000,
+    "tried_for_1000": 1040,
+    "median_pct": {
+      "process": -2.5700107696850716,
+      "hero": 1.5116057010222783,
+      "panic": -3.4944907129977443
+    },
+    "p10_pct": {
+      "process": -11.272121088858595,
+      "hero": -25.481361530258386,
+      "panic": -8.712467796279297
+    },
+    "p90_pct": {
+      "process": 11.70228200862132,
+      "hero": 21.743985911999605,
+      "panic": 12.890892265639705
+    },
+    "share_hero_beats_process_pct": 57.599999999999994,
+    "share_panic_beats_process_pct": 63.4,
+    "share_hero_worse_than_minus_10_pct": 30.8,
+    "share_process_worse_than_minus_10_pct": 15.6
+  },
+  "process_sessions_at_lines_5_8_12": [
+    8,
+    8,
+    43
+  ],
+  "label": "SIMULATED; path B shape ILLUSTRATIVE; ladder ILLUSTRATIVE; eight scorecard lines are scripted role-play"
+}

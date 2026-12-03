@@ -1,0 +1,6 @@
+policy,rebalances,weight_traded_x_per_year,net_sharpe,max_dd_pct,cost_drag_pct_per_year
+calendar 21 days,132,0.4438,1.3432,-7.1000,0.1079
+calendar 63 days,44,0.2916,1.3252,-6.9000,0.0695
+calendar 252 days,11,0.1909,1.3299,-6.6000,0.0433
+risk band 25%,28,0.2724,1.3462,-7.1000,0.0655
+risk band 50%,11,0.2052,1.3650,-6.9000,0.0485

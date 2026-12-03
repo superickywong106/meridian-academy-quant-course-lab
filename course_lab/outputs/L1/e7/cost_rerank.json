@@ -1,0 +1,113 @@
+{
+  "net_sharpe": {
+    "Strategy Zero (breakout 20/10)": {
+      "0x": 0.46,
+      "1x": 0.01,
+      "2x": -0.43,
+      "3x": -0.87
+    },
+    "Slow momentum 120/5": {
+      "0x": 1.32,
+      "1x": 0.54,
+      "2x": -0.23,
+      "3x": -0.97
+    },
+    "5-day reversal": {
+      "0x": 0.66,
+      "1x": -8.37,
+      "2x": -17.21,
+      "3x": -25.7
+    }
+  },
+  "ranking_by_cost_multiple": {
+    "0x": [
+      {
+        "rank": 1,
+        "strategy": "Slow momentum 120/5",
+        "net_sharpe": 1.32
+      },
+      {
+        "rank": 2,
+        "strategy": "5-day reversal",
+        "net_sharpe": 0.66
+      },
+      {
+        "rank": 3,
+        "strategy": "Strategy Zero (breakout 20/10)",
+        "net_sharpe": 0.46
+      }
+    ],
+    "1x": [
+      {
+        "rank": 1,
+        "strategy": "Slow momentum 120/5",
+        "net_sharpe": 0.54
+      },
+      {
+        "rank": 2,
+        "strategy": "Strategy Zero (breakout 20/10)",
+        "net_sharpe": 0.01
+      },
+      {
+        "rank": 3,
+        "strategy": "5-day reversal",
+        "net_sharpe": -8.37
+      }
+    ],
+    "2x": [
+      {
+        "rank": 1,
+        "strategy": "Slow momentum 120/5",
+        "net_sharpe": -0.23
+      },
+      {
+        "rank": 2,
+        "strategy": "Strategy Zero (breakout 20/10)",
+        "net_sharpe": -0.43
+      },
+      {
+        "rank": 3,
+        "strategy": "5-day reversal",
+        "net_sharpe": -17.21
+      }
+    ],
+    "3x": [
+      {
+        "rank": 1,
+        "strategy": "Strategy Zero (breakout 20/10)",
+        "net_sharpe": -0.87
+      },
+      {
+        "rank": 2,
+        "strategy": "Slow momentum 120/5",
+        "net_sharpe": -0.97
+      },
+      {
+        "rank": 3,
+        "strategy": "5-day reversal",
+        "net_sharpe": -25.7
+      }
+    ]
+  },
+  "break_even_cost_multiple": {
+    "Strategy Zero (breakout 20/10)": 1.03,
+    "Slow momentum 120/5": 1.7,
+    "5-day reversal": 0.07
+  },
+  "cost_bps_per_unit_traded_at_1x": {
+    "Strategy Zero (breakout 20/10)": 18.7,
+    "Slow momentum 120/5": 18.8,
+    "5-day reversal": 19.1
+  },
+  "gross_edge_bps_per_unit_traded": {
+    "Strategy Zero (breakout 20/10)": 19.2,
+    "Slow momentum 120/5": 32.0,
+    "5-day reversal": 1.4
+  },
+  "annual_turnover_x": {
+    "Strategy Zero (breakout 20/10)": 43.1,
+    "Slow momentum 120/5": 38.7,
+    "5-day reversal": 410.8
+  },
+  "note": "net Sharpe = gross - m x modelled cost; checked against outputs/L1/cost_sensitivity.json"
+}

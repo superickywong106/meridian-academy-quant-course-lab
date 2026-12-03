@@ -1,0 +1,4 @@
+bet,item,severity,evidence
+B4,A1 timing,FATAL,"fill timing is same_bar, not the next open or later (the T+1 rule)"
+all,B6 N,NOTE,"registry: 5 rows, chain intact; N printed = 5"
+all,not checked,NOTE,borrow and financing not modelled; capacity not estimated in this sprint

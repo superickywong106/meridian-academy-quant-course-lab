@@ -1,0 +1,44 @@
+{
+  "code_version": "src-c66824382097",
+  "config": {
+    "allow_bug": false,
+    "commission_bps": 0.0,
+    "cost_mult": 1.0,
+    "cost_sweep": [
+      0.0,
+      1.0,
+      2.0,
+      3.0
+    ],
+    "execution": "t+1_open",
+    "gross_cap": 2.0,
+    "lags": [
+      "t+1_close",
+      "t+1_open",
+      "t+2_open"
+    ],
+    "market_seed": 3,
+    "monkeys": 0,
+    "seed": 0,
+    "start": 252,
+    "universe": "pit"
+  },
+  "config_hash": "dea2d9cdd013",
+  "data_version": "d-b9b72efed345",
+  "decision_log_sha256_16": "228da251ab580852",
+  "decisions_logged": 17437,
+  "lock_sha256_12": "7cd13928fb42",
+  "net_sharpe": 0.53,
+  "run_id": "18494bf4a2e3",
+  "seed": 0,
+  "strategy": "lab_mom_21d_neutral_tradable",
+  "universe": "pit",
+  "versions": {
+    "duckdb": "2.0.0",
+    "numpy": "2.5.4",
+    "pandas": "3.0.5",
+    "pyarrow": "26.0.0",
+    "python": "3.12.3"
+  },
+  "wall_clock": "not recorded here: it would make two identical runs differ"
+}

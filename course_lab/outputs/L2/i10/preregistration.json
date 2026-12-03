@@ -1,0 +1,9 @@
+{
+  "adopted_on": "2026-10-27",
+  "policy_v1_sha256": "4bf358945260702ec0ee31310949a777920e9af975d3ea2779e28d6310f5181e",
+  "policy_v1_1_sha256": "5b5be545b1ffef623caa1009acf55c6b0d328a5656d96ec8e81fa95ea19674f7",
+  "freeze_sha256_12": "5bb83f013f8d",
+  "candidates_scored_at_this_moment": 0,
+  "tail_limit_days": 150,
+  "cutoff_limit_standard_errors": 3.0
+}

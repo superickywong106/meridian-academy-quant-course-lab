@@ -1,0 +1,26 @@
+{
+  "stocks_ever_listed": 783,
+  "survivors_on_last_day": 500,
+  "delisted_distress": 151,
+  "delisted_takeover": 132,
+  "share_of_all_stocks_missing_from_survivor_list_pct": 36.1,
+  "distress_delisting_return_pct": -50.0,
+  "takeover_premium_pct": 30.0,
+  "equal_weight_point_in_time": {
+    "sharpe": 0.4,
+    "cagr_pct": 5.8,
+    "vol_pct": 18.1,
+    "max_dd_pct": -50.3,
+    "longest_underwater_days": 1783,
+    "final_wealth": 1.976
+  },
+  "equal_weight_survivors_only": {
+    "sharpe": 0.6,
+    "cagr_pct": 9.6,
+    "vol_pct": 18.1,
+    "max_dd_pct": -42.0,
+    "longest_underwater_days": 755,
+    "final_wealth": 3.02
+  },
+  "cagr_inflation_pct_per_year": 3.8
+}

@@ -1,0 +1,46 @@
+{
+  "book": "120/5 weekly decile long-short (Course 1 book)",
+  "break_even_cost_multiple": 1.701011528103245,
+  "by_y": {
+    "0.5": {
+      "break_even_aum_musd": 3.0590638288535406,
+      "break_even_aum_over_held_adv": 0.12088959962820962,
+      "dollar_max_aum_musd": 1.3595839239349068,
+      "dollar_max_aum_over_held_adv": 0.05372871094587094,
+      "dollar_pnl_at_dollar_max_musd": 0.02310848454265484,
+      "impact_drag_pct_per_yr_at_1m": 2.915361605116281,
+      "net_mean_pct_at_break_even": -1.6190752442450198e-15,
+      "net_mean_pct_at_dollar_max": 1.699673270317457,
+      "net_sharpe_at_500m": -4.518,
+      "net_sharpe_at_5m": -0.149,
+      "net_sharpe_at_break_even": -1.7093934277344356e-16,
+      "net_sharpe_at_dollar_max": 0.18004520484126624,
+      "ratio_max_over_break_even": 0.4444444444444444,
+      "share_of_after_spread_alpha_kept_at_dollar_max": 0.3333333333333331
+    },
+    "1.0": {
+      "break_even_aum_musd": 0.7647659572133851,
+      "break_even_aum_over_held_adv": 0.030222399907052406,
+      "dollar_max_aum_musd": 0.3398959809837267,
+      "dollar_max_aum_over_held_adv": 0.013432177736467736,
+      "dollar_pnl_at_dollar_max_musd": 0.00577712113566371,
+      "impact_drag_pct_per_yr_at_1m": 5.830723210232562,
+      "net_mean_pct_at_break_even": -1.6190752442450198e-15,
+      "net_mean_pct_at_dollar_max": 1.699673270317457,
+      "net_sharpe_at_500m": -6.133,
+      "net_sharpe_at_5m": -0.819,
+      "net_sharpe_at_break_even": -1.7093934277344356e-16,
+      "net_sharpe_at_dollar_max": 0.18004520484126624,
+      "ratio_max_over_break_even": 0.4444444444444444,
+      "share_of_after_spread_alpha_kept_at_dollar_max": 0.3333333333333331
+    }
+  },
+  "gross_mean_pct_per_yr": 12.372822889125707,
+  "gross_sharpe": 1.322497234691877,
+  "held_name_adv_musd_position_weighted": 25.304607164400824,
+  "median_adv_musd_all_names": 8.378968444261211,
+  "net_mean_after_spread_pct": 5.099019810952375,
+  "net_sharpe_spread_only": 0.542814934076234,
+  "spread_drag_pct": 7.273803078173333,
+  "turnover_x": 38.705967103924515
+}

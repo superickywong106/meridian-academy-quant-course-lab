@@ -1,0 +1,201 @@
+{
+  "factors": [
+    "market",
+    "sector_0",
+    "sector_1",
+    "sector_2",
+    "sector_3",
+    "sector_4",
+    "sector_5",
+    "sector_6",
+    "sector_7",
+    "sector_8",
+    "size_smb"
+  ],
+  "hac_lags": 5,
+  "exposure_sheet": [
+    {
+      "book": "B1 long-only top decile (the 'winner')",
+      "net_dollar_exposure_pct": 100.0,
+      "net_dollar_exposure_min_pct": 100.0,
+      "net_dollar_exposure_max_pct": 100.0,
+      "beta_min": 0.75,
+      "beta_max": 1.33,
+      "gross_exposure": 1.0,
+      "beta": 1.051,
+      "largest_net_sector_bet_pct": 23.1,
+      "exposure_size": 0.274,
+      "exposure_volatility": 0.437,
+      "exposure_momentum": 1.916,
+      "exposure_reversal": 0.001
+    },
+    {
+      "book": "B2 naive long-short momentum",
+      "net_dollar_exposure_pct": 0.0,
+      "net_dollar_exposure_min_pct": -0.0,
+      "net_dollar_exposure_max_pct": 0.0,
+      "beta_min": -0.49,
+      "beta_max": 0.51,
+      "gross_exposure": 2.0,
+      "beta": 0.084,
+      "largest_net_sector_bet_pct": 22.8,
+      "exposure_size": 0.531,
+      "exposure_volatility": -0.017,
+      "exposure_momentum": 3.454,
+      "exposure_reversal": -0.014
+    },
+    {
+      "book": "B3 sector-neutral long-short (group rank)",
+      "net_dollar_exposure_pct": -0.0,
+      "net_dollar_exposure_min_pct": -0.0,
+      "net_dollar_exposure_max_pct": 0.0,
+      "beta_min": -0.49,
+      "beta_max": 0.5,
+      "gross_exposure": 2.0,
+      "beta": 0.077,
+      "largest_net_sector_bet_pct": 1.1,
+      "exposure_size": 0.516,
+      "exposure_volatility": -0.007,
+      "exposure_momentum": 3.203,
+      "exposure_reversal": -0.009
+    },
+    {
+      "book": "B4 time-series-z direction book",
+      "net_dollar_exposure_pct": -3.4,
+      "net_dollar_exposure_min_pct": -89.4,
+      "net_dollar_exposure_max_pct": 78.8,
+      "beta_min": -0.96,
+      "beta_max": 0.82,
+      "gross_exposure": 1.0,
+      "beta": -0.026,
+      "largest_net_sector_bet_pct": 7.5,
+      "exposure_size": -0.006,
+      "exposure_volatility": -0.024,
+      "exposure_momentum": 0.598,
+      "exposure_reversal": -0.002
+    }
+  ],
+  "regressions": [
+    {
+      "book": "B1 long-only top decile (the 'winner')",
+      "alpha_pct_per_year": 0.71,
+      "alpha_t_ols": 0.39,
+      "alpha_t_hac": 0.39,
+      "beta_market": 1.027,
+      "beta_t_hac": 105.9,
+      "r2_market_only": 0.888,
+      "r2_full": 0.891,
+      "largest_sector_loading": "sector_7",
+      "largest_sector_loading_value": -0.052,
+      "largest_sector_t_hac": -2.8,
+      "size_loading": -0.142,
+      "size_t_hac": -4.0
+    },
+    {
+      "book": "B2 naive long-short momentum",
+      "alpha_pct_per_year": 10.24,
+      "alpha_t_ols": 3.87,
+      "alpha_t_hac": 3.86,
+      "beta_market": 0.004,
+      "beta_t_hac": 0.3,
+      "r2_market_only": 0.001,
+      "r2_full": 0.05,
+      "largest_sector_loading": "sector_5",
+      "largest_sector_loading_value": -0.083,
+      "largest_sector_t_hac": -3.0,
+      "size_loading": -0.449,
+      "size_t_hac": -8.2
+    },
+    {
+      "book": "B3 sector-neutral long-short (group rank)",
+      "alpha_pct_per_year": 10.52,
+      "alpha_t_ols": 4.43,
+      "alpha_t_hac": 4.53,
+      "beta_market": 0.015,
+      "beta_t_hac": 1.0,
+      "r2_market_only": 0.003,
+      "r2_full": 0.039,
+      "largest_sector_loading": "sector_8",
+      "largest_sector_loading_value": -0.048,
+      "largest_sector_t_hac": -2.2,
+      "size_loading": -0.402,
+      "size_t_hac": -8.2
+    },
+    {
+      "book": "B4 time-series-z direction book",
+      "alpha_pct_per_year": 2.76,
+      "alpha_t_ols": 1.23,
+      "alpha_t_hac": 1.31,
+      "beta_market": -0.093,
+      "beta_t_hac": -2.9,
+      "r2_market_only": 0.04,
+      "r2_full": 0.045,
+      "largest_sector_loading": "sector_8",
+      "largest_sector_loading_value": -0.022,
+      "largest_sector_t_hac": -1.1,
+      "size_loading": -0.101,
+      "size_t_hac": -2.1
+    }
+  ],
+  "performance": [
+    {
+      "book": "B1 long-only top decile (the 'winner')",
+      "gross_sharpe": 0.55,
+      "gross_cagr_pct": 9.0,
+      "net_sharpe": 0.38,
+      "market_sharpe": 0.5,
+      "market_cagr_pct": 7.5
+    },
+    {
+      "book": "B2 naive long-short momentum",
+      "gross_sharpe": 1.32,
+      "gross_cagr_pct": 12.7,
+      "net_sharpe": 0.54,
+      "market_sharpe": 0.5,
+      "market_cagr_pct": 7.5
+    },
+    {
+      "book": "B3 sector-neutral long-short (group rank)",
+      "gross_sharpe": 1.4,
+      "gross_cagr_pct": 12.0,
+      "net_sharpe": 0.43,
+      "market_sharpe": 0.5,
+      "market_cagr_pct": 7.5
+    },
+    {
+      "book": "B4 time-series-z direction book",
+      "gross_sharpe": 0.28,
+      "gross_cagr_pct": 1.9,
+      "net_sharpe": 0.06,
+      "market_sharpe": 0.5,
+      "market_cagr_pct": 7.5
+    }
+  ],
+  "pain_point_case": {
+    "book": "B1 long-only top decile (the 'winner')",
+    "gross_sharpe": 0.55,
+    "market_sharpe": 0.5,
+    "gross_cagr_pct": 9.0,
+    "market_cagr_pct": 7.5,
+    "alpha_pct_per_year_vs_factors": 0.71,
+    "alpha_t_ols": 0.39,
+    "alpha_t_hac": 0.39,
+    "beta": 1.027,
+    "r2_market_only": 0.888,
+    "r2_full": 0.891
+  },
+  "risk_ratio": {
+    "n_dates": 135,
+    "mean": 1.009,
+    "median": 1.017,
+    "p05": 0.674,
+    "p95": 1.378,
+    "share_above_1": 0.519,
+    "mean_predicted_vol_pct": 8.23,
+    "mean_realised_vol_pct": 8.12
+  },
+  "trial_counter": {
+    "n_books": 4,
+    "note": "four books, one regression each; a diagnostic, no winner picked"
+  }
+}

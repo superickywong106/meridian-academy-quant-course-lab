@@ -1,0 +1,5 @@
+step,ir,note
+textbook law,1.58114,"IC 0.05 x sqrt(1,000)"
+divide by realised/model risk 1.5,1.05409,"Qian-Hua kappa, R3 1.1 #7"
+x TC 0.7,0.737865,long-short with sensible turnover limits
+x TC 0.3,0.316228,turnover cap + no shorting + cap neutrality (press-reported case)

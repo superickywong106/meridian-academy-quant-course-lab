@@ -1,0 +1,11 @@
+book,cap_pct_adv,gross_sharpe,net_sharpe_spread_only,net_mean_pct,tracking_gap_vs_paper_book,share_order_dollars_done_day1,p95_days_to_finish_dollars
+momentum_weekly,0,1.32243,0.543147,5.10412,0,1,1
+momentum_weekly,20,1.36191,0.588105,5.48989,0.00995782,0.848242,3
+momentum_weekly,10,1.38069,0.618808,5.73214,0.0237851,0.704422,5
+momentum_weekly,5,1.38732,0.65272,5.98393,0.0513428,0.515444,10
+momentum_weekly,2,1.41206,0.750267,6.7478,0.118931,0.279465,24
+reversal_5d_daily,0,0.657402,-8.35521,-72.6589,0,1,1
+reversal_5d_daily,20,0.578419,-7.67476,-65.3467,0.0508675,0.849083,3
+reversal_5d_daily,10,0.580189,-6.95978,-57.6593,0.117747,0.702516,5
+reversal_5d_daily,5,0.532742,-6.0248,-47.5313,0.231961,0.506102,10
+reversal_5d_daily,2,0.581898,-4.51844,-31.4953,0.440476,0.264481,24

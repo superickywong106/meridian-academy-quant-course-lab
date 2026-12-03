@@ -1,0 +1,17 @@
+# OPT-IN heavier extras. Not required for Course 1 / l1_experiments.py.
+# Install only when a later lesson's run comment needs them, or when you
+# deliberately want a best-effort kitchen-sink environment.
+# These lines are also pulled in by requirements-full.txt.
+# Versions are unpinned unless a lesson run comment says otherwise — follow
+# the lesson comment if it disagrees.
+lightgbm
+cvxpy
+skfolio
+shap
+optuna
+torch
+hydra-core
+omegaconf
+arcticdb
+empyrical
+nox

@@ -1,0 +1,283 @@
+{
+  "Y05_open_loop_incident_days": {
+    "orange": 0,
+    "red": 1,
+    "yellow": 5
+  },
+  "book": "three sleeves, equal capital: momentum (120/5 decile long-short, share counts held 21 days), trend (200-day time-series momentum, long-only), market (equal weight, long-only)",
+  "calibration_years": "Y01-Y04 (indices 252-1259), replay year Y05 (1260-1511), crash 1335-1379",
+  "calm_years_Y01_Y04_events": {
+    "orange": 3,
+    "red": 3,
+    "yellow": 33
+  },
+  "calm_years_alerts_per_year": {
+    "orange": 0.75,
+    "red": 0.75,
+    "yellow": 8.25
+  },
+  "calm_years_incident_days": {
+    "orange": 1,
+    "red": 1,
+    "yellow": 14
+  },
+  "calm_years_red_and_orange_day_indexes": [
+    514
+  ],
+  "closed_loop": {
+    "actions_executed": 3,
+    "book_year": {
+      "crash_window_return_pct": 0.09,
+      "max_drawdown_pct": -8.82,
+      "worst_day_pct": -5.96,
+      "year_return_pct": -2.04
+    },
+    "breaches_logged": 1,
+    "events_by_severity": {
+      "orange": 0,
+      "red": 3,
+      "yellow": 0
+    },
+    "sleeves_flat_from_day_in_Y05": {
+      "market": 83,
+      "momentum": 83,
+      "trend": 83
+    }
+  },
+  "closed_loop_strategy_kills_only": {
+    "book_year": {
+      "crash_window_return_pct": 1.63,
+      "max_drawdown_pct": -9.49,
+      "worst_day_pct": -5.96,
+      "year_return_pct": 4.23
+    },
+    "events_by_severity": {
+      "orange": 0,
+      "red": 3,
+      "yellow": 0
+    },
+    "sleeves_flat_from_day_in_Y05": {
+      "market": 83,
+      "trend": 83
+    }
+  },
+  "crash_starts_day_in_Y05": 75,
+  "daily_sigma_calibration": {
+    "book.book": 0.008191933450369336,
+    "strategy.market": 0.011717272579461719,
+    "strategy.momentum": 0.005669812867627295,
+    "strategy.trend": 0.011851065296345272
+  },
+  "exposure_limits_tripped_in_Y05": {
+    "gross": false,
+    "name_abs_max": false,
+    "net_abs": false,
+    "sector_net_abs_max": true
+  },
+  "grind_before_first_red": {
+    "book_return_over_the_days_between_pct": 6.43,
+    "crash_starts_day_in_Y05": 75,
+    "first_red_day_in_Y05": 82,
+    "loss_already_booked_at_the_0930_snapshot_pct": -5.609999999999999,
+    "red_day_book_return_pct": -5.96
+  },
+  "heatmap_worst_cell_5day_bucket": {
+    "day_offset": 180,
+    "sector": "sector_4",
+    "utilisation_of_yellow": 1.17
+  },
+  "label": "SIMULATED; intraday path is a straight line from open to close (ILLUSTRATIVE)",
+  "limit_book_digest": "e6cb5ba12f609745",
+  "limits": [
+    {
+      "direction": "above",
+      "metric": "gross",
+      "orange": 2.0061,
+      "red": 2.6748,
+      "scope": "book",
+      "unit": "x NAV",
+      "yellow": 1.6717
+    },
+    {
+      "direction": "above",
+      "metric": "net_abs",
+      "orange": 1.0323,
+      "red": 1.3764,
+      "scope": "book",
+      "unit": "x NAV",
+      "yellow": 0.8602
+    },
+    {
+      "direction": "above",
+      "metric": "sector_net_abs_max",
+      "orange": 0.2927,
+      "red": 0.3903,
+      "scope": "book",
+      "unit": "x NAV",
+      "yellow": 0.2439
+    },
+    {
+      "direction": "above",
+      "metric": "name_abs_max",
+      "orange": 0.0233,
+      "red": 0.031,
+      "scope": "book",
+      "unit": "x NAV",
+      "yellow": 0.0194
+    },
+    {
+      "direction": "below",
+      "metric": "daily_loss",
+      "orange": -0.03,
+      "red": -0.04,
+      "scope": "book",
+      "subject": "",
+      "unit": "loss since the previous close, fraction of NAV",
+      "yellow": -0.02
+    },
+    {
+      "direction": "below",
+      "metric": "daily_loss",
+      "orange": -0.015,
+      "red": -0.02,
+      "scope": "strategy",
+      "subject": "momentum",
+      "unit": "loss since the previous close, fraction of NAV (contribution to NAV)",
+      "yellow": -0.01
+    },
+    {
+      "direction": "below",
+      "metric": "daily_loss",
+      "orange": -0.015,
+      "red": -0.02,
+      "scope": "strategy",
+      "subject": "trend",
+      "unit": "loss since the previous close, fraction of NAV (contribution to NAV)",
+      "yellow": -0.01
+    },
+    {
+      "direction": "below",
+      "metric": "daily_loss",
+      "orange": -0.015,
+      "red": -0.02,
+      "scope": "strategy",
+      "subject": "market",
+      "unit": "loss since the previous close, fraction of NAV (contribution to NAV)",
+      "yellow": -0.01
+    },
+    {
+      "direction": "above",
+      "metric": "msg_rate",
+      "orange": 75,
+      "red": 100,
+      "scope": "gate",
+      "subject": "",
+      "unit": "orders per second at the gate",
+      "yellow": 50
+    }
+  ],
+  "loss_line_in_sigma_book": [
+    -2.44,
+    -3.66,
+    -4.88
+  ],
+  "loss_lines_risk_appetite_nav": {
+    "book.book": [
+      -0.02,
+      -0.03,
+      -0.04
+    ],
+    "strategy.market": [
+      -0.01,
+      -0.015,
+      -0.02
+    ],
+    "strategy.momentum": [
+      -0.01,
+      -0.015,
+      -0.02
+    ],
+    "strategy.trend": [
+      -0.01,
+      -0.015,
+      -0.02
+    ]
+  },
+  "open_loop": {
+    "book_year": {
+      "crash_window_return_pct": -7.0,
+      "max_drawdown_pct": -20.93,
+      "worst_day_pct": -5.96,
+      "year_return_pct": -5.11
+    },
+    "by_metric": {
+      "book.daily_loss": {
+        "orange": 0,
+        "red": 1,
+        "yellow": 2
+      },
+      "book.sector_net_abs_max": {
+        "orange": 0,
+        "red": 0,
+        "yellow": 2
+      },
+      "strategy.market.daily_loss": {
+        "orange": 0,
+        "red": 1,
+        "yellow": 3
+      },
+      "strategy.trend.daily_loss": {
+        "orange": 0,
+        "red": 1,
+        "yellow": 2
+      }
+    },
+    "events_by_severity": {
+      "orange": 0,
+      "red": 3,
+      "yellow": 9
+    },
+    "first_trips": {
+      "red": {
+        "day_in_Y05": 82,
+        "metric": "book.daily_loss",
+        "time": "09:30",
+        "value": -0.0561
+      },
+      "yellow": {
+        "day_in_Y05": 91,
+        "metric": "book.daily_loss",
+        "time": "13:30",
+        "value": -0.0216
+      }
+    }
+  },
+  "p99_exposures_calibration": {
+    "gross": 1.3373890217016793,
+    "name_abs_max": 0.015521910330779258,
+    "net_abs": 0.6881790019684589,
+    "sector_net_abs_max": 0.19514305486488331
+  },
+  "sector_yellow_events": [
+    {
+      "day_in_Y05": 129,
+      "line": 0.2439,
+      "sector": 4,
+      "time": "09:30",
+      "value": 0.2476
+    },
+    {
+      "day_in_Y05": 148,
+      "line": 0.2439,
+      "sector": 4,
+      "time": "09:30",
+      "value": 0.2573
+    }
+  ],
+  "sleeve_crash_window_return_pct_open_loop": {
+    "market": -14.16,
+    "momentum": 7.13,
+    "trend": -14.2
+  },
+  "snapshots_per_day": 8
+}

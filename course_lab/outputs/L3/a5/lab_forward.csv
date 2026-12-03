@@ -1,0 +1,10 @@
+scenario,option,aum_musd,fwd_net_sharpe,fwd_net_pct_per_yr,fwd_dollar_pnl_musd_per_yr
+null,hold_at_current_aum,12.494,0.79875,6.88355,0.860032
+null,resize_to_tell_number,2.90579,0.933826,8.02491,0.233187
+null,retire,0,0,0,0
+halve,hold_at_current_aum,12.494,-0.170641,-1.3489,-0.168532
+halve,resize_to_tell_number,2.90579,-0.0249561,-0.196677,-0.00571501
+halve,retire,0,0,0,0
+dies,hold_at_current_aum,12.494,-0.560433,-4.7801,-0.597227
+dies,resize_to_tell_number,2.90579,-0.424515,-3.62038,-0.105201
+dies,retire,0,0,0,0

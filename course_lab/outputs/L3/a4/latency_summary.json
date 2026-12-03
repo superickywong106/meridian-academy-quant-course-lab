@@ -1,0 +1,29 @@
+{
+  "as_of": "2026-11-04T00:00:00Z",
+  "momentum": {
+    "first_grid_delay_below_half_gross_alpha_days": null,
+    "gross_close": 1.3488546150093939,
+    "gross_open": 1.322497234691877,
+    "gross_open_plus_30min": 1.3275122472549081,
+    "gross_t2_open": 1.3915163521562213,
+    "net_close": 0.5697468546506681,
+    "net_open": 0.542814934076234,
+    "net_open_plus_30min": 0.546903900016243,
+    "net_t2_open": 0.6071160882147354,
+    "sharpe_lost_30min_gross": -0.005015012563031052,
+    "turnover_x": 38.705967103924515
+  },
+  "reversal": {
+    "first_grid_delay_below_half_gross_alpha_days": 1.0,
+    "gross_close": 1.0369016099145776,
+    "gross_open": 0.658882841180329,
+    "gross_open_plus_30min": 0.6539378970447043,
+    "gross_t2_open": 0.5063694867781494,
+    "net_close": -7.894319773709966,
+    "net_open": -8.368728897603699,
+    "net_open_plus_30min": -8.503737764789221,
+    "net_t2_open": -8.456025539356572,
+    "sharpe_lost_30min_gross": 0.00494494413562474,
+    "turnover_x": 410.7661224489796
+  }
+}

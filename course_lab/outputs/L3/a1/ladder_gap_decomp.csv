@@ -1,0 +1,6 @@
+step,sharpe,cagr_pct,vol_pct,max_dd_pct,longest_underwater_days,final_wealth,n
+"1 vectorised factory (constant weights, free daily rebalance)",1.23,11.3,9.0,-12.5,775.0,3.599,1
+"2 desk, ideal fills, US$1bn (share counts drift; no rounding)",1.12,10.1,9.0,-13.5,629.0,3.157,1
+"3 desk, ideal fills, US$50k (whole shares)",1.11,10.0,9.0,-13.6,629.0,3.153,1
+"4 desk, realistic execution, Alex US$50k",1.11,10.0,,-13.6,,3.152,20
+"5 desk, realistic execution, pilot sleeve US$5m",1.11,10.0,,-13.9,,3.123,20

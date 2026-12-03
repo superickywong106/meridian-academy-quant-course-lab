@@ -1,0 +1,46 @@
+{
+  "momentum": {
+    "compare": {
+      "bit_identical": false,
+      "cells_with_a_research_value": 1537445,
+      "first_mismatch_day_slot": [
+        130,
+        0
+      ],
+      "max_abs_diff": 0.7288558638351235,
+      "max_rel_diff_where_abs_ge_1e-4": 1011.9385083561406,
+      "mismatch_cells_total": 1537445,
+      "mismatch_share_pct": 100.0,
+      "nan_pattern_mismatch_cells": 0,
+      "value_mismatch_cells": 1537445
+    },
+    "triage": {
+      "equal_to_research_one_bar_earlier_pct": 100.0,
+      "live_is_nan_where_research_has_a_value_pct": 0.0,
+      "mismatching_cells": 1537445,
+      "unexplained_pct": 0.0
+    }
+  },
+  "reversal": {
+    "compare": {
+      "bit_identical": false,
+      "cells_with_a_research_value": 1633302,
+      "first_mismatch_day_slot": [
+        6,
+        0
+      ],
+      "max_abs_diff": 0.9826914470977192,
+      "max_rel_diff_where_abs_ge_1e-4": 2081.247739720628,
+      "mismatch_cells_total": 1633302,
+      "mismatch_share_pct": 100.0,
+      "nan_pattern_mismatch_cells": 0,
+      "value_mismatch_cells": 1633302
+    },
+    "triage": {
+      "equal_to_research_one_bar_earlier_pct": 100.0,
+      "live_is_nan_where_research_has_a_value_pct": 0.0,
+      "mismatching_cells": 1633302,
+      "unexplained_pct": 0.0
+    }
+  }
+}

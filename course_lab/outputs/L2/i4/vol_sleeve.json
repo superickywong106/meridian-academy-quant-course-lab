@@ -1,0 +1,70 @@
+{
+  "name": "short_var_m1.15_lam0.94 (pre-registered)",
+  "net": {
+    "sharpe": 0.63,
+    "cagr_pct": 3.1,
+    "vol_pct": 5.0,
+    "max_dd_pct": -8.6,
+    "longest_underwater_days": 456,
+    "final_wealth": 1.443
+  },
+  "gross": {
+    "sharpe": 1.01,
+    "cagr_pct": 5.1,
+    "vol_pct": 5.0,
+    "max_dd_pct": -8.5,
+    "longest_underwater_days": 212,
+    "final_wealth": 1.81
+  },
+  "net_sharpe_2x_costs": 0.26,
+  "share_of_days_positive_pct": 78.0,
+  "mean_daily_bps": 1.26,
+  "daily_sd_bps": 31.79,
+  "worst_day_pct": -4.45,
+  "worst_day_in_daily_sds": -14.0,
+  "skew": -7.52,
+  "kurtosis": 82.4,
+  "sharpe_excluding_crash_window_plus_10_before_60_after": 0.69,
+  "sharpe_before_the_crash_Y01_to_Y04": 0.58,
+  "crash_window_45d_return_pct": -5.8,
+  "market_crash_window_pct": -12.3,
+  "drawdown_start_to_trough_days": null,
+  "variance_ratio_mean_in_crash": 1.82,
+  "variance_ratio_mean_elsewhere": 0.86,
+  "five_worst_days": [
+    {
+      "eval_day": 1083,
+      "year": "Y05",
+      "pct": -4.45,
+      "market_pct": 5.42
+    },
+    {
+      "eval_day": 20,
+      "year": "Y01",
+      "pct": -4.44,
+      "market_pct": -4.12
+    },
+    {
+      "eval_day": 2451,
+      "year": "Y10",
+      "pct": -4.4,
+      "market_pct": -4.57
+    },
+    {
+      "eval_day": 262,
+      "year": "Y02",
+      "pct": -4.37,
+      "market_pct": -10.83
+    },
+    {
+      "eval_day": 217,
+      "year": "Y01",
+      "pct": -4.19,
+      "market_pct": 6.99
+    }
+  ],
+  "peak_day": 1334,
+  "trough_day": 1342,
+  "days_peak_to_trough": 8,
+  "days_to_regain_peak": 126
+}

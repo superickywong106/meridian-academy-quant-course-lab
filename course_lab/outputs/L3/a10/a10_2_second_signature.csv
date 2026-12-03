@@ -1,0 +1,5 @@
+case,names,check_v1_two_different_names,check_v2_roster_and_author_not_sole_signer
+no file,,False,False
+author alone,A. Lee,False,False
+author under two spellings (S10),A. Lee; Alex Lee,True,False
+author and a real second person,A. Lee; R. Chan,True,True

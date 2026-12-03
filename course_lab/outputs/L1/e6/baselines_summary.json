@@ -1,0 +1,203 @@
+{
+  "strategy_zero_vs_market": {
+    "strategy_zero_net": {
+      "sharpe": 0.01,
+      "cagr_pct": -1.4,
+      "vol_pct": 18.1,
+      "max_dd_pct": -58.1,
+      "longest_underwater_days": 2651,
+      "final_wealth": 0.845
+    },
+    "market": {
+      "sharpe": 0.5,
+      "cagr_pct": 7.5,
+      "vol_pct": 17.4,
+      "max_dd_pct": -46.9,
+      "longest_underwater_days": 922,
+      "final_wealth": 2.372
+    },
+    "equal_weight_same_universe_net": {
+      "sharpe": 0.4,
+      "cagr_pct": 5.8,
+      "vol_pct": 18.1,
+      "max_dd_pct": -50.3,
+      "longest_underwater_days": 1783,
+      "final_wealth": 1.976
+    },
+    "excess_cagr_pct_points": -8.9,
+    "excess_sharpe": -0.49,
+    "alpha_beta_gross": {
+      "alpha_pct_per_year": -0.47,
+      "beta": 1.003,
+      "t_alpha": -0.35,
+      "residual_vol_pct": 4.6,
+      "corr_with_market": 0.967
+    },
+    "alpha_beta_net": {
+      "alpha_pct_per_year": -8.52,
+      "beta": 1.004,
+      "t_alpha": -6.38,
+      "residual_vol_pct": 4.6,
+      "corr_with_market": 0.967
+    },
+    "excess_return_vs_market_pct_per_year": -8.48,
+    "tracking_error_pct": 4.6,
+    "information_ratio": -1.83,
+    "growth_of_1": {
+      "strategy_zero_net": 0.845,
+      "market": 2.372,
+      "equal_weight_net": 1.976,
+      "cash": 1.0
+    }
+  },
+  "where_the_gross_return_came_from": {
+    "gross_return_pct_per_year": 8.28,
+    "market_mean_return_pct_per_year": 8.72,
+    "beta_times_market_pct_per_year": 8.74,
+    "alpha_pct_per_year_gross": -0.47,
+    "annual_turnover_x": 43.1,
+    "edge_bps_per_unit_traded_gross_total": 19.2,
+    "of_which_market_bps_per_unit_traded": 20.3,
+    "of_which_alpha_bps_per_unit_traded": -1.1,
+    "cost_bps_per_unit_traded": 18.7,
+    "net_alpha_bps_per_unit_traded": -19.8
+  },
+  "monkeys": {
+    "n": 200,
+    "picks": 20,
+    "net_cagr_pct": {
+      "best": 7.3,
+      "p95": 4.7,
+      "median": 1.2,
+      "p05": -2.5,
+      "worst": -6.0
+    },
+    "net_sharpe": {
+      "best": 0.46,
+      "median": 0.16,
+      "worst": -0.21
+    },
+    "strategy_zero_net_cagr_pct": -1.4,
+    "monkeys_below_strategy_zero_cagr": 16,
+    "strategy_zero_percentile_of_cagr": 8.0,
+    "monkeys_below_strategy_zero_sharpe": 15,
+    "monkeys_beating_cash_cagr": 148,
+    "monkeys_beating_market_cagr": 0,
+    "monkeys_beating_market_sharpe": 0,
+    "best_monkey_vs_market": {
+      "cagr": 7.3,
+      "market_cagr": 7.5,
+      "sharpe": 0.46,
+      "market_sharpe": 0.5
+    },
+    "matches": "random_strategies.json monkey_portfolios_12y (best / median / worst CAGR)"
+  },
+  "cash": {
+    "cagr_pct": 0.0,
+    "sharpe": null,
+    "why_no_sharpe": "zero volatility, so Sharpe is undefined; quantkit.sharpe returns NaN, not 1e16 (lesson E2.4 bug 4)",
+    "strategy_zero_net_cagr_vs_cash_pct_points": -1.4
+  },
+  "market_neutral_momentum_book": {
+    "net": {
+      "sharpe": 0.54,
+      "cagr_pct": 4.8,
+      "vol_pct": 9.4,
+      "max_dd_pct": -16.0,
+      "longest_underwater_days": 724,
+      "final_wealth": 1.749
+    },
+    "gross": {
+      "sharpe": 1.32,
+      "cagr_pct": 12.7,
+      "vol_pct": 9.4,
+      "max_dd_pct": -10.8,
+      "longest_underwater_days": 273,
+      "final_wealth": 4.187
+    },
+    "alpha_beta_net": {
+      "alpha_pct_per_year": 4.94,
+      "beta": 0.019,
+      "t_alpha": 1.82,
+      "residual_vol_pct": 9.4,
+      "corr_with_market": 0.035
+    },
+    "alpha_beta_gross": {
+      "alpha_pct_per_year": 12.21,
+      "beta": 0.019,
+      "t_alpha": 4.52,
+      "residual_vol_pct": 9.4,
+      "corr_with_market": 0.035
+    },
+    "net_sharpe_minus_market_sharpe": 0.04,
+    "approx_t_stat_from_sharpe": 1.87,
+    "years_needed_for_t_2_at_net_sharpe": 13.7,
+    "formula": "[MATH] t = Sharpe x sqrt(years); years for t = 2 is (2 / Sharpe)^2 (R3 section 10.4)",
+    "baseline_that_fits": "cash plus zero market beta (it is market-neutral): CAGR vs cash 0%, alpha vs the market regression"
+  },
+  "same_exposure_baseline_for_the_trend_rule": {
+    "trend_rule_net": {
+      "sharpe": 0.55,
+      "cagr_pct": 4.7,
+      "vol_pct": 9.2,
+      "max_dd_pct": -18.4,
+      "longest_underwater_days": 797,
+      "final_wealth": 1.743
+    },
+    "average_invested_share_pct": 50.9,
+    "static_mix_market_and_cash": {
+      "sharpe": 0.5,
+      "cagr_pct": 4.1,
+      "vol_pct": 8.9,
+      "max_dd_pct": -26.8,
+      "longest_underwater_days": 885,
+      "final_wealth": 1.624
+    },
+    "market": {
+      "sharpe": 0.5,
+      "cagr_pct": 7.5,
+      "vol_pct": 17.4,
+      "max_dd_pct": -46.9,
+      "longest_underwater_days": 922,
+      "final_wealth": 2.372
+    },
+    "sharpe_edge": 0.05,
+    "cagr_edge_pct_points": 0.6,
+    "max_drawdown_edge_pct_points": 8.4,
+    "note": "The static mix charges no rebalancing cost, which flatters the baseline slightly. The drawdown edge rests on one crash and one bad year (lesson E6.5)."
+  },
+  "lie_ledger": {
+    "lines": [
+      {
+        "line": 1,
+        "lie": "same-bar fill",
+        "fix": "trade at the next open (T+1)",
+        "sharpe_before": 2.47,
+        "sharpe_after": 0.6
+      },
+      {
+        "line": 2,
+        "lie": "survivors-only universe",
+        "fix": "point-in-time universe",
+        "sharpe_before": 0.6,
+        "sharpe_after": 0.46
+      },
+      {
+        "line": 3,
+        "lie": "free trading",
+        "fix": "pay the half-spread",
+        "sharpe_before": 0.46,
+        "sharpe_after": 0.01
+      },
+      {
+        "line": 4,
+        "lie": "no benchmark",
+        "fix": "compare with what buy-and-hold made",
+        "strategy_zero_sharpe": 0.01,
+        "buy_and_hold_sharpe": 0.5,
+        "gap": -0.49
+      }
+    ],
+    "line_5_trial_count": "N = ? (introduced in E4.2, dramatised in E6.5, full trial and verdict in E10.5)"
+  }
+}

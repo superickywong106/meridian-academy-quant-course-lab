@@ -1,0 +1,6 @@
+rebalance_every_days,mean_abs_dev_alpha_share_pts,p05_alpha_share,p95_alpha_share,max_abs_dev_alpha_share_pts,days_alpha_share_outside_40_60_pct,realised_over_design_vol_mean,realised_over_design_vol_worst,realloc_cost_bps_per_year,net_sharpe,max_dd_pct
+1,0.6087,48.7911,51.5782,17.9129,0.1323,1.0874,1.8219,108.496,1.0109,-14.9386
+5,1.2361,47.1884,53.2842,15.0014,0.7608,1.088,1.8581,66.1508,1.0536,-14.8742
+21,3.1562,42.803,56.9487,52.3901,4.995,1.0928,2.0451,39.8961,1.0348,-14.8038
+63,7.0129,31.8138,66.4726,52.3901,23.1889,1.1156,2.6548,31.9581,1.001,-17.1579
+252,10.1325,27.0535,66.0841,49.9873,41.6474,1.1472,2.736,15.2568,0.8189,-24.5472

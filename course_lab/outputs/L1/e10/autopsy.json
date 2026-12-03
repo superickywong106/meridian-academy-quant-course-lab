@@ -1,0 +1,301 @@
+{
+  "reproduction": {
+    "strategy_zero_ledger_matches_published": true,
+    "momentum_gross_matches_published": true,
+    "momentum_net_matches_published": true
+  },
+  "ledger_order": {
+    "course_order_steps": {
+      "lie1_T+1": -1.87,
+      "lie2_survivorship": -0.14,
+      "lie3_costs": -0.45
+    },
+    "course_order_share_of_total_fall_pct": {
+      "lie1_T+1": 76.0,
+      "lie2_survivorship": 5.7,
+      "lie3_costs": 18.3
+    },
+    "total_fall": 2.46,
+    "costs_before_universe": {
+      "after_T+1": 0.6,
+      "after_costs": 0.16,
+      "after_universe": 0.01,
+      "costs_step": -0.44,
+      "universe_step": -0.15
+    },
+    "market_sharpe": 0.5,
+    "final_wealth": {
+      "as_built": 221.427,
+      "honest": 0.845,
+      "market": 2.372
+    }
+  },
+  "survivor": {
+    "gross": {
+      "sharpe": 1.32,
+      "cagr_pct": 12.7,
+      "vol_pct": 9.4,
+      "max_dd_pct": -10.8,
+      "longest_underwater_days": 273,
+      "final_wealth": 4.187
+    },
+    "net": {
+      "sharpe": 0.54,
+      "cagr_pct": 4.8,
+      "vol_pct": 9.4,
+      "max_dd_pct": -16.0,
+      "longest_underwater_days": 724,
+      "final_wealth": 1.749
+    },
+    "annual_turnover_x": 38.7,
+    "t_stat_net_12y": 1.87,
+    "sharpe_zero_cost_multiple": 1.69,
+    "net_sharpe_with_one_extra_day_delay": 0.61,
+    "net_sharpe_first_half_Y01_Y06": 0.85,
+    "net_sharpe_second_half_Y07_Y12": 0.19,
+    "net_sharpe_without_crash_year_Y05": 0.39,
+    "yearly_net_return_pct": [
+      14.3,
+      2.7,
+      3.0,
+      3.7,
+      23.1,
+      4.7,
+      -3.2,
+      -1.9,
+      21.1,
+      -3.6,
+      2.2,
+      -4.6
+    ],
+    "losing_years_of_12": 4,
+    "worst_year_net_pct": -4.6,
+    "best_year_net_pct": 23.1,
+    "correlation_of_daily_net_returns_with_market": 0.03
+  },
+  "strategy_zero": {
+    "gross": {
+      "sharpe": 0.46,
+      "cagr_pct": 6.9,
+      "vol_pct": 18.1,
+      "max_dd_pct": -47.7,
+      "longest_underwater_days": 1050,
+      "final_wealth": 2.219
+    },
+    "net": {
+      "sharpe": 0.01,
+      "cagr_pct": -1.4,
+      "vol_pct": 18.1,
+      "max_dd_pct": -58.1,
+      "longest_underwater_days": 2651,
+      "final_wealth": 0.845
+    },
+    "annual_turnover_x": 43.1,
+    "t_stat_net_12y": 0.03,
+    "sharpe_zero_cost_multiple": 1.02,
+    "net_sharpe_with_one_extra_day_delay": 0.02,
+    "net_sharpe_first_half_Y01_Y06": -0.14,
+    "net_sharpe_second_half_Y07_Y12": 0.21,
+    "net_sharpe_without_crash_year_Y05": 0.14,
+    "yearly_net_return_pct": [
+      -6.8,
+      11.0,
+      4.0,
+      -28.8,
+      -24.1,
+      27.8,
+      6.7,
+      -30.3,
+      6.9,
+      6.0,
+      29.3,
+      4.1
+    ],
+    "losing_years_of_12": 4,
+    "worst_year_net_pct": -30.3,
+    "best_year_net_pct": 29.3,
+    "correlation_of_daily_net_returns_with_market": 0.97
+  },
+  "forensics": {
+    "strategy_zero_gross_sharpe_PIT_T1": 0.46,
+    "equal_weight_everything_gross_sharpe": 0.41,
+    "equal_weight_everything_net_sharpe": 0.4,
+    "strategy_zero_avg_planted_momentum_z_of_holdings": 0.26,
+    "share_of_holding_weight_with_a_momentum_score_pct": 98.2,
+    "correlation_daily_net_returns_strategy_zero_vs_momentum_book": 0.06,
+    "note": "z = standardised planted slow-momentum score (gtm.true_mom, known at the close that decides the trade). 0 = average stock."
+  },
+  "drawdowns": {
+    "honest_strategy_zero": [
+      {
+        "depth_pct": -58.1,
+        "peak": "Y02-M06",
+        "trough": "Y06-M04",
+        "recovered": "not recovered by the end of Y12",
+        "trading_days_from_peak": 2652
+      },
+      {
+        "depth_pct": -21.1,
+        "peak": "Y01-M04",
+        "trough": "Y02-M01",
+        "recovered": "Y02-M06",
+        "trading_days_from_peak": 296
+      },
+      {
+        "depth_pct": -6.3,
+        "peak": "Y01-M01",
+        "trough": "Y01-M02",
+        "recovered": "Y01-M02",
+        "trading_days_from_peak": 21
+      }
+    ],
+    "market": [
+      {
+        "depth_pct": -46.9,
+        "peak": "Y04-M03",
+        "trough": "Y06-M04",
+        "recovered": "Y07-M11",
+        "trading_days_from_peak": 923
+      },
+      {
+        "depth_pct": -33.2,
+        "peak": "Y08-M02",
+        "trough": "Y08-M12",
+        "recovered": "Y11-M02",
+        "trading_days_from_peak": 750
+      },
+      {
+        "depth_pct": -15.2,
+        "peak": "Y01-M04",
+        "trough": "Y01-M09",
+        "recovered": "Y02-M04",
+        "trading_days_from_peak": 253
+      }
+    ],
+    "as_built": [
+      {
+        "depth_pct": -19.5,
+        "peak": "Y05-M04",
+        "trough": "Y05-M07",
+        "recovered": "Y05-M12",
+        "trading_days_from_peak": 160
+      },
+      {
+        "depth_pct": -19.0,
+        "peak": "Y08-M08",
+        "trough": "Y08-M10",
+        "recovered": "Y09-M01",
+        "trading_days_from_peak": 95
+      },
+      {
+        "depth_pct": -13.2,
+        "peak": "Y08-M02",
+        "trough": "Y08-M03",
+        "recovered": "Y08-M06",
+        "trading_days_from_peak": 73
+      }
+    ],
+    "momentum_book_net": [
+      {
+        "depth_pct": -16.0,
+        "peak": "Y02-M06",
+        "trough": "Y04-M10",
+        "recovered": "Y05-M05",
+        "trading_days_from_peak": 725
+      },
+      {
+        "depth_pct": -13.8,
+        "peak": "Y08-M02",
+        "trough": "Y08-M08",
+        "recovered": "Y09-M07",
+        "trading_days_from_peak": 356
+      },
+      {
+        "depth_pct": -13.0,
+        "peak": "Y10-M04",
+        "trough": "Y10-M09",
+        "recovered": "not recovered by the end of Y12",
+        "trading_days_from_peak": 680
+      }
+    ],
+    "longest_underwater_days_honest_strategy_zero": 2651,
+    "share_of_the_3024_days_spent_under_water_in_that_longest_episode_pct": 87.7,
+    "note": "Episodes are measured on daily returns, Y01-Y12, with the peak including the starting $1. 21-day synthetic months."
+  },
+  "capacity": {
+    "momentum_book": {
+      "book": "120/5 momentum long-short",
+      "trades_counted": 25452,
+      "median_trade_is_10pct_of_volume_at_aum_musd": 54.1,
+      "ninetieth_percentile_trade_is_10pct_of_volume_at_aum_musd": 7.9,
+      "median_adv_musd_of_traded_names": 8.7
+    },
+    "strategy_zero": {
+      "book": "Strategy Zero (honest)",
+      "trades_counted": 693592,
+      "median_trade_is_10pct_of_volume_at_aum_musd": 6079.7,
+      "ninetieth_percentile_trade_is_10pct_of_volume_at_aum_musd": 297.9,
+      "median_adv_musd_of_traded_names": 9.0
+    },
+    "note": "Illustrative [SIM]: ADV is the simulator's fixed share of market cap. Impact is NOT modelled; the square-root law is supported only between ~0.1% and ~10% of daily volume."
+  },
+  "universes": {
+    "n_universes": 40,
+    "seeds": "1-40 (seed 3 is the canonical course market)",
+    "momentum_net_sharpe_1x": {
+      "mean": 0.37,
+      "sd": 0.4,
+      "min": -0.89,
+      "max": 1.17,
+      "count_at_least_0_5": 16,
+      "count_above_zero": 35,
+      "count_below_zero": 5,
+      "count_below_0_2": 10
+    },
+    "momentum_net_sharpe_2x": {
+      "mean": -0.4,
+      "count_above_zero": 5
+    },
+    "charter_pass_counts": {
+      "rule": "P1 net Sharpe(1x) >= 0.50 ; P2 net Sharpe(2x) > 0 ; P3 t >= 3 (net Sharpe >= 0.87 on 12 years)",
+      "momentum_P1": 16,
+      "momentum_P2": 5,
+      "momentum_P3": 3,
+      "momentum_P1_and_P2": 5,
+      "momentum_all_three_promote": 3,
+      "strategy_zero_P1": 2,
+      "strategy_zero_all_three_promote": 0
+    },
+    "momentum_gross_sharpe": {
+      "mean": 1.16,
+      "min": 0.05,
+      "max": 1.95
+    },
+    "strategy_zero_net_sharpe_1x": {
+      "mean": 0.04,
+      "sd": 0.34,
+      "min": -0.94,
+      "max": 0.61,
+      "count_at_least_0_5": 2,
+      "count_above_zero": 24,
+      "count_beating_that_universes_market": 0
+    },
+    "market_sharpe": {
+      "mean": 0.5,
+      "min": -0.24,
+      "max": 1.06
+    },
+    "canonical_seed_3": {
+      "seed": 3.0,
+      "market_sharpe": 0.5,
+      "momentum_gross_sharpe": 1.32,
+      "momentum_net_sharpe_1x": 0.54,
+      "momentum_net_sharpe_2x": -0.23,
+      "strategy_zero_net_sharpe_1x": 0.01
+    }
+  },
+  "survivor_rule": "Rank on return from t-125 to t-5; long top 10%, short bottom 10%; weekly; trade next open; point-in-time universe.",
+  "strategy_zero_rule": "Buy any stock closing at a new 20-day high; hold 10 days; equal weight; long-only; PIT universe; T+1 open; with costs.",
+  "seed": 3,
+  "evaluation_years": "Y01-Y12 (3,024 trading days)"
+}

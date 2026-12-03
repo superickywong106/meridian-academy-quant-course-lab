@@ -1,0 +1,152 @@
+{
+  "first_day": 189,
+  "last_day": 210,
+  "sessions_after_first_rebalance": 21,
+  "fills": 6712,
+  "symbols": 500,
+  "fills_by_reason": {
+    "": 6712
+  },
+  "start_nav": 5000000.0,
+  "reported_nav_last": 4991229.546849815,
+  "rebuilt_nav_last": 4991229.5468497975,
+  "max_abs_break_usd_clean": 2.1420419216156006e-08,
+  "month_return_pct": -0.1754090630036953,
+  "injected": [
+    {
+      "case": "clean rebuild",
+      "max_abs_break_usd": 2.14e-08,
+      "last_day_break_usd": -1.77e-08,
+      "ties_within_1_cent": true
+    },
+    {
+      "case": "one fill dropped (the largest)",
+      "max_abs_break_usd": 5954.8238492357,
+      "last_day_break_usd": -4885.7843073886,
+      "ties_within_1_cent": false
+    },
+    {
+      "case": "one fill mispriced by 0.05 per share",
+      "max_abs_break_usd": 9.2500000214,
+      "last_day_break_usd": -9.2500000177,
+      "ties_within_1_cent": false
+    },
+    {
+      "case": "one fill counted twice (a duplicate message)",
+      "max_abs_break_usd": 3331.6130251717,
+      "last_day_break_usd": 3331.6130251717,
+      "ties_within_1_cent": false
+    },
+    {
+      "case": "stale mark on the last day",
+      "max_abs_break_usd": 1727.8170595225,
+      "last_day_break_usd": 1727.8170595225,
+      "ties_within_1_cent": false
+    }
+  ],
+  "lanes": [
+    {
+      "lane": "BACKTEST (vectorised twin, ideal fills; monthly closes)",
+      "cagr_pct": 10.8040081755,
+      "sharpe": 1.1661336686,
+      "max_dd_pct": -12.5394266489,
+      "months": 144
+    },
+    {
+      "lane": "PAPER (desk simulator, realistic execution; monthly closes)",
+      "cagr_pct": 10.1355701581,
+      "sharpe": 1.0882960417,
+      "max_dd_pct": -13.5370804059,
+      "months": 144
+    },
+    {
+      "lane": "LIVE",
+      "cagr_pct": null,
+      "sharpe": null,
+      "max_dd_pct": null,
+      "months": 0
+    }
+  ],
+  "splice": [
+    {
+      "backtest_months": 12,
+      "paper_months": 132,
+      "spliced_cagr_pct": 10.181374020020574,
+      "spliced_sharpe": 1.0934052633487084,
+      "spliced_max_dd_pct": -13.537080405932878
+    },
+    {
+      "backtest_months": 36,
+      "paper_months": 108,
+      "spliced_cagr_pct": 10.177036723562205,
+      "spliced_sharpe": 1.0911119779035279,
+      "spliced_max_dd_pct": -13.350581351718239
+    },
+    {
+      "backtest_months": 72,
+      "paper_months": 72,
+      "spliced_cagr_pct": 10.654409770787332,
+      "spliced_sharpe": 1.1366095321872978,
+      "spliced_max_dd_pct": -12.53942664891009
+    },
+    {
+      "backtest_months": 108,
+      "paper_months": 36,
+      "spliced_cagr_pct": 10.745869537028984,
+      "spliced_sharpe": 1.1454405919682573,
+      "spliced_max_dd_pct": -12.53942664891009
+    }
+  ],
+  "worst_first": [
+    {
+      "order": 1,
+      "item": "Worst drawdown (peak to trough, daily)",
+      "value": "-14.6%"
+    },
+    {
+      "order": 2,
+      "item": "Longest time below a previous peak",
+      "value": "469 days"
+    },
+    {
+      "order": 3,
+      "item": "Worst calendar year",
+      "value": "-6.7% (Y04)"
+    },
+    {
+      "order": 4,
+      "item": "Worst month",
+      "value": "-4.9% (Y03-M10)"
+    },
+    {
+      "order": 5,
+      "item": "Losing years",
+      "value": "2 of 12"
+    },
+    {
+      "order": 6,
+      "item": "Net Sharpe, paper lane, 12 simulated years",
+      "value": "1.06"
+    },
+    {
+      "order": 7,
+      "item": "CAGR, paper lane",
+      "value": "10.1%"
+    }
+  ],
+  "yearly_pct_paper": [
+    11.35,
+    5.22,
+    5.0,
+    -6.7,
+    11.72,
+    20.87,
+    9.78,
+    -5.53,
+    30.83,
+    11.68,
+    20.74,
+    12.32
+  ],
+  "label": "SIMULATED; fees and stamp zero (no fee model)"
+}

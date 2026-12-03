@@ -1,0 +1,16 @@
+grid,n_blocks,pbo
+breakout,4,0.0000
+breakout,8,0.0000
+breakout,12,0.0000
+breakout,16,0.0000
+breakout,20,0.0000
+ma,4,0.1667
+ma,8,0.3286
+ma,12,0.2327
+ma,16,0.2873
+ma,20,0.2679
+momentum,4,0.1667
+momentum,8,0.1143
+momentum,12,0.1342
+momentum,16,0.1200
+momentum,20,0.1068

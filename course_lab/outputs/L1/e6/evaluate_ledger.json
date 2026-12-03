@@ -1,0 +1,43 @@
+{
+  "ledger": [
+    {
+      "line": "As built: same-bar fills, survivors, no costs",
+      "sharpe": 2.47
+    },
+    {
+      "line": "Lie #1 removed: next open",
+      "sharpe": 0.6
+    },
+    {
+      "line": "Lie #2 removed: point-in-time universe",
+      "sharpe": 0.46
+    },
+    {
+      "line": "Lie #3 removed: costs",
+      "sharpe": 0.01
+    }
+  ],
+  "market_sharpe": 0.5,
+  "strategy_zero_truncation_on_survivor_universe": {
+    "days_checked": [
+      300,
+      900,
+      1500,
+      2100,
+      2800
+    ],
+    "max_abs_weight_difference": 0.00625,
+    "passed": false
+  },
+  "strategy_zero_truncation_on_pit_universe": {
+    "days_checked": [
+      300,
+      900,
+      1500,
+      2100,
+      2800
+    ],
+    "max_abs_weight_difference": 0.0,
+    "passed": true
+  }
+}

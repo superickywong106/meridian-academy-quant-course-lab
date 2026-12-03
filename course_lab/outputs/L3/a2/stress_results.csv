@@ -1,0 +1,25 @@
+scenario,book,kind,pnl_pct,exit_cost_pct_nav,all_in_pct,margin_used,forced_sale_x_nav,max_days_to_exit,within_20pct_limit,action
+"Y05 crash window, 45 days (Course 1 E8.3)",momentum_book,replay,-1.85,0.74,-2.59,0.815,0,409.7,True,inside the limit: no action
+"Y05 crash window, 45 days (Course 1 E8.3)",three_sleeve_book,replay,-8.1,0.32,-8.42,0.551,0,123.4,True,inside the limit: no action
+Worst 10 days of the sample (Course 1 E8.3),momentum_book,replay,-4.92,0.74,-5.66,0.841,0,409.7,True,inside the limit: no action
+Worst 10 days of the sample (Course 1 E8.3),three_sleeve_book,replay,-12.09,0.32,-12.41,0.576,0,123.4,True,inside the limit: no action
+Worst day of the sample (Course 1 E8.3),momentum_book,replay,-1.88,0.74,-2.61,0.815,0,409.7,True,inside the limit: no action
+Worst day of the sample (Course 1 E8.3),three_sleeve_book,replay,-8.42,0.32,-8.73,0.553,0,123.4,True,inside the limit: no action
+"Market gap -10%, correlations to one",momentum_book,hypothetical,-1.66,0.74,-2.4,0.814,0,409.7,True,inside the limit: no action
+"Market gap -10%, correlations to one",three_sleeve_book,hypothetical,-7.48,0.32,-7.8,0.548,0,123.4,True,inside the limit: no action
+"Volatility x2 for 10 days, adverse 1.65 sigma (Course 1 E8.3)",momentum_book,hypothetical,-1.98,1.09,-3.07,0.816,0,409.7,True,inside the limit: no action
+"Volatility x2 for 10 days, adverse 1.65 sigma (Course 1 E8.3)",three_sleeve_book,hypothetical,-8.9,0.52,-9.43,0.556,0,123.4,True,inside the limit: no action
+"Momentum snap-back, no news: -4 sigma factor move over 5 days",momentum_book,hypothetical,-4,0.74,-4.73,0.833,0,409.7,True,inside the limit: no action
+"Momentum snap-back, no news: -4 sigma factor move over 5 days",three_sleeve_book,hypothetical,-1.53,0.32,-1.85,0.515,0,123.4,True,inside the limit: no action
+Your biggest sector (sector 6) -10%,momentum_book,hypothetical,-2.08,0.74,-2.82,0.817,0,409.7,True,inside the limit: no action
+Your biggest sector (sector 6) -10%,three_sleeve_book,hypothetical,-1.44,0.32,-1.76,0.514,0,123.4,True,inside the limit: no action
+"Vol spike with thin markets: market -5%, spreads x3, volume x0.5",momentum_book,hypothetical,-0.83,1.56,-2.39,0.807,0,819.3,True,inside the limit: no action
+"Vol spike with thin markets: market -5%, spreads x3, volume x0.5",three_sleeve_book,hypothetical,-3.74,0.77,-4.51,0.526,0,246.9,True,inside the limit: no action
+"Gap with a margin call: market -6%, margin x1.5, spreads x2",momentum_book,hypothetical,-1,1.09,-2.09,1.212,0.35,409.7,True,"margin would force 0.35x NAV of selling: pre-agree who sells what, first"
+"Gap with a margin call: market -6%, margin x1.5, spreads x2",three_sleeve_book,hypothetical,-4.49,0.52,-5.01,0.796,0,123.4,True,inside the limit: no action
+"Crowd unwind: holders of the same trade sell 10% of US$0.5bn gross, no news",momentum_book,crowd,-0.74,0.74,-1.48,0.806,0,409.7,True,inside the limit: no action
+"Crowd unwind: holders of the same trade sell 10% of US$0.5bn gross, no news",three_sleeve_book,crowd,-0.24,0.32,-0.55,0.508,0,123.4,True,inside the limit: no action
+"Crowd unwind, big: holders sell 10% of US$10bn gross, no news",momentum_book,crowd,-3.32,0.74,-4.06,1.241,0.389,409.7,True,"margin would force 0.39x NAV of selling: pre-agree who sells what, first"
+"Crowd unwind, big: holders sell 10% of US$10bn gross, no news",three_sleeve_book,crowd,-1.05,0.32,-1.37,0.768,0,123.4,True,inside the limit: no action
+"Costs x2 and participation x2, no price move (Course 2 I7.6)",momentum_book,hypothetical,0,1.21,-1.21,0.8,0,819.3,True,inside the limit: no action
+"Costs x2 and participation x2, no price move (Course 2 I7.6)",three_sleeve_book,hypothetical,0,0.56,-0.56,0.507,0,246.9,True,inside the limit: no action

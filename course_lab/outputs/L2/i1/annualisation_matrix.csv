@@ -1,0 +1,17 @@
+series,convention,sharpe,cagr_pct
+as_built,"quantkit (course toolkit): sqrt(252), ddof=1, rf=0",2.47,56.8
+as_built,QuantStats defaults,2.47,56.8
+as_built,"empyrical-reloaded, period='daily'",2.47,56.8
+as_built,by hand: sqrt(365) instead of sqrt(252),2.97,
+as_built,by hand: ddof=0 instead of ddof=1,2.47,
+as_built,by hand: risk-free 2% a year subtracted,2.36,
+as_built,by hand: CAGR as mean x 252 (not compounded),,46.8
+as_built,by hand: Sharpe of LOG returns,2.37,
+honest_gross,"quantkit (course toolkit): sqrt(252), ddof=1, rf=0",0.46,6.9
+honest_gross,QuantStats defaults,0.46,6.9
+honest_gross,"empyrical-reloaded, period='daily'",0.46,6.9
+honest_gross,by hand: sqrt(365) instead of sqrt(252),0.55,
+honest_gross,by hand: ddof=0 instead of ddof=1,0.46,
+honest_gross,by hand: risk-free 2% a year subtracted,0.35,
+honest_gross,by hand: CAGR as mean x 252 (not compounded),,8.3
+honest_gross,by hand: Sharpe of LOG returns,0.37,

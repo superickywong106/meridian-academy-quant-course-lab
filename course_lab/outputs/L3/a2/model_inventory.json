@@ -1,0 +1,79 @@
+{
+  "M01": {
+    "approved_hash": "db1d832239ee",
+    "kill_switch": "strategy halt: mom",
+    "kind": "rule",
+    "last_validated": "2026-09-14",
+    "name": "momentum rule 120/5",
+    "owner": "Alex",
+    "status": "live",
+    "tier": 1,
+    "validator": "Morgan (external reviewer)"
+  },
+  "M02": {
+    "approved_hash": "9be96e84d20f",
+    "kill_switch": "book kill switch",
+    "kind": "rule",
+    "last_validated": "2026-10-05",
+    "name": "limit book v1",
+    "owner": "Alex",
+    "status": "live",
+    "tier": 1,
+    "validator": "Morgan (external reviewer)"
+  },
+  "M03": {
+    "approved_hash": "1b4232003ae8",
+    "kill_switch": "strategy halt: mom",
+    "kind": "rule",
+    "last_validated": "2026-02-20",
+    "name": "cost model: half-spread + sqrt impact Y=0.5",
+    "owner": "Alex",
+    "status": "live",
+    "tier": 2,
+    "validator": "Morgan (external reviewer)"
+  },
+  "M04": {
+    "approved_hash": "d9745a117c34",
+    "kill_switch": "revert to ridge baseline",
+    "kind": "ml",
+    "last_validated": "2026-10-26",
+    "name": "LightGBM ranker (Course 2 I5.6)",
+    "owner": "Alex",
+    "status": "shadow",
+    "tier": 1,
+    "validator": "Alex"
+  },
+  "M05": {
+    "approved_hash": "600ce3d55b9e",
+    "kill_switch": "",
+    "kind": "llm",
+    "last_validated": null,
+    "name": "LLM headline scorer (Course 2 I6.6)",
+    "owner": "Alex",
+    "status": "shadow",
+    "tier": 2,
+    "validator": ""
+  },
+  "M06": {
+    "approved_hash": "3871524ca2de",
+    "kill_switch": "fallback source",
+    "kind": "vendor",
+    "last_validated": "2026-08-30",
+    "name": "price vendor feed",
+    "owner": "Alex",
+    "status": "live",
+    "tier": 2,
+    "validator": "Morgan (external reviewer)"
+  },
+  "T01": {
+    "approved_hash": "7d8e61dbc6c6",
+    "kill_switch": "hooks + permissions",
+    "kind": "ai_tool",
+    "last_validated": "2026-06-01",
+    "name": "AI coding assistant (research)",
+    "owner": "Alex",
+    "status": "live",
+    "tier": 3,
+    "validator": "Morgan (external reviewer)"
+  }
+}

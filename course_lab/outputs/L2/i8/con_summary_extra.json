@@ -1,0 +1,46 @@
+{
+  "binding_share_crash_vs_rest_pct": {
+    "gross": [
+      100,
+      100
+    ],
+    "net": [
+      22,
+      78
+    ],
+    "beta": [
+      56,
+      76
+    ],
+    "sector": [
+      100,
+      100
+    ],
+    "name": [
+      100,
+      100
+    ],
+    "turnover": [
+      100,
+      70
+    ],
+    "vol": [
+      78,
+      3
+    ]
+  },
+  "sum_of_single_alpha_prices_pct": 2.7033506319019005,
+  "total_alpha_lost_all_on_vs_all_off_pct": 3.0378725515908593,
+  "alpha_scale_assumption": 0.002,
+  "limits": {
+    "gross": 2.0,
+    "net": 0.02,
+    "beta": 0.05,
+    "sector": 0.03,
+    "name": 0.015,
+    "turnover": 0.4
+  },
+  "vol_target": 0.1,
+  "failed_solves_total": 16,
+  "solves_per_run": 617
+}

@@ -1,0 +1,71 @@
+{
+  "ledger_through_harness": [
+    {
+      "line": "As built by the AI: same-bar fill, survivors, no costs",
+      "sharpe": 2.47
+    },
+    {
+      "line": "Lie #1 removed: trade at the next open",
+      "sharpe": 0.6
+    },
+    {
+      "line": "Lie #2 removed: point-in-time universe",
+      "sharpe": 0.46
+    },
+    {
+      "line": "Lie #3 removed: pay the spread",
+      "sharpe": 0.01
+    }
+  ],
+  "market_sharpe": 0.5,
+  "momentum": {
+    "gross": {
+      "sharpe": 1.32,
+      "cagr_pct": 12.7,
+      "vol_pct": 9.4,
+      "max_dd_pct": -10.8,
+      "longest_underwater_days": 273,
+      "final_wealth": 4.187
+    },
+    "net": {
+      "sharpe": 0.54,
+      "cagr_pct": 4.8,
+      "vol_pct": 9.4,
+      "max_dd_pct": -16.0,
+      "longest_underwater_days": 724,
+      "final_wealth": 1.749
+    },
+    "turnover_x": 38.7,
+    "net_sharpe_2x": -0.23
+  },
+  "reversal": {
+    "gross_sharpe": 0.66,
+    "net_sharpe": -8.37,
+    "turnover_x": 410.8
+  },
+  "strategy_zero": {
+    "turnover_x": 43.1,
+    "cost_drag_pct": 8.04
+  },
+  "parity_with_course1_golden_files": {
+    "strategy_zero_A_equals_golden": true,
+    "strategy_zero_B_equals_golden": true,
+    "strategy_zero_C_equals_golden": true,
+    "strategy_zero_D_equals_golden": true,
+    "market_equals_golden": true,
+    "momentum_gross_equals_golden": true,
+    "momentum_net_equals_golden": true,
+    "reversal_sharpes_equal_golden": true
+  },
+  "weights_max_abs_diff_vs_legacy": {
+    "breakout_20_10": 0.0,
+    "momentum_120_5": 0.0,
+    "reversal_5": 0.0
+  },
+  "data_version": "d-b9b72efed345",
+  "periods_per_year": 252,
+  "feature_cache": {
+    "computed": 4,
+    "reused": 4
+  }
+}

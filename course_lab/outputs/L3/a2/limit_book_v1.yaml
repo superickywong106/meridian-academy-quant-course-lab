@@ -1,0 +1,105 @@
+# limit book v1: exposure lines by RULE from Y01-Y04 (1.25/1.5/2 x p99); loss lines are risk appetite in NAV (book -2/-3/-4%, sleeve contribution -1/-1.5/-2%); msg rate 2/3/4 x the healthy A2.1 day
+version: 1
+signed_by: Alex (risk owner, fictional composite)
+signed_on: '2030-01-01'
+effective_from: '2030-01-01'
+roster:
+  risk_officer: on-call risk officer (a named person each week)
+  pm: portfolio manager
+limits:
+- metric: gross
+  scope: book
+  direction: above
+  unit: x NAV
+  yellow: 1.6717
+  orange: 2.0061
+  red: 2.6748
+- metric: net_abs
+  scope: book
+  direction: above
+  unit: x NAV
+  yellow: 0.8602
+  orange: 1.0323
+  red: 1.3764
+- metric: sector_net_abs_max
+  scope: book
+  direction: above
+  unit: x NAV
+  yellow: 0.2439
+  orange: 0.2927
+  red: 0.3903
+- metric: name_abs_max
+  scope: book
+  direction: above
+  unit: x NAV
+  yellow: 0.0194
+  orange: 0.0233
+  red: 0.031
+- metric: daily_loss
+  scope: book
+  subject: ''
+  direction: below
+  unit: loss since the previous close, fraction of NAV
+  yellow: -0.02
+  orange: -0.03
+  red: -0.04
+- metric: daily_loss
+  scope: strategy
+  subject: momentum
+  direction: below
+  unit: loss since the previous close, fraction of NAV (contribution to NAV)
+  yellow: -0.01
+  orange: -0.015
+  red: -0.02
+- metric: daily_loss
+  scope: strategy
+  subject: trend
+  direction: below
+  unit: loss since the previous close, fraction of NAV (contribution to NAV)
+  yellow: -0.01
+  orange: -0.015
+  red: -0.02
+- metric: daily_loss
+  scope: strategy
+  subject: market
+  direction: below
+  unit: loss since the previous close, fraction of NAV (contribution to NAV)
+  yellow: -0.01
+  orange: -0.015
+  red: -0.02
+- metric: msg_rate
+  scope: gate
+  subject: ''
+  direction: above
+  unit: orders per second at the gate
+  yellow: 50
+  orange: 75
+  red: 100
+actions:
+  yellow:
+    owner: risk_officer
+    sla_min: 15
+    discretion: true
+    do: page the risk officer; review the exposure; write one line in the breach log
+  orange:
+    owner: system
+    sla_min: 0
+    discretion: false
+    do: freeze new risk on the scope (reduce-only) and page the risk officer and the
+      PM
+  red:
+    owner: system
+    sla_min: 0
+    discretion: false
+    do: 'strategy scope: strategy kill, flat at the next open. book scope: book kill.
+      restart only by signed amendment'
+overrides:
+  allowed_for:
+  - yellow
+  - orange
+  red_overridable: false
+  max_hours: 6.5
+  approvers:
+  - pm
+  - risk_officer
+  rule: requester and approver are different named people; reason and expiry are logged

@@ -1,0 +1,47 @@
+{
+  "as_of": "2026-11-04T00:00:00Z",
+  "chaos": {
+    "alpha": 19587.94,
+    "beta": -3676.05,
+    "cost_bps_of_traded": 21.469891649499466,
+    "delay": -1061.9,
+    "forced_buyin": -480.43,
+    "max_abs_daily_residual": 0.0,
+    "not_filled": -3327.11,
+    "pnl": 3613.2799999999997,
+    "pnl_bps": 18.066399999999998,
+    "residual": 0.0,
+    "spread": -7012.51,
+    "timing": -416.66999999999996,
+    "traded_notional": 3954877.9000000004
+  },
+  "clean": {
+    "alpha": 19582.5,
+    "beta": -3678.2799999999997,
+    "cost_bps_of_traded": 25.330319974423897,
+    "delay": -1545.76,
+    "max_abs_daily_residual": 0.0,
+    "model_spread_cost_usd": 7039.363887745794,
+    "not_filled": 0.0,
+    "pnl": 5918.79,
+    "pnl_bps": 29.59395,
+    "residual": 0.0,
+    "spread": -7043.469999999999,
+    "timing": -1396.2,
+    "traded_notional": 3942086.01
+  },
+  "equity": 2000000.0,
+  "flash": {
+    "chaos_days_with_residual_over_1usd": 3,
+    "chaos_max_abs_flash_residual": 85.19,
+    "chaos_max_abs_unexplained": 0.0,
+    "clean_max_abs_flash_residual": 0.0
+  },
+  "noise_band_5d_pct": {
+    "p05": -1.83,
+    "p95": 2.4,
+    "source": "outputs/L3/a1/ladder_gap.json window_noise.5d"
+  },
+  "short_recall_victim": "S00271",
+  "week": "2026-12-21..25"
+}

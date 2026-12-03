@@ -1,0 +1,37 @@
+{
+  "note": "Equal-weight, all stocks, net of costs, T+1 open. 'no_last_row' keeps every delisted name but drops each name's final-day row (return = 0 that day).",
+  "survivors_only": {
+    "sharpe": 0.6,
+    "cagr_pct": 9.6,
+    "vol_pct": 18.1,
+    "max_dd_pct": -42.0,
+    "longest_underwater_days": 755,
+    "final_wealth": 3.02
+  },
+  "point_in_time": {
+    "sharpe": 0.4,
+    "cagr_pct": 5.8,
+    "vol_pct": 18.1,
+    "max_dd_pct": -50.3,
+    "longest_underwater_days": 1783,
+    "final_wealth": 1.976
+  },
+  "point_in_time_no_last_row": {
+    "sharpe": 0.45,
+    "cagr_pct": 6.7,
+    "vol_pct": 18.0,
+    "max_dd_pct": -47.1,
+    "longest_underwater_days": 935,
+    "final_wealth": 2.171
+  },
+  "cagr_bias_pct_per_year": {
+    "survivors_only_vs_pit": 3.8,
+    "missing_last_row_vs_pit": 0.9,
+    "names_missing_part": 2.9
+  },
+  "mean_final_day_return_pct": {
+    "delist_takeover": 29.7,
+    "delist_distress": -52.8
+  },
+  "n_final_rows_dropped": 283
+}

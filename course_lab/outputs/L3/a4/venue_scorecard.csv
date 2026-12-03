@@ -1,0 +1,4 @@
+venue,fill_rate_pct,price_improvement_bps_per_fill,markout_5min_bps_on_fills,all_in_cost_bps_per_intended_share,sd_all_in_bps,se_all_in_bps,rank_by_price_improvement,rank_by_all_in_cost,all_in_vs_take_bps,identity_check_bps
+"A  lit, take",100,0,0.0320566,16.1153,6.00182,0.00948971,3,2,0,-0.0320566
+"B  lit, post then chase",45.082,32.1365,-6.09243,4.37059,25.7369,0.0406936,1,1,-11.7447,-11.7412
+C  dark midpoint then chase,19.8783,16.0183,-16.3623,16.1174,22.2038,0.0351074,2,3,0.00208303,0.0683965

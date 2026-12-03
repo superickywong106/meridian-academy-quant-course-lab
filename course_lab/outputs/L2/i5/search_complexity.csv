@@ -1,0 +1,7 @@
+knob,bucket,trials,mean_val_net,mean_hold_net,mean_trees_kept,share_hold_positive_pct
+leaves_bucket,2-7 leaves,145,-0.23000,0.93000,110.80000,100.00000
+leaves_bucket,8-23 leaves,38,-0.67000,0.46000,81.40000,86.80000
+leaves_bucket,24-63 leaves,17,-1.24000,-0.34000,66.90000,47.10000
+min_child_bucket,"<1,000 rows/leaf",81,-0.42000,0.54000,94.70000,85.20000
+min_child_bucket,"1,000-4,999",114,-0.38000,0.87000,104.10000,98.20000
+min_child_bucket,"5,000+",5,-0.62000,0.85000,150.40000,100.00000

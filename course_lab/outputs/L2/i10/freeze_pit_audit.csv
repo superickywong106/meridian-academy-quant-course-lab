@@ -1,0 +1,6 @@
+test,result,detail
+age equals t minus the IPO day for every cell (listing date respected),pass,"1,638,000 cells"
+no delisted name is a member after its last trade day,pass,"283 delistings, 0 stayed"
+every delisted name IS a member on its last trade day (no early purge),pass,283 of 283
+"truncation: the mask for day t is identical with the data after t deleted (days 300, 1000, 2500)",pass,0 cells differ
+census: names in the universe versus names that traded in the window,pass,770 of 770; survivors would keep 500

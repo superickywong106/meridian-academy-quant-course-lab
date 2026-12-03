@@ -1,0 +1,75 @@
+{
+  "capital_band_usd": {
+    "alex_start": 50000,
+    "capacity_tell_number": 2906000.0
+  },
+  "charter_id": "desk-charter-v1",
+  "charter_sha256_12": "f2f5b774764d",
+  "data_version": "d-b9b72efed345",
+  "freeze_sha256_12": "5bb83f013f8d",
+  "frozen_on": "2026-11-05",
+  "git_tag": "capstone/desk-v1-freeze-2026-11-05",
+  "instruments": "US-listed common stocks; long and short; daily decisions; no derivatives",
+  "kill_criteria": [
+    "retire: ic_cusum_x OR sharpe_gap_x above the A5.1 calibration threshold AND trailing-504d ex-delisting net Sharpe < 0",
+    "resize: AUM > tell number OR share of traded dollars above 10% of ADV > 5%  -> size to the tell number",
+    "drawdown ladder (A9.3, ILLUSTRATIVE lines): reduce at 5% to 0.75x, halve at 8%, stop at 12%",
+    "a pre-flight FAIL with no owner and no expiry date means no deployment past the current rung"
+  ],
+  "pins": {
+    "numpy": "2.5.4",
+    "pandas": "3.0.5",
+    "python": "3.12",
+    "pyyaml": "6.0.3"
+  },
+  "policy_v1_1_sha256": "5b5be545b1ffef623caa1009acf55c6b0d328a5656d96ec8e81fa95ea19674f7",
+  "policy_v1_sha256": "4bf358945260702ec0ee31310949a777920e9af975d3ea2779e28d6310f5181e",
+  "reference_numbers_SIM": {
+    "desk_max_dd_pct": -14.6,
+    "desk_net_sharpe": 1.06,
+    "desk_net_sharpe_2x_costs": 0.91,
+    "market_net_sharpe": 0.5,
+    "vectorised_net_sharpe": 1.13
+  },
+  "registry_anchor": [
+    2,
+    "1e7648f6949c"
+  ],
+  "stages_allowed_today": "paper and shadow only; small live needs checks 8, 9 and 10 of the pre-flight closed by named people",
+  "success_criteria": [
+    "desk net Sharpe at 1x costs stays above the market's 0.50 on every pre-registered check",
+    "desk net Sharpe at 2x costs above 0",
+    "trailing-504-day ex-delisting net Sharpe at or above 0 (A5.6 retire rule)",
+    "live-vs-simulator gap inside the A1.3 gap-band card"
+  ],
+  "thesis": "A daily US-equity ensemble (momentum long-short 6%, trend 3%, market 3% volatility budgets) keeps a desk-simulator net Sharpe above the market's 0.50 at 1x costs and above 0 at 2x costs, with the profit from delisting-day shorts excluded from the success test.",
+  "thresholds_inherited_not_tuned": {
+    "drawdown_ladder": {
+      "halve": [
+        0.08,
+        0.5
+      ],
+      "hysteresis": 0.02,
+      "reduce": [
+        0.05,
+        0.75
+      ],
+      "restart": 0.5,
+      "restop": 0.15,
+      "review_days": 21,
+      "stop": [
+        0.12,
+        0.0
+      ]
+    },
+    "net_sharpe_baseline": 0.5
+  },
+  "trial_counter_N": 319,
+  "universe_sha256_12": "a57802c1257c",
+  "venues": "simulated broker (course_lab/desk); a real venue is chosen only after the shadow rung",
+  "would_change_my_mind": [
+    "ex-delisting 504d IC z-score below -2 for two consecutive monthly checks -> retire review",
+    "refit Y outside 0.3-1.4 (the A5.3 bootstrap band) -> redo the capacity memo before any size increase",
+    "p95 order above 10% of ADV after resizing -> resize again, not retire"
+  ]
+}

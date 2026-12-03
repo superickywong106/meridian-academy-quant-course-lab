@@ -1,0 +1,37 @@
+# SKETCH. NOT BUILT, NOT RUN: Docker cannot run inside the course container, so nothing in this file has been executed here.
+# Read every line before you use it. <PIN-...> markers are values you must look up and fill in on the day you build.
+#
+# What it is for (lesson I9.4): the same image on your laptop, in CI and on the live box, so "which Python, which BLAS, which pandas" has ONE answer, written down as a digest.
+# Docker licensing (R1 section 1, read 2026-10-20): the engine (Moby) is Apache-2.0. Docker DESKTOP is free only for non-commercial open source, or a company with fewer than
+# 250 employees AND less than US$10,000,000 annual revenue; Government Entities need a paid plan. Cross either line and Desktop is paid. Re-read the Docker Subscription
+# Service Agreement on the day you decide; it changes.
+
+# 1. pin the base image by DIGEST (a tag can be re-pointed; a digest cannot)
+FROM python:3.12-slim@sha256:<PIN-THE-DIGEST-YOU-TESTED>
+
+# 2. the three environment settings that remove the avoidable nondeterminism (lesson I9.4)
+ENV PYTHONHASHSEED=0 \
+    OPENBLAS_NUM_THREADS=1 \
+    OMP_NUM_THREADS=1 \
+    PYTHONDONTWRITEBYTECODE=1
+
+# 3. install uv itself at a pinned version, then install EXACTLY the lockfile (--locked: refuse if uv.lock is stale)
+RUN pip install --no-cache-dir uv==<PIN-A-UV-VERSION>
+WORKDIR /app
+COPY pyproject.toml uv.lock ./
+RUN uv sync --locked --no-install-project
+
+# 4. code last, so a code change does not rebuild the environment layer
+COPY course_lab ./course_lab
+
+# 5. do not run research as root
+RUN useradd --create-home quant && chown -R quant /app
+USER quant
+
+# 6. the container's one job: rebuild the result and compare it with the golden file (lesson E10.2), exit code 0 or 1
+CMD ["uv", "run", "--locked", "python", "course_lab/demos/e10_2_repro.py"]
+
+# Also, outside this file:
+#   * record the image DIGEST in every run manifest (the third hash of the desk trick is the lockfile; the image digest is its container-level twin)
+#   * an internal package mirror (or vendored wheels) so a package deleted upstream cannot break a build (veteran's edge)
+#   * every server runs the SAME digest: Knight Capital 2012, one of eight servers missed the new code (SEC Release 34-70694, R5 F004)

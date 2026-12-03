@@ -1,0 +1,53 @@
+# e10_2_Makefile: clone-to-result in ONE command (lesson E10.2).
+#
+#   git clone <your repo> && cd <your repo>
+#   make -f course_lab/demos/e10_2_Makefile repro      # sync -> test -> ledger  (about 30 s once packages are cached)
+#
+# Run it from the repository root. In your own quant-lab repo, rename this file to `Makefile`, set PROJECT := .
+# and point TESTS / REPRO at your own tests and your own results script.
+#
+# Targets
+#   make repro   locked install, tests (warnings are errors), rebuild the Lie Ledger, compare with the golden files
+#   make fresh   throw away every local artefact first, then repro: this is what CI runs on a clean runner
+#   make sync    uv sync --locked : exactly the versions in uv.lock, or it refuses
+#   make test    pytest on the toolkit
+#   make ledger  rebuild Strategy Zero from source and print the Lie Ledger last
+#   make canary  rebuild a DIFFERENT world (seed 4): the golden check must go red, or it is decoration
+#   make clean   delete the build folder and the project's .venv
+
+PROJECT ?= course_lab/demos/e10_2_project
+UV      ?= uv
+RUN      = $(UV) run --locked --project $(PROJECT)
+TESTS   ?= course_lab/toolkit
+REPRO   ?= course_lab/demos/e10_2_repro.py
+TRIALS  ?= course_lab/outputs/L1/e10/capstone_trials.csv
+BUILD   ?= course_lab/outputs/L1/e10/repro_build
+
+.DEFAULT_GOAL := help
+.PHONY: help repro fresh sync test ledger canary clean
+
+help:
+	@grep -E '^#   make ' $(firstword $(MAKEFILE_LIST)) | sed 's/^#   //'
+
+sync:
+	$(UV) sync --locked --project $(PROJECT)
+
+test: sync
+	mkdir -p $(BUILD)
+	HYPOTHESIS_STORAGE_DIRECTORY=$(BUILD)/.hypothesis $(RUN) pytest -q -W error -p no:cacheprovider $(TESTS)
+
+ledger: sync
+	mkdir -p $(BUILD)
+	$(RUN) python $(REPRO) --out $(BUILD)/repro_report.json --trials $(TRIALS)
+
+canary: sync
+	@if $(RUN) python $(REPRO) --seed 4 > /dev/null 2>&1; then echo "CANARY SURVIVED: the golden check is decoration."; exit 1; \
+	else echo "canary caught: the golden check goes red when the world changes."; fi
+
+repro: sync test ledger
+	@echo "make repro: done. Exit code 0 means the result was rebuilt from source and matches."
+
+fresh: clean repro
+
+clean:
+	rm -rf $(BUILD) $(PROJECT)/.venv

@@ -1,0 +1,51 @@
+{
+  "WHAT_IF": "same simulated trades, plus Hong Kong per-side levies on every unit traded. The lab's spreads are NOT Hong Kong spreads; broker commission is excluded.",
+  "levies_bps_per_side": {
+    "stamp_duty_0.1pct": 10.0,
+    "hkex_trading_fee_0.00565pct": 0.565,
+    "sfc_levy_0.0027pct": 0.27,
+    "afrc_levy_0.00015pct": 0.015,
+    "ccass_settlement_fee_0.0042pct": 0.42
+  },
+  "total_bps_per_side": 11.27,
+  "source": "research/quant/R6_market_structure_venues.md section 1.6 (tagged [V])",
+  "etf_note": "R6 1.6: listed ETFs are exempt from Hong Kong stamp duty (waiver since 13 Feb 2015); this overlay applies to ordinary stocks.",
+  "rows": {
+    "strategy_zero_breakout": {
+      "turnover_x": 43.1,
+      "lab_spread_drag_pct": 8.04,
+      "extra_hk_levies_drag_pct": 4.85,
+      "net_sharpe_lab_spreads_only": 0.01,
+      "net_sharpe_with_hk_levies": -0.26,
+      "net_cagr_pct_lab_spreads_only": -1.4,
+      "net_cagr_pct_with_hk_levies": -6.1
+    },
+    "momentum_weekly": {
+      "turnover_x": 38.7,
+      "lab_spread_drag_pct": 7.27,
+      "extra_hk_levies_drag_pct": 4.36,
+      "net_sharpe_lab_spreads_only": 0.54,
+      "net_sharpe_with_hk_levies": 0.08,
+      "net_cagr_pct_lab_spreads_only": 4.8,
+      "net_cagr_pct_with_hk_levies": 0.3
+    },
+    "momentum_every_21_days": {
+      "turnover_x": 18.8,
+      "lab_spread_drag_pct": 3.56,
+      "extra_hk_levies_drag_pct": 2.12,
+      "net_sharpe_lab_spreads_only": 0.98,
+      "net_sharpe_with_hk_levies": 0.74,
+      "net_cagr_pct_lab_spreads_only": 9.1,
+      "net_cagr_pct_with_hk_levies": 6.8
+    },
+    "reversal_5d_daily": {
+      "turnover_x": 410.8,
+      "lab_spread_drag_pct": 78.49,
+      "extra_hk_levies_drag_pct": 46.29,
+      "net_sharpe_lab_spreads_only": -8.37,
+      "net_sharpe_with_hk_levies": -13.65,
+      "net_cagr_pct_lab_spreads_only": -51.9,
+      "net_cagr_pct_with_hk_levies": -69.8
+    }
+  }
+}

@@ -1,0 +1,11 @@
+# Core stack used to produce the canonical [SIM] figures for Course 1
+# l1_experiments.py and the Ground-Truth Market.
+# These pins match course_lab/demos/e10_2_project/pyproject.toml:
+# "the versions every [SIM] and [DEMO] number in the course was produced with".
+#
+# This file is intentionally small. It does not install later-lesson libraries
+# and it does not claim to cover E10.2 or every Course 2–3 script.
+# Python compatibility for THIS core path is documented in README.md and is
+# limited to versions that were actually smoke-tested.
+numpy==2.5.4
+pandas==3.0.5

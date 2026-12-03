@@ -1,0 +1,7 @@
+signal,own_book_gross_sharpe,own_book_net_sharpe,own_book_turnover_x_year
+mom,1.3034,1.1177,8.9597
+rev,-0.4569,-2.8397,116.205
+hi52,0.8751,0.722,7.0651
+lowvol,0.6442,0.5926,2.4998
+small,-0.301,-0.3244,0.662
+noise,0.0541,-0.3353,14.5967

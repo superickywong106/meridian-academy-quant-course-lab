@@ -1,0 +1,41 @@
+{
+  "what": "net Sharpe when every trade is charged one flat cost per unit traded, for any stock on any day",
+  "model_for_comparison_net_sharpe_at_1x": {
+    "Strategy Zero (breakout 20/10)": 0.01,
+    "Slow momentum 120/5": 0.54,
+    "5-day reversal": -8.37
+  },
+  "model_average_cost_bps_per_unit_traded": {
+    "Strategy Zero (breakout 20/10)": 18.7,
+    "Slow momentum 120/5": 18.8,
+    "5-day reversal": 19.1
+  },
+  "flat": {
+    "0_bps": {
+      "Strategy Zero (breakout 20/10)": 0.46,
+      "Slow momentum 120/5": 1.32,
+      "5-day reversal": 0.66
+    },
+    "2_bps": {
+      "Strategy Zero (breakout 20/10)": 0.41,
+      "Slow momentum 120/5": 1.24,
+      "5-day reversal": -0.29
+    },
+    "5_bps": {
+      "Strategy Zero (breakout 20/10)": 0.34,
+      "Slow momentum 120/5": 1.12,
+      "5-day reversal": -1.71
+    },
+    "10_bps": {
+      "Strategy Zero (breakout 20/10)": 0.22,
+      "Slow momentum 120/5": 0.91,
+      "5-day reversal": -4.08
+    },
+    "20_bps": {
+      "Strategy Zero (breakout 20/10)": -0.02,
+      "Slow momentum 120/5": 0.49,
+      "5-day reversal": -8.81
+    }
+  },
+  "reading": "The model's cap-driven spreads average about 19 bps per unit traded for all three books. A flat constant near that level reproduces the model; a flat 5 or 10 bps flatters every book."
+}

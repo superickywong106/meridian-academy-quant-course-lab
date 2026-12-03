@@ -1,0 +1,4 @@
+model,Y,delta,costs_x2_break_even,participation_x2_at_double_Y,window_edge_with_participation_x2,tell_number_musd,band_low_musd,binding
+v1_assumed_Y0.5_d0.5,0.5,0.5,58.6154,38.5708,2.90579,2.90579,1.45289,window_edge_with_participation_x2
+v2_refit_fixed_d0.5,0.567508,0.5,45.4997,29.9402,2.90579,2.90579,1.45289,window_edge_with_participation_x2
+v2_refit_free,0.648245,0.540319,38.7007,24.9497,2.90579,2.90579,1.45289,window_edge_with_participation_x2

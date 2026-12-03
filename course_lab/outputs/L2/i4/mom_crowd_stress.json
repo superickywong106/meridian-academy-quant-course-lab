@@ -1,0 +1,10 @@
+{
+  "input_winners_move": -0.01,
+  "input_losers_move": 0.01,
+  "book_long_gross": 1.0,
+  "book_short_gross": 1.0,
+  "one_day_loss_pct_of_capital": 2.0,
+  "book_daily_vol_pct": 0.59,
+  "loss_in_daily_sigmas": 3.4,
+  "label": "[MATH] illustrative input, not calibrated and not a backtest"
+}

@@ -1,0 +1,304 @@
+{
+  "basis": "daily GROSS returns, T+1 open, point-in-time universe, Y01-Y12 (3,024 days); momentum_book is the 120/5 long-short book (gross)",
+  "reproduces_correlation_illusion_json": true,
+  "raw_correlation": {
+    "breakout_20_10": {
+      "breakout_20_10": 1.0,
+      "ma_cross_50_200": 0.98,
+      "ts_momentum_60": 0.99,
+      "market": 0.97
+    },
+    "ma_cross_50_200": {
+      "breakout_20_10": 0.98,
+      "ma_cross_50_200": 1.0,
+      "ts_momentum_60": 0.99,
+      "market": 0.97
+    },
+    "ts_momentum_60": {
+      "breakout_20_10": 0.99,
+      "ma_cross_50_200": 0.99,
+      "ts_momentum_60": 1.0,
+      "market": 0.97
+    },
+    "market": {
+      "breakout_20_10": 0.97,
+      "ma_cross_50_200": 0.97,
+      "ts_momentum_60": 0.97,
+      "market": 1.0
+    }
+  },
+  "correlation_after_removing_market": {
+    "breakout_20_10": {
+      "breakout_20_10": 1.0,
+      "ma_cross_50_200": 0.69,
+      "ts_momentum_60": 0.79
+    },
+    "ma_cross_50_200": {
+      "breakout_20_10": 0.69,
+      "ma_cross_50_200": 1.0,
+      "ts_momentum_60": 0.8
+    },
+    "ts_momentum_60": {
+      "breakout_20_10": 0.79,
+      "ma_cross_50_200": 0.8,
+      "ts_momentum_60": 1.0
+    }
+  },
+  "net_tear_sheets_1x_costs": {
+    "breakout_20_10": {
+      "sharpe": 0.01,
+      "cagr_pct": -1.4,
+      "vol_pct": 18.1,
+      "max_dd_pct": -58.1,
+      "longest_underwater_days": 2651,
+      "final_wealth": 0.845,
+      "annual_turnover_x": 43.1
+    },
+    "ma_cross_50_200": {
+      "sharpe": 0.43,
+      "cagr_pct": 6.3,
+      "vol_pct": 18.1,
+      "max_dd_pct": -43.1,
+      "longest_underwater_days": 889,
+      "final_wealth": 2.089,
+      "annual_turnover_x": 5.7
+    },
+    "ts_momentum_60": {
+      "sharpe": -0.02,
+      "cagr_pct": -2.0,
+      "vol_pct": 18.1,
+      "max_dd_pct": -60.2,
+      "longest_underwater_days": 2651,
+      "final_wealth": 0.784,
+      "annual_turnover_x": 47.1
+    }
+  },
+  "gross_tear_sheets": {
+    "breakout_20_10": {
+      "sharpe": 0.46,
+      "cagr_pct": 6.9,
+      "vol_pct": 18.1,
+      "max_dd_pct": -47.7,
+      "longest_underwater_days": 1050,
+      "final_wealth": 2.219
+    },
+    "ma_cross_50_200": {
+      "sharpe": 0.49,
+      "cagr_pct": 7.4,
+      "vol_pct": 18.1,
+      "max_dd_pct": -41.2,
+      "longest_underwater_days": 875,
+      "final_wealth": 2.365
+    },
+    "ts_momentum_60": {
+      "sharpe": 0.46,
+      "cagr_pct": 7.0,
+      "vol_pct": 18.1,
+      "max_dd_pct": -47.4,
+      "longest_underwater_days": 965,
+      "final_wealth": 2.242
+    },
+    "momentum_book": {
+      "sharpe": 1.32,
+      "cagr_pct": 12.7,
+      "vol_pct": 9.4,
+      "max_dd_pct": -10.8,
+      "longest_underwater_days": 273,
+      "final_wealth": 4.187
+    },
+    "market": {
+      "sharpe": 0.5,
+      "cagr_pct": 7.5,
+      "vol_pct": 17.4,
+      "max_dd_pct": -46.9,
+      "longest_underwater_days": 922,
+      "final_wealth": 2.372
+    }
+  },
+  "betas_to_market": {
+    "breakout_20_10": 1.0,
+    "ma_cross_50_200": 1.01,
+    "ts_momentum_60": 1.01
+  },
+  "pairwise_raw_min_max": [
+    0.98,
+    0.99
+  ],
+  "pairwise_after_removing_market_min_max": [
+    0.69,
+    0.8
+  ],
+  "pca_three_trend_raw": {
+    "eigenvalue_share_pct": [
+      99.1,
+      0.6,
+      0.3
+    ],
+    "effective_bets": 1.02
+  },
+  "pca_three_trend_after_removing_market": {
+    "eigenvalue_share_pct": [
+      84.2,
+      10.4,
+      5.5
+    ],
+    "effective_bets": 1.39
+  },
+  "pca_three_trend_plus_momentum_book": {
+    "eigenvalue_share_pct": [
+      74.5,
+      24.8,
+      0.5,
+      0.2
+    ],
+    "effective_bets": 1.62
+  },
+  "momentum_book_correlation_with": {
+    "breakout_20_10": 0.06,
+    "ma_cross_50_200": 0.1,
+    "ts_momentum_60": 0.08,
+    "market": 0.04
+  },
+  "formula_effective_bets_from_average_correlation": {
+    "n": 3,
+    "rho_bar": 0.986,
+    "n_eff": 1.01
+  },
+  "diversification": {
+    "average_single_strategy_vol_pct": 18.09,
+    "equal_weight_book_vol_pct": 18.01,
+    "vol_reduction_pct": 0.47,
+    "formula_vol_factor": 0.9953,
+    "if_uncorrelated_vol_factor": 0.5774
+  },
+  "levels_vs_returns": {
+    "corr_of_wealth_levels": {
+      "breakout_20_10": {
+        "breakout_20_10": 1.0,
+        "ma_cross_50_200": 0.98,
+        "ts_momentum_60": 0.99,
+        "momentum_book": 0.65,
+        "market": 0.98
+      },
+      "ma_cross_50_200": {
+        "breakout_20_10": 0.98,
+        "ma_cross_50_200": 1.0,
+        "ts_momentum_60": 0.99,
+        "momentum_book": 0.7,
+        "market": 0.98
+      },
+      "ts_momentum_60": {
+        "breakout_20_10": 0.99,
+        "ma_cross_50_200": 0.99,
+        "ts_momentum_60": 1.0,
+        "momentum_book": 0.63,
+        "market": 0.98
+      },
+      "momentum_book": {
+        "breakout_20_10": 0.65,
+        "ma_cross_50_200": 0.7,
+        "ts_momentum_60": 0.63,
+        "momentum_book": 1.0,
+        "market": 0.75
+      },
+      "market": {
+        "breakout_20_10": 0.98,
+        "ma_cross_50_200": 0.98,
+        "ts_momentum_60": 0.98,
+        "momentum_book": 0.75,
+        "market": 1.0
+      }
+    },
+    "corr_of_daily_returns": {
+      "breakout_20_10": {
+        "breakout_20_10": 1.0,
+        "ma_cross_50_200": 0.98,
+        "ts_momentum_60": 0.99,
+        "momentum_book": 0.06,
+        "market": 0.97
+      },
+      "ma_cross_50_200": {
+        "breakout_20_10": 0.98,
+        "ma_cross_50_200": 1.0,
+        "ts_momentum_60": 0.99,
+        "momentum_book": 0.1,
+        "market": 0.97
+      },
+      "ts_momentum_60": {
+        "breakout_20_10": 0.99,
+        "ma_cross_50_200": 0.99,
+        "ts_momentum_60": 1.0,
+        "momentum_book": 0.08,
+        "market": 0.97
+      },
+      "momentum_book": {
+        "breakout_20_10": 0.06,
+        "ma_cross_50_200": 0.1,
+        "ts_momentum_60": 0.08,
+        "momentum_book": 1.0,
+        "market": 0.04
+      },
+      "market": {
+        "breakout_20_10": 0.97,
+        "ma_cross_50_200": 0.97,
+        "ts_momentum_60": 0.97,
+        "momentum_book": 0.04,
+        "market": 1.0
+      }
+    }
+  },
+  "crash_window_45_days": {
+    "corr": {
+      "breakout_20_10": {
+        "breakout_20_10": 1.0,
+        "ma_cross_50_200": 0.99,
+        "ts_momentum_60": 0.99,
+        "momentum_book": -0.31,
+        "market": 0.96
+      },
+      "ma_cross_50_200": {
+        "breakout_20_10": 0.99,
+        "ma_cross_50_200": 1.0,
+        "ts_momentum_60": 1.0,
+        "momentum_book": -0.3,
+        "market": 0.98
+      },
+      "ts_momentum_60": {
+        "breakout_20_10": 0.99,
+        "ma_cross_50_200": 1.0,
+        "ts_momentum_60": 1.0,
+        "momentum_book": -0.3,
+        "market": 0.98
+      },
+      "momentum_book": {
+        "breakout_20_10": -0.31,
+        "ma_cross_50_200": -0.3,
+        "ts_momentum_60": -0.3,
+        "momentum_book": 1.0,
+        "market": -0.4
+      },
+      "market": {
+        "breakout_20_10": 0.96,
+        "ma_cross_50_200": 0.98,
+        "ts_momentum_60": 0.98,
+        "momentum_book": -0.4,
+        "market": 1.0
+      }
+    },
+    "note": "only 45 observations: noisy; a single synthetic crash"
+  },
+  "rolling_252d_correlation_range": {
+    "breakout_vs_ma_cross": [
+      0.92,
+      0.99
+    ],
+    "momentum_book_vs_market": [
+      -0.43,
+      0.46
+    ],
+    "ma_cross_vs_market": [
+      0.9,
+      0.99
+    ]
+  }
+}

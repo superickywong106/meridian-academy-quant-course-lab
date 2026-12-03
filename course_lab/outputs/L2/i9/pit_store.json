@@ -1,0 +1,28 @@
+{
+  "append_only_reproduces_every_snapshot": true,
+  "decision_dates": 144,
+  "decisions": 71985,
+  "earnings_world_seed": 2,
+  "facts_rows": 28162,
+  "first_reports": 25283,
+  "overwrite_reproduces_every_snapshot": false,
+  "restated_share_pct": 11.4,
+  "restatements": 2879,
+  "snapshots": {
+    "S1": {
+      "as_of_system_time": "2016-08-08 16:00:00",
+      "content_hash": "53527ec1b71b7a8c",
+      "rows": 9925
+    },
+    "S2": {
+      "as_of_system_time": "2020-06-08 16:00:00",
+      "content_hash": "51f4dbeaf9dd3891",
+      "rows": 18746
+    },
+    "S3": {
+      "as_of_system_time": "2024-07-22 16:00:00",
+      "content_hash": "748c7ca2dd02e9ac",
+      "rows": 28162
+    }
+  }
+}

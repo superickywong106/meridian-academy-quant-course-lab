@@ -1,0 +1,11 @@
+{
+  "days": 3024,
+  "normal_var99_pct": -2.52,
+  "breaches": 40,
+  "expected_breaches": 30.2,
+  "empirical_q01_pct": -2.88,
+  "worst_day_pct": -10.83,
+  "worst_day_in_sigmas": -9.9,
+  "days_beyond_4_sigma": 7,
+  "normal_expected_days_beyond_4_sigma": 0.096
+}

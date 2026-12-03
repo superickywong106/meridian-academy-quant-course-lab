@@ -1,0 +1,20 @@
+desk,date,intended_shares,accepted_shares,fill_shares,rejects,reject_reasons,gate_refusals,halted,recon_breaks,break_kinds,adjustments,reconnects,restarts,dup_ignored,fill_before_ack,exposure_error_pct,ghost_day
+desk,2026-12-14,0,0,0,0,{},0,,0,{},0,0,0,0,0,0.0,False
+desk,2026-12-15,0,0,0,0,{},0,,0,{},0,0,0,0,0,0.0,False
+desk,2026-12-16,0,0,0,0,{},0,,0,{},0,0,0,0,0,0.0,False
+desk,2026-12-17,0,0,0,0,{},0,,0,{},0,0,0,0,0,0.0,False
+desk,2026-12-18,0,0,0,0,{},0,,0,{},0,0,0,0,0,0.0,False
+desk,2026-12-21,57484,58399,57111,0,{},0,,188,"{'POSITION_MISMATCH': 94, 'CASH_MISMATCH': 1, 'ORDER_MISSING_AT_BROKER': 93}",95,1,0,309,247,0.54,False
+desk,2026-12-22,58057,55197,58229,203,"{'SESSION_BLOCKED': 201, 'NO_LOCATE': 2}",294,,18,"{'POSITION_MISMATCH': 17, 'CASH_MISMATCH': 1}",18,0,1,120,90,3.97,False
+desk,2026-12-23,62027,0,0,0,{},686,CLOCK_SKEW 5700s,0,{},0,0,0,0,0,36.52,False
+desk,2026-12-24,62027,54069,54622,306,"{'SESSION_BLOCKED': 302, 'NO_LOCATE': 4}",0,,18,"{'POSITION_MISMATCH': 17, 'CASH_MISMATCH': 1}",18,0,0,195,196,4.85,False
+naive,2026-12-14,0,0,0,0,{},0,,0,{},0,0,0,0,0,0.0,False
+naive,2026-12-15,0,0,0,0,{},0,,0,{},0,0,0,0,0,0.0,False
+naive,2026-12-16,0,0,0,0,{},0,,0,{},0,0,0,0,0,0.0,False
+naive,2026-12-17,0,0,0,0,{},0,,0,{},0,0,0,0,0,0.0,False
+naive,2026-12-18,0,0,0,0,{},0,,0,{},0,0,0,0,0,0.0,False
+naive,2026-12-21,57484,67599,77494,0,{},0,,172,"{'POSITION_MISMATCH': 96, 'CASH_MISMATCH': 1, 'ORDER_MISSING_AT_BROKER': 75}",0,1,0,0,278,5.95,False
+naive,2026-12-22,60537,117717,128996,406,"{'SESSION_BLOCKED': 403, 'NO_LOCATE': 3}",0,,98,"{'POSITION_MISMATCH': 97, 'CASH_MISMATCH': 1}",0,0,1,0,145,31.62,False
+naive,2026-12-23,115532,107912,127899,101,{'MARKET_CLOSED': 101},0,,99,"{'POSITION_MISMATCH': 96, 'UNKNOWN_AT_US': 2, 'CASH_MISMATCH': 1}",0,0,0,0,254,34.23,False
+naive,2026-12-24,2963,1442,1782,173,"{'SESSION_BLOCKED': 127, 'MARKET_CLOSED': 46}",0,,99,"{'POSITION_MISMATCH': 96, 'UNKNOWN_AT_US': 2, 'CASH_MISMATCH': 1}",0,0,0,0,60,34.43,False
+naive,2026-12-25,0,0,0,0,{},0,,0,{},0,0,0,0,0,0.0,True

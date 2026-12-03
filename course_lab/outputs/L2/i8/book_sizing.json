@@ -1,0 +1,94 @@
+{
+  "chosen_momentum_variance_share": 0.1,
+  "policies": [
+    {
+      "policy": "equal risk (x = 50%)",
+      "momentum_variance_share_pct": 50.0,
+      "sharpe__W0 as simulated": 1.4730160912290289,
+      "sharpe__W1 momentum without its delisting windfall": 0.9235702143113367,
+      "sharpe__W2 event premium halved": 0.6803058715473409,
+      "sharpe__W3 both haircuts": 0.12956787710612125,
+      "max_regret": 0.6092150028168262
+    },
+    {
+      "policy": "Sharpe-proportional at the headline numbers",
+      "momentum_variance_share_pct": 10.0,
+      "sharpe__W0 as simulated": 1.6293220246028088,
+      "sharpe__W1 momentum without its delisting windfall": 1.3846170890113076,
+      "sharpe__W2 event premium halved": 0.5672905720639417,
+      "sharpe__W3 both haircuts": 0.3215772594741256,
+      "max_regret": 0.1481681281168552
+    },
+    {
+      "policy": "minimum-regret (chosen)",
+      "momentum_variance_share_pct": 10.0,
+      "sharpe__W0 as simulated": 1.6293220246028088,
+      "sharpe__W1 momentum without its delisting windfall": 1.3846170890113076,
+      "sharpe__W2 event premium halved": 0.5672905720639417,
+      "sharpe__W3 both haircuts": 0.3215772594741256,
+      "max_regret": 0.1481681281168552
+    },
+    {
+      "policy": "event drift only (x = 0)",
+      "momentum_variance_share_pct": 0.0,
+      "sharpe__W0 as simulated": 1.5327852171281628,
+      "sharpe__W1 momentum without its delisting windfall": 1.5327852171281628,
+      "sharpe__W2 event premium halved": 0.41570681515590924,
+      "sharpe__W3 both haircuts": 0.41570681515590924,
+      "max_regret": 0.27029525656058195
+    }
+  ],
+  "momentum_evidence": {
+    "share_of_gross_pnl_from_151_delisting_days_pct": 64.2,
+    "net_sharpe_delisting_0pct": -0.23,
+    "net_sharpe_delisting_minus30pct": 0.25,
+    "fresh_median_seeds_201_210": 0.13,
+    "fresh_median_seeds_101_110_policy": 0.395,
+    "fresh_median_pooled_20": 0.25,
+    "fresh_positive_201_210": 6,
+    "fresh_positive_101_110": 7
+  },
+  "event_evidence": {
+    "world_sharpes": {
+      "W0 as simulated": {
+        "momentum": 0.5428391325250836,
+        "event": 1.5327852171281628,
+        "correlation": -0.007221105615614953
+      },
+      "W1 momentum without its delisting windfall": {
+        "momentum": -0.23344437817209823,
+        "event": 1.5327852171281628,
+        "correlation": -0.010362039864122107
+      },
+      "W2 event premium halved": {
+        "momentum": 0.5428391325250836,
+        "event": 0.41570681515590924,
+        "correlation": -0.007369908068772291
+      },
+      "W3 both haircuts": {
+        "momentum": -0.23344437817209823,
+        "event": 0.41570681515590924,
+        "correlation": -0.010605108550608536
+      }
+    },
+    "event_half_premium_net_sharpe_2x": -0.27
+  },
+  "tape": {
+    "momentum_net_sharpe_on_tape": 0.41,
+    "event_net_sharpe_on_tape": 1.53,
+    "momentum_vol_pct": 9.2,
+    "event_vol_pct": 6.5,
+    "correlation_of_sleeves": 0.013071073473465597,
+    "momentum_gross_exposure_x": 1.998595560909549,
+    "event_gross_exposure_x": 0.939672619047619
+  },
+  "scale_factors": {
+    "momentum": 0.20517485375671957,
+    "event": 0.8691667384713875
+  },
+  "sleeve_risk_shares_pct": {
+    "momentum": 10.311264625687944,
+    "event": 89.68873537431206
+  },
+  "effective_bets_sleeve_level": 1.5875494149724823
+}

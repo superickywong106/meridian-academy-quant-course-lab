@@ -1,0 +1,107 @@
+{
+  "clusters_at_abscorr_0.9": {
+    "all_100": 98,
+    "signal_family_28": 26,
+    "cluster_of_planted_rev_size": 2,
+    "cluster_of_planted_mom_size": 2
+  },
+  "clusters_at_abscorr_0.5": {
+    "all_100": 88,
+    "signal_family_28": 16,
+    "cluster_of_planted_rev_size": 7,
+    "cluster_of_planted_mom_size": 7
+  },
+  "clusters_at_abscorr_0.3": {
+    "all_100": 84,
+    "signal_family_28": 12,
+    "cluster_of_planted_rev_size": 9,
+    "cluster_of_planted_mom_size": 9
+  },
+  "effective_n_all_100": 63.1,
+  "effective_n_signal_family_28": 9.1,
+  "vif_pruning": {
+    "start": 28,
+    "kept": [
+      "mom",
+      "rev",
+      "copy_rev_01",
+      "copy_rev_02",
+      "copy_rev_03",
+      "copy_rev_04",
+      "copy_rev_05",
+      "copy_rev_06",
+      "copy_rev_07",
+      "copy_rev_08",
+      "copy_rev_09",
+      "copy_rev_10",
+      "copy_rev_11",
+      "copy_rev_12",
+      "copy_mom_01",
+      "copy_mom_02",
+      "copy_mom_03",
+      "copy_mom_04",
+      "copy_mom_05",
+      "copy_mom_06",
+      "copy_mom_07",
+      "copy_mom_08",
+      "copy_mom_09",
+      "copy_mom_10",
+      "copy_mom_11",
+      "copy_mom_12"
+    ],
+    "n_kept": 26,
+    "max_vif_kept": 6.6
+  },
+  "pca": {
+    "explained_variance_pct_top10": [
+      6.09,
+      6.03,
+      1.24,
+      1.17,
+      1.13,
+      1.08,
+      1.05,
+      1.03,
+      1.03,
+      1.03
+    ],
+    "pc1_corr_with_planted_rev": 0.048,
+    "pc1_corr_with_planted_mom": 0.972,
+    "pc2_corr_with_planted_rev": 0.972,
+    "pc2_corr_with_planted_mom": -0.049
+  },
+  "tsne": {
+    "points": 2000,
+    "perplexity": 30,
+    "neighbour_overlap_between_two_seeds_pct": 36.0,
+    "neighbour_overlap_with_true_100d_neighbours_pct": 17.6
+  },
+  "leak_probe": {
+    "leak_column_corr_with_label": 0.3,
+    "gain_share_pct": 75.1,
+    "gain_rank": 1,
+    "perm_rank": 1,
+    "out_of_sample_corr_with_leak_in_model": 0.308,
+    "next_most_important_gain_share_pct": 8.0
+  },
+  "n_trials": 9,
+  "registry_verify": "9 rows, chain intact",
+  "anchor": [
+    9,
+    "b6f9d16d2408"
+  ],
+  "columns": {
+    "planted": 2,
+    "honest": 4,
+    "copy_rev": 12,
+    "copy_mom": 12,
+    "noise": 60,
+    "sticky": 10
+  },
+  "rows": 307881,
+  "windows": {
+    "select_through_day": 2016,
+    "test_from_day": 2040,
+    "importance_model_fit_through": 1512
+  }
+}
